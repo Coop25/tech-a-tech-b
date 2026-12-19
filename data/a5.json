@@ -1,0 +1,1281 @@
+{
+ "id": "a5",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This is the biggest part of the test. Start with what the pedal does: low, spongy, hard, sinking or pulsating each point to a different group of faults. Then isolate the fault by testing one section at a time: master cylinder, lines and valves, booster, or parking brake.",
+   "topics": [
+    {
+     "title": "Reading the pedal and testing the master cylinder",
+     "points": [
+      "Spongy pedal: air in the system, boiling fluid or a hose that swells.",
+      "Hard pedal with poor stopping: loss of power assist, or glazed or contaminated linings.",
+      "Low pedal that pumps up: too much lining clearance or air.",
+      "Sinking pedal with no outside leak: master cylinder bypass or an internal leak in the ABS hydraulic unit.",
+      "Plug the master cylinder outlets to separate the two. If the pedal is now high and firm, the fault is downstream.",
+      "A booster pushrod that is too long covers the vent ports and makes the brakes drag; one that is too short gives a low pedal.",
+      "Bench bleed a new master cylinder with slow strokes, held by its flange."
+     ]
+    },
+    {
+     "title": "Lines, hoses and fluid",
+     "points": [
+      "Use steel or approved alloy brake tubing with double or ISO flares. Never use plain copper tubing or compression fittings.",
+      "Double flares and ISO flares seal on different seats and cannot be mixed.",
+      "A hose restricted inside can keep one brake applied. If opening the bleeder frees it but opening the line before the hose does not, replace the hose.",
+      "Do not let a caliper hang by its hose. Check that hoses do not rub or twist through full steering and suspension travel.",
+      "DOT 3, 4 and 5.1 are glycol based and absorb moisture. DOT 5 is silicone and is not used with ABS.",
+      "Petroleum products swell brake rubber. If they get in, flush the lines and replace every part with rubber seals.",
+      "Use fresh fluid from a sealed container. Brake fluid removes paint."
+     ]
+    },
+    {
+     "title": "Valves, switches and bleeding",
+     "points": [
+      "Metering valve: delays the front disc brakes until the rear shoes touch the drums.",
+      "Proportioning valve: limits the rise in rear pressure during hard stops to prevent rear lockup.",
+      "Pressure differential valve: turns on the red light when one circuit loses pressure.",
+      "Height-sensing valves allow more rear pressure when the truck is loaded. Adjust them to specification after any height change.",
+      "Follow the maker's bleeding order. Without one, start at the wheel farthest from the master cylinder.",
+      "With a pressure bleeder on a system with a metering valve, hold the valve open so fluid can reach the front.",
+      "A misadjusted brake pedal switch can keep the lights on, block cruise control and affect shift interlock."
+     ]
+    },
+    {
+     "title": "Power assist",
+     "points": [
+      "Vacuum booster check: with the engine off, pump the pedal until it is hard, hold it down and start the engine. It should drop slightly.",
+      "If it does not drop, check for vacuum at the booster before replacing it.",
+      "The check valve holds vacuum for at least one or two assisted stops with the engine off.",
+      "A hissing noise and rough idle with the pedal applied suggest a leaking booster diaphragm.",
+      "Hydro-boost uses power steering pump pressure. Heavy steering together with a hard pedal points to the pump, belt or fluid.",
+      "Discharge the hydro-boost accumulator with several pedal strokes, engine off, before opening a line.",
+      "Electronic boosters can apply the brakes on their own. Use service mode, and calibrate when required."
+     ]
+    },
+    {
+     "title": "Parking brake",
+     "points": [
+      "Adjust the service brakes first, then the cable.",
+      "A cable that seizes in its housing keeps one brake dragging. Unhook it at the wheel to prove it.",
+      "Many integral calipers have pistons that must be turned in, not pushed straight in.",
+      "Put electric parking brakes in service mode before removing rear calipers or pads, then run the reset after the repair.",
+      "The parking brake switch normally grounds the red brake light circuit when the brake is applied."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Pedal slowly sinks",
+     "cause": "Master cylinder bypass, or a leak in the hydraulic unit. Plug the master cylinder outlets and test again."
+    },
+    {
+     "symptom": "Hard pedal, long stops",
+     "cause": "No power assist. Check vacuum at the booster, the hose and check valve; on hydro-boost check the pump and belt."
+    },
+    {
+     "symptom": "Spongy pedal",
+     "cause": "Air or boiling fluid. Bleed the system and test the fluid's moisture content or boiling point."
+    },
+    {
+     "symptom": "All brakes drag after driving",
+     "cause": "Long pushrod, blocked vent port or misadjusted pedal. Loosen the master cylinder from the booster to see if they release."
+    },
+    {
+     "symptom": "One brake stays on",
+     "cause": "Restricted hose, stuck piston or seized cable. Open the bleeder; if the wheel frees, pressure was trapped."
+    },
+    {
+     "symptom": "Red light on, pedal low",
+     "cause": "One circuit has lost pressure. Look for a leak and check the fluid level."
+    },
+    {
+     "symptom": "Rear wheels lock early in hard stops",
+     "cause": "Faulty or misadjusted proportioning valve, or contaminated linings. Compare front and rear pressures with gauges."
+    },
+    {
+     "symptom": "No assist on the first stop after parking",
+     "cause": "Leaking booster check valve. Test that vacuum holds with the engine off."
+    }
+   ],
+   "traps": [
+    "Trap: a pedal that drops slightly when the engine starts is a fault. It is the sign of a good booster.",
+    "Trap: a bad booster causes a low pedal. It causes a hard pedal.",
+    "Trap: DOT 5.1 is the same as DOT 5. DOT 5.1 is glycol based and DOT 5 is silicone.",
+    "Trap: tightening the parking brake cable to cure long travel. Set the shoe clearance first."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "Drum brake questions are mostly about shoe position, self-adjusters, drum limits and leaks. Know which parts belong on which side, and how a drum measurement compares with its machining and discard limits.",
+   "topics": [
+    {
+     "title": "Shoes, adjusters and hardware",
+     "points": [
+      "In a duo-servo brake, the shorter primary lining faces forward and the longer secondary lining faces the rear.",
+      "In a leading-trailing brake, the leading shoe does most of the work going forward and usually wears faster.",
+      "Star-wheel adjusters are threaded for one side. Switched, they do not take up clearance.",
+      "Clean and lightly lubricate the raised shoe pads on the backing plate, the adjuster threads and the pivot points.",
+      "Grooves worn in the backing plate pads make shoes hang up and click.",
+      "Replace shoes as an axle set, and renew weak or heat-discolored springs.",
+      "Before installing the drum, adjust the shoes with a drum clearance gauge and check that they rest on the anchor."
+     ]
+    },
+    {
+     "title": "Drums",
+     "points": [
+      "Measure the inside diameter at several places to find wear, taper and out-of-round.",
+      "Metal cut from the surface counts twice: 0.010 inch off the surface adds 0.020 inch to the diameter.",
+      "Do not machine beyond the maximum machining diameter. The discard diameter is the wear limit, not the cutting limit.",
+      "Replace drums that are cracked or have deep heat checks.",
+      "Hard spots cause chatter and noise and usually return after machining.",
+      "An out-of-round drum causes a pulsating pedal and can be felt when the parking brake is used to slow the vehicle."
+     ]
+    },
+    {
+     "title": "Wheel cylinders, seals and bearings",
+     "points": [
+      "Peel back the wheel cylinder boot. Slight dampness can be normal; liquid means replacement or rebuild.",
+      "Gear oil on the linings comes from an axle seal. Brake fluid comes from the wheel cylinder.",
+      "Replace linings soaked with oil or fluid, on both sides.",
+      "Do not blow brake dust with compressed air. Use a wet wash or an enclosed HEPA vacuum.",
+      "Adjustable tapered bearings: seat them while turning the hub, back off, then set the specified end play with a new cotter pin.",
+      "Replace tapered bearings and their races together."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "One rear wheel grabs",
+     "cause": "Contaminated lining, loose backing plate or wrong shoe position. Remove the drum and look for oil or fluid."
+    },
+    {
+     "symptom": "Low pedal that returns after hand adjustment",
+     "cause": "Self-adjusters not working. Check side, threads, cable and lever."
+    },
+    {
+     "symptom": "Pulsation at the rear",
+     "cause": "Out-of-round drum. Measure the diameter at several points."
+    },
+    {
+     "symptom": "Scraping when braking",
+     "cause": "Linings worn to metal or a broken spring. Inspect the linings and the drum surface."
+    },
+    {
+     "symptom": "Rear brake drags",
+     "cause": "Weak return springs, seized parking cable, tight adjustment or swollen cups. Back off the cable first."
+    },
+    {
+     "symptom": "Click on each application",
+     "cause": "Shoe catching on grooves in the backing plate. Check the raised pads."
+    }
+   ],
+   "traps": [
+    "Trap: machining a drum right up to its discard diameter. Stop at the machining limit so there is room for wear.",
+    "Trap: cleaning oil-soaked linings. Replace them and fix the leak.",
+    "Trap: forgetting to double the cut depth when working out drum diameter."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "Disc brake questions test measurement and cause-and-effect: what uneven pad wear, pulsation, pull and noise tell you. Know the difference between lateral runout and thickness variation, and measure before you machine or replace.",
+   "topics": [
+    {
+     "title": "Calipers and pads",
+     "points": [
+      "A floating caliper must slide freely. Seized pins usually leave the piston-side pad worn much more than the outer pad.",
+      "The square-cut seal twists when the brakes are applied and pulls the piston back when they are released.",
+      "Replace a piston or caliper with pits, deep scores or broken plating in the seal area.",
+      "Lubricate pins and abutments only with the brake lubricant specified; petroleum grease swells rubber.",
+      "The bleeder screw goes at the top. If it is at the bottom, the calipers are on the wrong sides.",
+      "Open the bleeder when retracting pistons to keep dirty fluid out of the ABS unit.",
+      "Pump the pedal until it is firm before moving the vehicle."
+     ]
+    },
+    {
+     "title": "Rotor measurement",
+     "points": [
+      "Measure thickness with a micrometer at 8 or more points around the rotor, about 1/2 to 3/4 inch in from the edge.",
+      "Thickness variation (parallelism) is the main cause of pedal pulsation.",
+      "Measure lateral runout with a dial indicator, with the rotor clamped to the hub and no bearing play.",
+      "Runout left uncorrected wears thickness variation into the rotor over time.",
+      "Move the rotor on the hub. If the high spot moves with the rotor, the rotor is at fault; if it stays with the hub, check the hub.",
+      "Below the machining limit, do not machine. Below the discard thickness, replace."
+     ]
+    },
+    {
+     "title": "Machining, assembly and break-in",
+     "points": [
+      "Clean rust from the hub and the rotor's mounting face before installing it.",
+      "An on-car lathe corrects for hub runout. Compensate the lathe before cutting.",
+      "Keep both cuts even and give the surface a smooth, non-directional finish.",
+      "Wash a machined rotor with soap and water to remove metal dust.",
+      "Tighten lug nuts in stages in a star pattern with a torque wrench.",
+      "Bed in new pads by the maker's procedure, commonly a series of moderate stops with cooling time between."
+     ]
+    },
+    {
+     "title": "Noise, vibration and bearings",
+     "points": [
+      "A shake only when braking points to the rotors. A shake at all times that depends on speed points to tires, wheels or hubs.",
+      "A high squeal can be the wear indicator touching the rotor, or missing shims and hardware.",
+      "A single click after changing direction means pads are loose in the bracket.",
+      "A loose wheel bearing can knock the pads back, giving a low first pedal after a turn.",
+      "A growl that changes when the vehicle is steered points to a wheel bearing, not the brakes."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Pedal pulsates when braking",
+     "cause": "Rotor thickness variation. Measure with a micrometer at 8 or more points."
+    },
+    {
+     "symptom": "Steering wheel shakes only when braking",
+     "cause": "Front rotor runout or thickness variation. Check the rotor and hub with a dial indicator."
+    },
+    {
+     "symptom": "Pull when braking",
+     "cause": "Seized caliper or restricted hose on the opposite side. Compare rotor temperatures."
+    },
+    {
+     "symptom": "Pull that goes on after release",
+     "cause": "Dragging caliper or restricted hose on that side. Open the bleeder and see if it frees."
+    },
+    {
+     "symptom": "Inner pad worn much more than the outer",
+     "cause": "Seized slide pins. Check that the caliper moves freely by hand."
+    },
+    {
+     "symptom": "Low first pedal after cornering",
+     "cause": "Pad knock-back from a loose wheel bearing. Check hub play with a dial indicator."
+    },
+    {
+     "symptom": "Squeal after a pad replacement",
+     "cause": "Missing shims or hardware, glazing or dry abutments. Inspect the installation."
+    }
+   ],
+   "traps": [
+    "Trap: the vehicle pulls toward the bad caliper. With a seized caliper that does not apply, it pulls toward the good side.",
+    "Trap: runout in specification clears the rotor. Check thickness variation as well.",
+    "Trap: replacing a rotor when the runout is in the hub. Index the rotor first."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "ABS, traction control and stability control share wheel speed sensors, a module and a hydraulic unit. Separate base brake faults from electronic ones, then use scan data and the right electrical test for the type of sensor fitted.",
+   "topics": [
+    {
+     "title": "How the systems work",
+     "points": [
+      "ABS holds, releases and reapplies pressure at a wheel that is about to lock. A pulsating pedal and noise in a hard stop can be normal.",
+      "Traction control reduces engine torque and brakes a spinning drive wheel.",
+      "Stability control compares steering angle with yaw rate and brakes individual wheels to correct a skid.",
+      "When the module finds a fault it turns on the amber light and shuts the system off. Base brakes still work.",
+      "Both the red and amber lights on can mean a loss of rear brake proportioning. Do not drive until it is checked.",
+      "Both lights should come on at key-on for a bulb check and then go out."
+     ]
+    },
+    {
+     "title": "Wheel speed sensors",
+     "points": [
+      "A passive sensor is a coil and magnet that makes AC voltage. Its voltage and frequency rise with wheel speed.",
+      "Test a passive sensor by resistance, AC output and a look at the tone ring and air gap.",
+      "An active sensor needs supply voltage and sends a square wave. Its signal level does not depend on speed.",
+      "Do not test an active sensor with an ohmmeter. Use a scope or scan tool with the circuit powered.",
+      "Cracked tone rings, rust under the sensor and metal dust cause dropouts and false ABS action at low speed.",
+      "Graph all four wheel speeds on a straight road and look for the one that drops out or differs."
+     ]
+    },
+    {
+     "title": "Other inputs and vehicle changes",
+     "points": [
+      "Relearn the steering angle sensor after alignment, steering work or sensor replacement when the maker requires it.",
+      "The yaw rate sensor must be mounted firmly, in the correct direction, on its original bracket.",
+      "Tires of different sizes make wheel speeds disagree and can cause false activation or codes.",
+      "A changed axle ratio, tire size or ride height may need module programming.",
+      "An engine misfire or a lost network message can turn off traction or stability control. Scan all modules."
+     ]
+    },
+    {
+     "title": "Service and verification",
+     "points": [
+      "Relieve stored pressure by the maker's procedure before opening lines on systems with a high-pressure accumulator.",
+      "Turn the ignition off before unplugging the module. Unplug modules before welding on the vehicle.",
+      "If the pedal stays spongy after normal bleeding, run the automated bleed with a scan tool.",
+      "Repair twisted-pair wiring only as the maker allows, and keep the twist and the sealed splices.",
+      "New modules may need programming, configuration and sensor calibration.",
+      "Clear codes, road test above the speed needed to run the tests, and rescan."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "ABS acts just before a normal stop",
+     "cause": "Weak signal from one wheel sensor. Graph wheel speeds at low speed, then check gap, rust and tone ring."
+    },
+    {
+     "symptom": "Amber light on, brakes normal",
+     "cause": "ABS fault stored. Read the codes and follow the diagnostic chart."
+    },
+    {
+     "symptom": "ABS light comes on only above a certain speed",
+     "cause": "Sensor signal missing or erratic once moving. Compare all four wheel speeds on a road test."
+    },
+    {
+     "symptom": "Spongy pedal after hydraulic unit replacement",
+     "cause": "Air in the unit. Run the automated bleed, then bleed the wheels."
+    },
+    {
+     "symptom": "Stability control brakes in gentle curves",
+     "cause": "Yaw or steering angle sensor not calibrated or wrongly mounted. Compare their data when driving straight."
+    },
+    {
+     "symptom": "Traction light on with an engine code",
+     "cause": "The engine fault has disabled traction control. Repair the engine fault first."
+    },
+    {
+     "symptom": "Wheels lock and ABS never acts",
+     "cause": "System disabled or no power to the pump or valves. Check for the light, codes, fuses and relay."
+    }
+   ],
+   "traps": [
+    "Trap: pedal pulsation always means bad rotors. In a hard stop on a slick road it can be normal ABS action.",
+    "Trap: a smaller tire turns slower. It turns faster than the others at the same road speed.",
+    "Trap: a sensor with good resistance is a good sensor. The gap, tone ring and wiring can still spoil the signal.",
+    "Trap: an ABS code names the bad part. It names the circuit, so test before replacing."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Normal intake vacuum at idle (typical)",
+   "value": "About 17 to 21 in. Hg"
+  },
+  {
+   "item": "Minimum dry boiling point: DOT 3",
+   "value": "401 degrees F"
+  },
+  {
+   "item": "Minimum dry boiling point: DOT 4",
+   "value": "446 degrees F"
+  },
+  {
+   "item": "Minimum dry boiling point: DOT 5 and DOT 5.1",
+   "value": "500 degrees F"
+  },
+  {
+   "item": "Rotor lateral runout limit (typical)",
+   "value": "About 0.002 to 0.004 inch"
+  },
+  {
+   "item": "Rotor thickness variation limit (typical)",
+   "value": "About 0.0005 to 0.001 inch"
+  },
+  {
+   "item": "Points to measure for rotor thickness variation",
+   "value": "8 or more, evenly spaced"
+  },
+  {
+   "item": "Drum maximum wear over original diameter (typical)",
+   "value": "0.090 inch, with 0.060 inch as the machining limit"
+  },
+  {
+   "item": "Cut depth and drum diameter",
+   "value": "Each 0.010 inch cut adds 0.020 inch to the diameter"
+  },
+  {
+   "item": "Adjustable tapered roller bearing end play (typical)",
+   "value": "0.001 to 0.005 inch"
+  },
+  {
+   "item": "Passive wheel speed sensor resistance (typical)",
+   "value": "About 800 to 2,500 ohms"
+  },
+  {
+   "item": "Two-wire active wheel speed sensor current (typical)",
+   "value": "Switches between about 7 and 14 mA"
+  },
+  {
+   "item": "Pressure bleeder setting (typical)",
+   "value": "About 15 to 30 psi"
+  },
+  {
+   "item": "Minimum pad lining thickness (typical; check state rules)",
+   "value": "About 2/32 to 3/32 inch"
+  },
+  {
+   "item": "Passenger car lug nut torque (typical)",
+   "value": "About 80 to 110 lb-ft"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Pedal sinks with no outside leak. How do you isolate the cause?",
+   "back": "Plug the master cylinder outlets. If the pedal still sinks, the master cylinder is bad; if it holds, the fault is downstream."
+  },
+  {
+   "area": "A",
+   "front": "What does a booster pushrod that is too long do?",
+   "back": "It keeps the vent ports covered, so pressure is trapped and the brakes drag."
+  },
+  {
+   "area": "A",
+   "front": "What should the pedal do when the engine starts during a vacuum booster test?",
+   "back": "Drop slightly under steady foot pressure."
+  },
+  {
+   "area": "A",
+   "front": "What does a metering valve do?",
+   "back": "Delays the front discs until the rear shoes contact the drums."
+  },
+  {
+   "area": "A",
+   "front": "What does a proportioning valve do?",
+   "back": "Limits rear brake pressure in hard stops to prevent rear lockup."
+  },
+  {
+   "area": "A",
+   "front": "Hard brake pedal and heavy steering together on a hydro-boost vehicle. What do you check?",
+   "back": "The power steering pump, belt and fluid."
+  },
+  {
+   "area": "A",
+   "front": "Which brake fluid is silicone based?",
+   "back": "DOT 5. DOT 3, 4 and 5.1 are glycol based."
+  },
+  {
+   "area": "A",
+   "front": "What must be done if petroleum fluid gets in the brake system?",
+   "back": "Flush the lines and replace all parts with rubber seals, including hoses."
+  },
+  {
+   "area": "A",
+   "front": "Can ISO and double flares be interchanged?",
+   "back": "No. Their sealing seats have different shapes."
+  },
+  {
+   "area": "A",
+   "front": "What comes first in parking brake adjustment on drum brakes?",
+   "back": "Shoe-to-drum clearance, then the cable."
+  },
+  {
+   "area": "A",
+   "front": "What is done before replacing pads with an electric parking brake?",
+   "back": "Put it in service mode so the actuator motors retract."
+  },
+  {
+   "area": "B",
+   "front": "Which way does the longer lining face in a duo-servo brake?",
+   "back": "Toward the rear of the vehicle. It is the secondary shoe."
+  },
+  {
+   "area": "B",
+   "front": "What happens if star-wheel adjusters are switched side to side?",
+   "back": "They do not take up clearance, so the pedal gets lower as the shoes wear."
+  },
+  {
+   "area": "B",
+   "front": "How much does a 0.015 inch cut add to drum diameter?",
+   "back": "0.030 inch."
+  },
+  {
+   "area": "B",
+   "front": "Where is drum brake lubricant applied?",
+   "back": "Backing plate pads, adjuster threads and pivot points. Never on the linings or drum."
+  },
+  {
+   "area": "B",
+   "front": "How is an adjustable tapered wheel bearing set?",
+   "back": "Seat it while turning the hub, back off the nut, then set the specified end play."
+  },
+  {
+   "area": "C",
+   "front": "What is the main cause of pedal pulsation?",
+   "back": "Rotor thickness variation."
+  },
+  {
+   "area": "C",
+   "front": "Which tool measures lateral runout, and which measures thickness?",
+   "back": "Dial indicator for runout; micrometer for thickness."
+  },
+  {
+   "area": "C",
+   "front": "The runout high spot stays at the same place on the hub after indexing the rotor. Where is the fault?",
+   "back": "In the hub or on its mounting face."
+  },
+  {
+   "area": "C",
+   "front": "Which way does a vehicle pull if the left front caliper will not apply?",
+   "back": "To the right, toward the working brake."
+  },
+  {
+   "area": "C",
+   "front": "Why must a bleeder screw be at the top of a caliper?",
+   "back": "Air rises, so only a bleeder at the top can let it all out."
+  },
+  {
+   "area": "C",
+   "front": "How is a rotor cleaned after machining?",
+   "back": "With soap and water, to remove fine metal particles."
+  },
+  {
+   "area": "C",
+   "front": "What is pad knock-back?",
+   "back": "Rotor movement from a loose bearing pushes the pads away, giving a low first pedal."
+  },
+  {
+   "area": "D",
+   "front": "What does the amber ABS light mean if the red light is off?",
+   "back": "ABS is turned off by a fault, but the base brakes still work."
+  },
+  {
+   "area": "D",
+   "front": "What signal does a passive wheel speed sensor make?",
+   "back": "AC voltage that rises in strength and frequency with wheel speed."
+  },
+  {
+   "area": "D",
+   "front": "What signal does an active wheel speed sensor make?",
+   "back": "A digital square wave whose level does not change with speed."
+  },
+  {
+   "area": "D",
+   "front": "ABS acts at very low speed on dry roads. What do you suspect?",
+   "back": "A weak wheel speed signal from a wide air gap, rust or a damaged tone ring."
+  },
+  {
+   "area": "D",
+   "front": "What does a stability control module compare?",
+   "back": "Where the driver is steering (steering angle) with how the vehicle is turning (yaw rate)."
+  },
+  {
+   "area": "D",
+   "front": "Pedal is still spongy after hydraulic unit replacement and bleeding. What next?",
+   "back": "Run the automated bleed with a scan tool, then bleed the wheels again."
+  },
+  {
+   "area": "D",
+   "front": "A smaller tire is fitted at one corner. What does the module see?",
+   "back": "That wheel turning faster than the others."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a5-001",
+   "area": "A",
+   "q": "A brake pedal slowly sinks under steady foot pressure, and no leaks are visible. When the master cylinder outlet ports are plugged, the pedal is high and firm and does not sink. Technician A says that the master cylinder is bypassing internally. Technician B says that the fault is in the hydraulic system after the master cylinder. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The master cylinder held pressure with its ports plugged, so its seals are good. The pressure loss is downstream, such as a hidden leak or a leaking valve in the hydraulic control unit."
+  },
+  {
+   "id": "a5-002",
+   "area": "A",
+   "q": "After a power booster was replaced, all four brakes begin to drag as the vehicle is driven. Loosening the nuts that hold the master cylinder to the booster releases the brakes. What is the MOST likely cause?",
+   "choices": [
+    "The booster pushrod is adjusted too long",
+    "The booster check valve is stuck closed",
+    "The brake hoses are restricted internally",
+    "The master cylinder primary cup is bypassing"
+   ],
+   "answer": 0,
+   "why": "A long pushrod keeps the pistons from returning fully, so the vent ports stay covered and expanding fluid is trapped. Moving the master cylinder away from the booster uncovers the ports."
+  },
+  {
+   "id": "a5-003",
+   "area": "A",
+   "q": "A new master cylinder is being bench bled. Technician A says that the pistons should be stroked slowly until no more bubbles appear in the reservoir. Technician B says that the cylinder should be clamped in a vise by its bore to keep it from moving. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Slow strokes push the air out without whipping it into the fluid. Clamping the body can distort the bore; hold the cylinder by its mounting flange."
+  },
+  {
+   "id": "a5-004",
+   "area": "A",
+   "q": "The brake fluid level keeps dropping, but no fluid is found at the wheels, lines or hoses. Paint is peeling on the booster just below the master cylinder. What is the MOST likely source of the leak?",
+   "choices": [
+    "The master cylinder front piston seal",
+    "The master cylinder rear piston seal",
+    "The power booster check valve grommet",
+    "The proportioning valve end plug seal"
+   ],
+   "answer": 1,
+   "why": "The rear seal keeps fluid from leaving the bore where the pushrod enters. When it fails, fluid runs down the face of the booster or into it. A failed front seal leaks between circuits, not outside."
+  },
+  {
+   "id": "a5-005",
+   "area": "A",
+   "q": "The right front brake stays applied after the pedal is released. Loosening the steel line where it joins the hose does not free the wheel, but opening the caliper bleeder does. What is the cause?",
+   "choices": [
+    "A caliper piston seized in its bore",
+    "A master cylinder with a blocked vent port",
+    "A flexible hose restricted inside",
+    "A metering valve that is stuck closed"
+   ],
+   "answer": 2,
+   "why": "Pressure is trapped between the hose inlet and the caliper, so the hose is acting as a one-way valve. A seized piston would not release when the bleeder was opened, and upstream faults would have released at the line fitting."
+  },
+  {
+   "id": "a5-006",
+   "area": "A",
+   "q": "A technician makes a replacement brake line with ISO (bubble) flares. The fitting threads into a wheel cylinder designed for a 45-degree double flare, but the joint leaks even when tightened to specification. What should be done?",
+   "choices": [
+    "Tighten the fitting a further half turn",
+    "Wrap the fitting threads with sealing tape",
+    "Place a copper washer under the flare",
+    "Make a new line with double-flare ends"
+   ],
+   "answer": 3,
+   "why": "The two flare types seal on different seat shapes and cannot be interchanged, even if the threads match. Extra torque damages the seat, and the threads are not what seals the joint."
+  },
+  {
+   "id": "a5-007",
+   "area": "A",
+   "q": "A pickup with a height-sensing proportioning valve had its rear springs replaced, raising the rear 2 inches. The front brakes now overheat and the rear brakes do little work. Technician A says that the higher rear ride height could be making the valve limit rear brake pressure. Technician B says that the valve adjustment should be checked by the manufacturer's procedure. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The valve reads a high rear as a lightly loaded truck and cuts rear pressure, leaving the front brakes with more of the work. It must be adjusted or fitted as specified for the new height."
+  },
+  {
+   "id": "a5-008",
+   "area": "A",
+   "q": "On a vehicle with front disc and rear drum brakes and no ABS, the front brakes grab at the lightest pedal pressure, especially on slippery roads. Pads, rotors and calipers are good. Which of these could be the cause?",
+   "choices": [
+    "A metering valve stuck open",
+    "A proportioning valve stuck open",
+    "A pressure differential valve off center",
+    "A residual check valve stuck closed"
+   ],
+   "answer": 0,
+   "why": "The metering valve holds back front brake pressure until the rear shoes have moved out to the drums. Stuck open, it lets the front discs act first. A proportioning valve limits rear pressure in harder stops."
+  },
+  {
+   "id": "a5-009",
+   "area": "A",
+   "q": "After a brake pedal assembly was removed and refitted, the brake lights stay on and the cruise control will not engage. Unplugging the brake pedal position switch turns the lights off. What should be done first?",
+   "choices": [
+    "Replace the brake light relay and its fuse",
+    "Check and adjust the switch at the pedal",
+    "Replace the cruise control module",
+    "Repair a short to power at the rear lamps"
+   ],
+   "answer": 1,
+   "why": "The lights went out with the switch unplugged, so the circuit after it is not shorted to power. A switch misadjusted during the pedal work reports the brakes as applied, which also blocks cruise control."
+  },
+  {
+   "id": "a5-010",
+   "area": "A",
+   "q": "The red brake warning light stays on with the parking brake released. The fluid is at the MAX line and pedal feel is normal. The light goes out when the fluid level sensor is unplugged; this sensor closes to turn the light on. What is the MOST likely cause?",
+   "choices": [
+    "A grounded wire at the parking brake switch",
+    "A parking brake switch out of adjustment",
+    "A fluid level sensor stuck closed",
+    "An open in the wiring to the level sensor"
+   ],
+   "answer": 2,
+   "why": "Unplugging the sensor removed the ground that was lighting the lamp, and the fluid is full, so the sensor is falsely closed. A fault at the parking brake switch would have kept the light on."
+  },
+  {
+   "id": "a5-011",
+   "area": "A",
+   "q": "The rubber seal under a master cylinder reservoir cap is badly swollen, and the fluid is found to contain power steering fluid. Technician A says that flushing the system with clean brake fluid is all that is required. Technician B says that the parts with rubber seals that contacted the fluid must be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Petroleum-based fluid swells and softens the rubber seals used in brake systems, and flushing cannot restore them. Master cylinder, calipers, hoses and other parts with rubber are replaced and the lines flushed."
+  },
+  {
+   "id": "a5-012",
+   "area": "A",
+   "q": "A customer wants DOT 5 silicone brake fluid in a car with ABS that was built to use DOT 3. Technician A says that DOT 5 is the best choice for ABS because it does not absorb water. Technician B says that DOT 5 can be added to the DOT 3 already in the system. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Silicone fluid tends to hold tiny air bubbles that ABS cycling makes worse, so it is not recommended for ABS. It also does not mix with glycol-based DOT 3. DOT 5.1, despite its name, is glycol based."
+  },
+  {
+   "id": "a5-013",
+   "area": "A",
+   "q": "During a long mountain descent, a brake pedal becomes spongy and drops close to the floor. After the vehicle cools for an hour, the pedal is normal again. No leaks are found. What is the MOST likely cause?",
+   "choices": [
+    "Brake pads with glazed friction surfaces",
+    "A vacuum booster with a torn diaphragm",
+    "A master cylinder with a worn primary cup",
+    "Brake fluid with a high moisture content"
+   ],
+   "answer": 3,
+   "why": "Moisture lowers the boiling point, so hot fluid turns to vapor that compresses, and the pedal recovers once it cools. Glazed pads or a lost booster give a hard pedal, not a spongy one."
+  },
+  {
+   "id": "a5-014",
+   "area": "A",
+   "q": "A pressure bleeder set to 20 psi is connected to a disc/drum system with a combination valve. Fluid flows well at the rear wheels, but almost none comes out at the front calipers. What should the technician do?",
+   "choices": [
+    "Hold the metering valve section open with the proper tool",
+    "Raise the pressure bleeder setting to at least 100 psi",
+    "Replace both front brake hoses before bleeding again",
+    "Center the pressure differential valve with a small punch"
+   ],
+   "answer": 0,
+   "why": "At pressure bleeder settings the metering valve can close and block flow to the front. A holding tool keeps it open; raising pressure well above specification can damage the reservoir."
+  },
+  {
+   "id": "a5-015",
+   "area": "A",
+   "q": "After a car sits overnight, the first pedal application before starting the engine is hard, with no assist. Assist is normal while the engine runs. What is the MOST likely cause?",
+   "choices": [
+    "A booster pushrod adjusted too short",
+    "A leaking booster vacuum check valve",
+    "A restricted engine intake manifold port",
+    "A master cylinder with a swollen seal"
+   ],
+   "answer": 1,
+   "why": "The check valve should hold enough vacuum for at least one or two assisted applications with the engine off. A pushrod that is too short lowers the pedal, and a restricted port would affect assist with the engine running."
+  },
+  {
+   "id": "a5-016",
+   "area": "A",
+   "q": "A vehicle has a hard brake pedal. A gauge shows 19 in. Hg at the intake manifold fitting but only 8 in. Hg at the booster end of the supply hose, with the engine idling. Technician A says that a collapsed or restricted vacuum hose could be the cause. Technician B says that these readings prove that the booster must be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The vacuum is lost between the manifold and the booster, so the hose and any in-line valve or filter come first. The booster cannot be judged until it has full vacuum."
+  },
+  {
+   "id": "a5-017",
+   "area": "A",
+   "q": "A truck with a hydro-boost brake system has a hard brake pedal, and the steering is also heavy at idle. Both improve when the engine speed is raised. Which of these should be checked first?",
+   "choices": [
+    "Engine vacuum supply at the booster",
+    "Accumulator pressure with the engine off",
+    "Power steering pump belt and fluid level",
+    "Master cylinder primary piston seal"
+   ],
+   "answer": 2,
+   "why": "The power steering pump feeds both the hydro-boost unit and the steering gear, so a fault in both points to the shared supply. Hydro-boost does not use engine vacuum."
+  },
+  {
+   "id": "a5-018",
+   "area": "A",
+   "q": "A hybrid vehicle has an electronic brake booster with a pedal feel simulator. Technician A says that the system may have to be put in service mode before the calipers are serviced, because it can build pressure on its own. Technician B says that a normal pedal feel does not prove that the wheel brakes are getting full hydraulic pressure. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "These systems can wake up and run a self-test when a door opens or the pedal moves, which can push out pistons or injure someone. The simulator makes the pedal feel, so confirm pressure with scan data or a gauge."
+  },
+  {
+   "id": "a5-019",
+   "area": "A",
+   "q": "Rear pads are being replaced on a vehicle with motor-on-caliper electric parking brakes. Technician A says that the pistons can be forced back with a C-clamp while the parking brake is applied. Technician B says that the actuators can be unplugged with the brake applied and the pads changed without retracting the motors. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The motor's spindle and nut sit behind the piston, so they must be retracted first using service mode or a scan tool. Forcing the piston with the nut extended can damage the caliper or actuator."
+  },
+  {
+   "id": "a5-020",
+   "area": "A",
+   "q": "The left rear drum brake is hot after driving. With the parking brake released, the shoes remain applied, but they retract as soon as the left rear cable is unhooked from the lever. What is the MOST likely cause?",
+   "choices": [
+    "A wheel cylinder stuck in its bore",
+    "A weak shoe return spring",
+    "A restricted left rear brake hose",
+    "A cable seized in its housing"
+   ],
+   "answer": 3,
+   "why": "Removing the cable's pull let the shoes return, so the cable was holding them applied. With a stuck wheel cylinder, weak springs or trapped pressure, unhooking the cable would not free the shoes."
+  },
+  {
+   "id": "a5-021",
+   "area": "A",
+   "q": "The parking brake lever on a vehicle with rear drum brakes travels too far. The cables move freely and the linings are good. Technician A says that the rear shoe-to-drum clearance should be adjusted before the cable. Technician B says that the cable should be tightened first to take up the extra travel. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Too much lining clearance is a common cause of long lever travel. Tightening the cable first can pull the shoes off their anchor, stop the self-adjusters from working and make the brakes drag."
+  },
+  {
+   "id": "a5-022",
+   "area": "A",
+   "q": "Rear disc calipers have a mechanical parking brake with a threaded adjuster inside the piston. A technician cannot push the piston back with a C-clamp. What should be done?",
+   "choices": [
+    "Turn the piston in with the proper tool while applying light pressure",
+    "Increase the clamp force gradually until the piston begins to move",
+    "Heat the caliper housing until the piston slides freely",
+    "Apply the parking brake several times and then clamp again"
+   ],
+   "answer": 0,
+   "why": "This kind of piston rides on a threaded screw and must be rotated to retract it, in the direction the manufacturer specifies. Forcing it straight in damages the adjuster."
+  },
+  {
+   "id": "a5-023",
+   "area": "A",
+   "q": "All of the following can cause a low brake pedal EXCEPT:",
+   "choices": [
+    "too much rear shoe-to-drum clearance.",
+    "a ruptured vacuum booster diaphragm.",
+    "a booster pushrod that is too short.",
+    "a failed seal in one master cylinder circuit."
+   ],
+   "answer": 1,
+   "why": "Losing the booster removes assist, giving a hard pedal that needs more effort. The other three use up pedal travel before full pressure builds."
+  },
+  {
+   "id": "a5-024",
+   "area": "B",
+   "q": "The right rear drum brake grabs at light pedal pressure. Its linings are soaked with gear oil, while the left side is dry. What is the correct repair?",
+   "choices": [
+    "Clean the shoes with solvent and replace the axle seal",
+    "Replace the wheel cylinder and the right shoes",
+    "Replace the axle seal and the shoes on both sides",
+    "Replace the right shoes and machine both drums"
+   ],
+   "answer": 2,
+   "why": "Gear oil comes from a failed axle seal, and linings that have soaked it up cannot be cleaned. Shoes are replaced on both sides so the axle brakes evenly."
+  },
+  {
+   "id": "a5-025",
+   "area": "B",
+   "q": "Duo-servo drum brakes on a vehicle stop poorly after new shoes were installed. At both wheels the shoe with the longer lining faces the front of the vehicle. What should be done?",
+   "choices": [
+    "Put the longer lining toward the rear on the left only",
+    "Leave the shoes alone and replace the hold-down springs",
+    "Leave the shoes alone and tighten the adjusters",
+    "Put the longer lining toward the rear at both wheels"
+   ],
+   "answer": 3,
+   "why": "In a duo-servo brake the secondary shoe does most of the braking in forward motion, so it has the longer lining and goes toward the rear. The shorter primary shoe faces forward on both sides."
+  },
+  {
+   "id": "a5-026",
+   "area": "B",
+   "q": "A few thousand miles after a rear drum brake job, the pedal has become low. Adjusting the shoes by hand restores it. Technician A says that star-wheel adjusters installed on the wrong sides could be the cause. Technician B says that adjuster threads that are seized or not lubricated could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Adjusters are threaded for one side; switched, they turn the wrong way and do not take up clearance. Frozen threads also stop adjustment, so clearance grows as the linings wear."
+  },
+  {
+   "id": "a5-027",
+   "area": "B",
+   "q": "A brake drum has a maximum machining diameter of 10.060 inches and a discard diameter of 10.090 inches. It measures 10.050 inches, and cleaning up the scoring would remove 0.015 inch from the surface all the way around. What should be done?",
+   "choices": [
+    "Replace the drum",
+    "Machine it to 10.065 inches",
+    "Machine it to 10.080 inches",
+    "Sand it and use oversize shoes"
+   ],
+   "answer": 0,
+   "why": "Removing 0.015 inch from the surface adds 0.030 inch to the diameter, giving 10.080 inches. That is over the 10.060-inch machining limit, so there would not be enough allowance left for wear."
+  },
+  {
+   "id": "a5-028",
+   "area": "B",
+   "q": "Adjustable tapered roller wheel bearings on a rear drum hub have an end play specification of 0.001 to 0.005 inch. Technician A says that the spindle nut should be left at the 25 lb-ft used to seat the bearings. Technician B says that an end play of 0.020 inch is acceptable if the hub turns freely. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Seating torque is applied while turning the hub, then the nut is backed off and set for the specified end play. Leaving it tight overheats the bearings, and 0.020 inch is four times the limit."
+  },
+  {
+   "id": "a5-029",
+   "area": "B",
+   "q": "New rear shoes are on and the star-wheel adjusters are turned all the way in, but the drums will not fit over the shoes. The shoes are not resting against their anchors. The parts are correct. What is the MOST likely cause?",
+   "choices": [
+    "The wheel cylinder bores are worn oversize",
+    "The parking brake cable is adjusted too tight",
+    "The master cylinder pushrod is set too short",
+    "The return springs have too much tension"
+   ],
+   "answer": 1,
+   "why": "A tight cable holds the parking brake levers partly applied, which spreads the shoes away from their anchors. Stronger return springs would pull the shoes in, not out."
+  },
+  {
+   "id": "a5-030",
+   "area": "C",
+   "q": "A vehicle pulls to the right when the brakes are applied. After several stops, the right front rotor is at 420 degrees F and the left front rotor is at 150 degrees F. Coasting shows no pull or drag. Which of these is the MOST likely cause?",
+   "choices": [
+    "A dragging right front caliper",
+    "A leaking vacuum booster hose",
+    "A seized left front caliper piston",
+    "A loose right front stabilizer link"
+   ],
+   "answer": 2,
+   "why": "The left rotor is much cooler because that brake is doing little work, so the vehicle pulls toward the side that is braking. A dragging right caliper would also pull or drag with the pedal released."
+  },
+  {
+   "id": "a5-031",
+   "area": "C",
+   "q": "A brake pedal pulsates during stops. The right front rotor has 0.0015 inch of thickness variation (limit 0.0005 inch) and 0.001 inch of lateral runout (limit 0.002 inch). Technician A says that thickness variation in the rotor could be the cause. Technician B says that the rotor cannot be the cause because its runout is within specification. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Thick and thin spots move the pads and caliper piston in and out, and the driver feels this in the pedal. Thickness variation and runout are separate measurements, and either can fail alone."
+  },
+  {
+   "id": "a5-032",
+   "area": "C",
+   "q": "A rotor mounted on its hub has 0.006 inch of lateral runout; the limit is 0.002 inch. The rotor is moved 180 degrees on the hub, and the high spot stays at the same place on the hub. What should be done next?",
+   "choices": [
+    "Machine the rotor on a bench brake lathe",
+    "Replace the rotor with a new one",
+    "Replace the caliper mounting bracket",
+    "Clean the hub flange and measure its runout"
+   ],
+   "answer": 3,
+   "why": "A high spot that stays with the hub is being caused by the hub or by rust on its mounting face. A new or bench-machined rotor would wobble in the same way on that hub."
+  },
+  {
+   "id": "a5-033",
+   "area": "C",
+   "q": "A front rotor will be machined on the vehicle. Technician A says that an on-car lathe helps correct for runout caused by the hub. Technician B says that the rotor should be washed with soap and water after machining. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The on-car lathe cuts the rotor true to the hub's own axis of rotation. Soap and water lift out fine metal particles that would otherwise embed in the new pads and cause noise."
+  },
+  {
+   "id": "a5-034",
+   "area": "C",
+   "q": "Caliper pistons must be pushed back so that thicker new pads will fit. The vehicle has ABS. Technician A says that opening the bleeder while retracting the piston keeps dirty fluid from being pushed back toward the hydraulic unit. Technician B says that if the bleeder stays closed, the reservoir level must be watched so that it does not overflow. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Fluid in the caliper is often the dirtiest in the system, and letting it out at the bleeder protects the ABS valves. With the bleeder closed, the same fluid returns to the reservoir and can overflow."
+  },
+  {
+   "id": "a5-035",
+   "area": "C",
+   "q": "After new front pads were installed, one click is heard on the first brake application after changing between forward and reverse. Stopping is normal. What is the MOST likely cause?",
+   "choices": [
+    "Missing or loose pad abutment clips",
+    "Rotors with too much lateral runout",
+    "Air trapped in the front calipers",
+    "Linings that were not bedded in"
+   ],
+   "answer": 0,
+   "why": "Pads that are loose in the bracket slide to the other end when braking torque reverses, making one click. Runout and unbedded linings do not cause a single click on a change of direction."
+  },
+  {
+   "id": "a5-036",
+   "area": "C",
+   "q": "A steel caliper piston has rust pits in the area where the square-cut seal rides. Technician A says that the piston can be reused if the pits are smoothed with emery cloth. Technician B says that the piston can be reused if a new dust boot is installed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The seal needs a smooth, full-size surface to hold pressure and pull the piston back. Pits or sanding damage in that area cause leaks and sticking, so replace the piston or the caliper."
+  },
+  {
+   "id": "a5-037",
+   "area": "C",
+   "q": "A floating caliper begins to stick on its slide pins a few weeks after a brake job. The rubber pin bushings are swollen. What is the MOST likely cause?",
+   "choices": [
+    "Silicone brake lubricant was used on the pins",
+    "Petroleum-based grease was used on the pins",
+    "The pin bolts were tightened to specification",
+    "The pads were installed without bedding them in"
+   ],
+   "answer": 1,
+   "why": "Petroleum products swell the rubber used in brake parts, which grips the pins and stops the caliper from sliding. Use the silicone or synthetic brake lubricant the manufacturer specifies."
+  },
+  {
+   "id": "a5-038",
+   "area": "C",
+   "q": "A vehicle shakes in the steering wheel at 60 mph on a smooth road. The shake does not change when the brakes are applied. Technician A says that rotor thickness variation is the most likely cause. Technician B says that the front wheels and tires should be checked for balance and runout. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A shake that is present without braking and does not change when the brakes are applied points to the tires, wheels or hubs. Thickness variation is felt while the brakes are applied."
+  },
+  {
+   "id": "a5-039",
+   "area": "C",
+   "q": "New front pads and rotors have been installed and are about to be bedded in (burnished). Technician A says that the vehicle should be held stopped with firm pedal pressure right after repeated hard stops. Technician B says that a series of moderate stops with cooling time between them is a common procedure. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Moderate stops with cooling time lay down an even layer of pad material without overheating anything; follow the maker's steps when given. Holding hot pads against a stopped rotor can leave deposits that cause pulsation."
+  },
+  {
+   "id": "a5-040",
+   "area": "C",
+   "q": "The first pedal application after a sharp turn is low; a second application is normal. There are no leaks, and the pedal is always normal when driving straight. What is the MOST likely cause?",
+   "choices": [
+    "A vacuum booster with a leaking check valve",
+    "A master cylinder bypassing internally",
+    "A front wheel bearing with too much play",
+    "A front brake hose restricted internally"
+   ],
+   "answer": 2,
+   "why": "A loose bearing lets the rotor tilt in a turn and knock the pads and pistons back, so the next application must take up the extra gap. The hydraulic and booster faults are not related to cornering."
+  },
+  {
+   "id": "a5-041",
+   "area": "C",
+   "q": "A pedal pulsation returns a few thousand miles after new front rotors were installed. The rotors now have thickness variation. The hub faces were clean and in specification at installation. Which of these is the MOST likely cause?",
+   "choices": [
+    "Rotors installed with a non-directional surface finish",
+    "Pads installed with new shims and new abutment clips",
+    "Calipers installed with lubricated slide pins",
+    "Lug nuts tightened unevenly with an impact wrench"
+   ],
+   "answer": 3,
+   "why": "Uneven lug nut torque distorts the rotor and adds runout, and the pads then wear thin spots into it over time. Tighten lug nuts in stages in a star pattern to the specified torque."
+  },
+  {
+   "id": "a5-042",
+   "area": "C",
+   "q": "All of the following are reasons to replace a ventilated brake rotor EXCEPT:",
+   "choices": [
+    "light surface rust after sitting overnight.",
+    "a crack that reaches the rotor's outer edge.",
+    "a thickness below the discard dimension.",
+    "cooling fins that have rusted through."
+   ],
+   "answer": 0,
+   "why": "A film of rust on the friction surface is normal and wears off in the first few stops. Cracks to the edge, rusted-through fins and a thickness below discard all make the rotor unsafe."
+  },
+  {
+   "id": "a5-043",
+   "area": "C",
+   "q": "Both front calipers were replaced and the brakes bled several times, but the pedal is still spongy. The bleeder screws are at the bottom of the calipers. What should be done?",
+   "choices": [
+    "Replace the master cylinder and bleed the system again",
+    "Switch the calipers side to side and bleed again",
+    "Bleed the system with a higher line pressure",
+    "Adjust the booster pushrod to a longer length"
+   ],
+   "answer": 1,
+   "why": "Air rises, so the bleeder must be at the top. Bleeders at the bottom show that the left and right calipers were switched, and no bleeding method will remove the trapped air."
+  },
+  {
+   "id": "a5-044",
+   "area": "D",
+   "q": "The amber ABS warning light stays on while driving. The red brake warning light is off, and the pedal feels normal. Technician A says that the base brakes should still work, but without antilock control. Technician B says that the light means that the master cylinder has lost pressure in one circuit. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The amber light means the module found an ABS fault and turned ABS off, leaving normal base brakes. A loss of hydraulic pressure is reported by the red warning light."
+  },
+  {
+   "id": "a5-045",
+   "area": "D",
+   "q": "ABS activates during gentle stops on dry pavement just before the vehicle comes to rest. No DTCs are stored. All four passive wheel speed sensors have correct resistance. What is the MOST likely cause?",
+   "choices": [
+    "A hydraulic unit pump motor with an open winding",
+    "A brake pedal position switch that is stuck open",
+    "Rust buildup under a sensor that widens its air gap",
+    "A module power feed with an open fusible link"
+   ],
+   "answer": 2,
+   "why": "A passive sensor's signal weakens as speed falls, and a wide air gap makes it drop out early. The module takes this for a wheel locking up. An open pump motor or power feed would disable ABS, not trigger it."
+  },
+  {
+   "id": "a5-046",
+   "area": "D",
+   "q": "A passive wheel speed sensor measures 1,100 ohms; the specification is 900 to 1,300 ohms. At the same wheel speed, its AC voltage is much lower than that of the other three sensors. Technician A says that too much air gap at the sensor could be the cause. Technician B says that metal particles on the sensor tip could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Signal strength depends on the magnetic field changing at the tip as well as on the coil. A wide gap or metal particles on the magnet weaken the signal while the resistance stays normal."
+  },
+  {
+   "id": "a5-047",
+   "area": "D",
+   "q": "A two-wire active (magnetoresistive) wheel speed sensor is suspected of having a poor signal. Which test is the BEST way to check it?",
+   "choices": [
+    "Measure its internal coil resistance with an ohmmeter",
+    "Measure its AC voltage output while unplugged",
+    "Apply battery voltage directly across its terminals",
+    "View its signal on a scope with the circuit powered"
+   ],
+   "answer": 3,
+   "why": "An active sensor is an electronic circuit that needs supply voltage and produces a digital square wave. Unplugged it has no output, an ohmmeter reading means little, and direct battery voltage can damage it."
+  },
+  {
+   "id": "a5-048",
+   "area": "D",
+   "q": "After the interior of a car was repaired, stability control applies single brakes during gentle curves on dry roads. Wheel speed and steering angle data are correct on the scan tool. What should be checked first?",
+   "choices": [
+    "Mounting and orientation of the yaw rate sensor",
+    "Rotor thickness variation at the front wheels",
+    "Vacuum supply to the brake booster at idle",
+    "Output of the hydraulic unit pump motor"
+   ],
+   "answer": 0,
+   "why": "The yaw rate sensor is often under the console or a seat. If it is loose or turned, it reports rotation that does not match the steering, and the module brakes a wheel to correct a skid that is not happening."
+  },
+  {
+   "id": "a5-049",
+   "area": "D",
+   "q": "One front tire on a car with ABS and traction control has a noticeably smaller diameter than the other three. Technician A says that the module will see that wheel turning slower than the others. Technician B says that tire diameter has no effect on ABS or traction control operation. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A smaller tire makes more revolutions per mile, so its sensor reports a higher speed. The module may take this as wheel slip, which can cause false activation or a wheel speed code."
+  },
+  {
+   "id": "a5-050",
+   "area": "D",
+   "q": "An ABS hydraulic control unit was replaced and the system was bled at all four wheels with a pressure bleeder. The pedal is still spongy, and no leaks are found. What should be done next?",
+   "choices": [
+    "Replace the new hydraulic control unit",
+    "Run the scan tool's automated bleed procedure",
+    "Replace the master cylinder and bench bleed it",
+    "Clamp all of the brake hoses and drive the vehicle"
+   ],
+   "answer": 1,
+   "why": "Air can stay in chambers that are closed off by valves at rest. The scan tool cycles the valves and pump to move the air out, and the wheels are then bled again."
+  },
+  {
+   "id": "a5-051",
+   "area": "D",
+   "q": "A line must be disconnected from an ABS unit that stores brake fluid at high pressure in an accumulator. Technician A says that turning the ignition off relieves the pressure in the accumulator. Technician B says that the pressure should be relieved by the manufacturer's procedure before the line is loosened. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The accumulator holds its charge with the ignition off and can spray fluid at very high pressure. A typical procedure is many pedal strokes with the ignition off, but always follow the service information."
+  },
+  {
+   "id": "a5-052",
+   "area": "D",
+   "q": "The manufacturer allows splicing of a twisted-pair wheel speed sensor harness. After a 12-inch section was replaced, erratic wheel speed codes set at random. Splice resistance is good and the sensor is new. What is the MOST likely cause?",
+   "choices": [
+    "The splices were covered with sealed heat-shrink tubing",
+    "The splices were staggered along the harness",
+    "The new wires were run parallel instead of twisted",
+    "The new wires were one gauge size thicker"
+   ],
+   "answer": 2,
+   "why": "Twisting makes electrical noise affect both wires equally so that it cancels out. Untwisted wires pick up interference that the module can read as speed pulses. Sealed, staggered splices are good practice."
+  },
+  {
+   "id": "a5-053",
+   "area": "D",
+   "q": "The traction control light is on, and the brake module has stored a code saying that an engine fault has disabled traction control. The engine module has a misfire code. Technician A says that the misfire should be diagnosed and repaired first. Technician B says that the brake control module should be replaced first. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Traction control relies on the engine module to reduce torque, so an engine fault can turn it off. The brake module is only reporting this, so repair the misfire, clear the codes and retest."
+  },
+  {
+   "id": "a5-054",
+   "area": "D",
+   "q": "An open wheel speed sensor circuit has been repaired and the DTC cleared. What is the BEST way to verify the repair?",
+   "choices": [
+    "Cycle the key twice and watch for the warning light",
+    "Lock the wheels hard from highway speed several times",
+    "Disconnect the battery and see that the code stays away",
+    "Road test to the required speed and recheck for DTCs"
+   ],
+   "answer": 3,
+   "why": "Many wheel speed tests run only once the vehicle reaches a set speed, so a code may not return in the shop. Confirm all sensor readings agree on the road and that no code comes back."
+  },
+  {
+   "id": "a5-055",
+   "area": "D",
+   "q": "A new electronic brake control module has been installed. The ABS and stability lights stay on, with a single code for configuration not complete. Sensor data looks normal. What is needed?",
+   "choices": [
+    "Program the module with the vehicle's configuration data",
+    "Replace the four wheel speed sensors and clear the code",
+    "Bleed the hydraulic unit using the automated procedure",
+    "Replace the new module because it is not communicating"
+   ],
+   "answer": 0,
+   "why": "New modules often have to be set up for the vehicle's options, tire size and VIN before they will run. The module reports a code and live data, so it is communicating."
+  }
+ ]
+}

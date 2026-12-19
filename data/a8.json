@@ -1,0 +1,1415 @@
+{
+ "id": "a8",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area tests whether you can separate base engine, cooling, starting and charging problems from fuel and ignition faults. Verify the concern, look for simple faults, then choose the test that rules out the most causes. A weak cylinder or low system voltage cannot be fixed with a sensor.",
+   "topics": [
+    {
+     "title": "Vacuum, compression and leakage tests",
+     "points": [
+      "A healthy engine at idle normally pulls a steady 17 to 21 in. Hg at sea level. Expect about 1 in. Hg less for each 1,000 ft of altitude.",
+      "A low steady reading suggests late timing or a vacuum leak. A regular flick suggests one bad valve.",
+      "Vacuum that falls slowly while holding 2,500 rpm suggests a restricted exhaust.",
+      "Low compression that rises with oil points to rings; no change points to valves or the head gasket.",
+      "Low compression on two cylinders next to each other suggests a head gasket leak between them.",
+      "In a leakage test, air at the tailpipe means exhaust valve, at the throttle means intake valve, at the oil fill means rings, and bubbles in the radiator mean head gasket or crack."
+     ]
+    },
+    {
+     "title": "Balance, relative and running compression",
+     "points": [
+      "A cylinder that causes little or no rpm drop when disabled is not contributing.",
+      "Relative compression uses starter current peaks. A low peak marks a weak cylinder.",
+      "Running compression at idle is often about half of cranking compression, and cylinders should be close to each other.",
+      "Normal cranking but low running compression suggests a breathing fault such as a worn cam lobe.",
+      "High running compression on a snap throttle test suggests a restricted exhaust port or worn exhaust lobe."
+     ]
+    },
+    {
+     "title": "Noise, smoke and oil",
+     "points": [
+      "Blue smoke is oil, black smoke is a rich mixture, and white smoke with a sweet smell is coolant.",
+      "Blue smoke just after startup suggests valve stem seals.",
+      "A deep knock that changes when one cylinder is disabled suggests a rod bearing.",
+      "Valve clearance that is too small can burn valves. Too much makes a tick.",
+      "Wrong or dirty oil can cause variable valve timing codes."
+     ]
+    },
+    {
+     "title": "Cooling, starting and charging",
+     "points": [
+      "An engine that never reaches operating temperature usually has a thermostat stuck open and stays rich longer.",
+      "Stuck-closed grille shutters or a failed fan raise coolant temperature and A/C pressure.",
+      "Low system voltage can set many codes in many modules. Repair it first.",
+      "Fast, even cranking with no start suggests low compression from a broken timing belt or chain.",
+      "Test voltage drop on both battery cables while cranking."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Vacuum low and steady at idle",
+     "cause": "Late cam timing or a vacuum leak; check cam timing, then smoke test the intake."
+    },
+    {
+     "symptom": "Vacuum drops slowly at a steady 2,500 rpm",
+     "cause": "Restricted exhaust; measure back pressure at the upstream sensor port."
+    },
+    {
+     "symptom": "Blue smoke after an overnight soak",
+     "cause": "Worn valve stem seals; inspect the plugs and test the cylinders."
+    },
+    {
+     "symptom": "Cranks fast, no start",
+     "cause": "Broken timing belt or chain; check for cam movement and compression."
+    },
+    {
+     "symptom": "Overheats at idle, fine on the highway",
+     "cause": "Fan or fan control fault; command the fan and test power and ground at the motor."
+    },
+    {
+     "symptom": "Many codes in many modules",
+     "cause": "Low voltage or poor ground; test the battery, charging system and grounds first."
+    }
+   ],
+   "traps": [
+    "Moving a coil or injector tells you only whether the misfire follows the part. If it stays, test compression and the control wiring.",
+    "Even low compression on all cylinders is more often cam timing or a test error than rings. Use a wet test to decide.",
+    "A wet test that does not change the reading rules out rings, not valves."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers the primary circuit, the secondary circuit, triggers and timing control. Find out whether the problem is one cylinder, a pair that shares a coil, or all cylinders. That pattern usually tells you which part of the system to test.",
+   "topics": [
+    {
+     "title": "Primary circuit",
+     "points": [
+      "The coil needs power, a switched ground or trigger signal, and a working winding.",
+      "Good primary current rises as a smooth ramp. A nearly vertical rise means shorted turns.",
+      "No spark and no injector pulse on all cylinders suggests a lost crankshaft signal or lost module power.",
+      "A two-wire coil is switched on its ground side. Three- and four-wire coils often have a built-in driver.",
+      "Check the trigger signal at the coil before replacing the control module."
+     ]
+    },
+    {
+     "title": "Secondary circuit",
+     "points": [
+      "High firing voltage comes from a wide gap, lean mixture, open wire or high compression.",
+      "Low firing voltage comes from a fouled plug, small gap, rich mixture, grounded wire or low compression.",
+      "A short spark line with high firing voltage means most of the coil energy was used to start the spark.",
+      "Carbon tracking damages both the plug and the boot. Replace both.",
+      "Waste-spark systems fire two cylinders together, so a bad coil affects a pair."
+     ]
+    },
+    {
+     "title": "Sensors and timing",
+     "points": [
+      "Magnetic sensors make an AC signal that grows with speed. Hall-effect sensors make a square wave and need power.",
+      "A Hall signal that stays high with good power and ground means the sensor or its target is not switching.",
+      "Some engines need a crankshaft variation relearn after a sensor, PCM or crankshaft repair.",
+      "Torque a knock sensor to specification on clean metal, with no sealant.",
+      "On most late-model engines the PCM sets timing, so it cannot be adjusted by turning a distributor."
+     ]
+    },
+    {
+     "title": "Reading the spark plugs",
+     "points": [
+      "Light tan or gray is normal.",
+      "Dry black soot means a rich mixture or weak spark.",
+      "Wet oil means worn rings, guides or seals.",
+      "White, blistered insulators mean overheating, lean mixture or advanced timing.",
+      "One plug that looks very clean may mean coolant is entering that cylinder."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Misfire follows the coil when it is moved",
+     "cause": "Failed coil; replace it and inspect the boot and plug."
+    },
+    {
+     "symptom": "Two cylinders misfire on a waste-spark system",
+     "cause": "Failed coil or its control circuit; check the trigger and primary current."
+    },
+    {
+     "symptom": "No spark on any cylinder",
+     "cause": "Lost crankshaft signal, ignition feed or PCM power; check rpm data while cranking."
+    },
+    {
+     "symptom": "Misfire under load in wet weather",
+     "cause": "Cracked plug, carbon track or weak boot; inspect them and test with a water mist."
+    },
+    {
+     "symptom": "Spark knock under load",
+     "cause": "Low octane, carbon, lean mixture, hot engine or no EGR flow; check data and timing."
+    },
+    {
+     "symptom": "No spark when hot, returns when cool",
+     "cause": "Heat-sensitive sensor, coil or module; heat the part while watching the signal."
+    }
+   ],
+   "traps": [
+    "A misfire code names the cylinder, not the failed part. It may be spark, fuel or mechanical.",
+    "High firing voltage is not a sign of a strong coil. It shows that the spark gap is hard to jump.",
+    "Never use an open spark plug wire to test for spark. Use a spark tester so the coil is not damaged."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers fuel delivery, port and direct injection, air measurement, throttle bodies, turbochargers and exhaust restriction. Use fuel trim at idle, cruise and high load to decide whether to look for extra air, low fuel supply or wrong airflow data.",
+   "topics": [
+    {
+     "title": "Fuel trim",
+     "points": [
+      "Positive trim means the PCM is adding fuel. Negative trim means it is removing fuel.",
+      "High positive trim at idle that improves with rpm suggests a vacuum leak.",
+      "Positive trim that gets worse with load suggests low fuel volume or a dirty MAF sensor.",
+      "Trim that is high on one bank points to a fault on that bank.",
+      "High negative trim suggests a leaking injector, high fuel pressure, a purge fault or fuel in the oil.",
+      "Total trim within about plus or minus 10 percent is usually acceptable."
+     ]
+    },
+    {
+     "title": "Fuel supply",
+     "points": [
+      "Test pressure and volume. A weak pump can have good pressure with no flow.",
+      "A fast pressure drop after shutdown means a leaking check valve, regulator or injector. Block the line to find which.",
+      "Low voltage at a connected pump means circuit resistance. Test the feed and the ground under load.",
+      "Relieve fuel pressure before opening any line.",
+      "In a fuel sample test with water, growth of the water layer is the ethanol content."
+     ]
+    },
+    {
+     "title": "Gasoline direct injection",
+     "points": [
+      "An in-tank pump supplies a camshaft-driven high-pressure pump.",
+      "Good supply pressure with low rail pressure under load points to the high-pressure pump, its follower or cam lobe, or its control.",
+      "Rail pressure can be over 2,000 psi. Never loosen a line with the engine running.",
+      "Replace one-time-use lines and injector seals.",
+      "Intake valves can collect carbon because fuel does not wash over them."
+     ]
+    },
+    {
+     "title": "Air, throttle and turbo systems",
+     "points": [
+      "Air that enters after the MAF sensor is not measured and makes the engine lean.",
+      "After a throttle body is cleaned or replaced, perform the idle or throttle relearn.",
+      "Low boost: leaks, wastegate stuck open, restricted intake or exhaust, or a worn turbo.",
+      "High boost: wastegate stuck closed or a disconnected wastegate pressure hose.",
+      "Blue smoke with a good engine may be a worn turbo seal or a blocked turbo oil drain."
+     ]
+    },
+    {
+     "title": "Exhaust",
+     "points": [
+      "Back pressure above about 1.25 psi at idle or 3 psi at 2,500 rpm is too high on most engines.",
+      "Compare pressure before and after the converter to find the restriction.",
+      "An exhaust leak ahead of an oxygen sensor lets in air and gives a false lean signal.",
+      "Find out why a converter failed, such as a misfire or oil use, before installing a new one."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Lean at idle, normal at 2,500 rpm",
+     "cause": "Vacuum leak; use a smoke machine or propane."
+    },
+    {
+     "symptom": "Lean and weak at high load",
+     "cause": "Low fuel volume or dirty MAF; check pressure under load and airflow data."
+    },
+    {
+     "symptom": "Long crank after sitting",
+     "cause": "Pressure bleeding down; block the supply line to separate the injectors from the pump."
+    },
+    {
+     "symptom": "High idle after throttle cleaning",
+     "cause": "Relearn not done; perform the procedure and check for vacuum leaks."
+    },
+    {
+     "symptom": "Low power, low vacuum at high rpm",
+     "cause": "Restricted exhaust; measure pressure before and after the converter."
+    },
+    {
+     "symptom": "Hesitates in DRIVE, fine in REVERSE",
+     "cause": "Split air duct after the MAF; inspect it while the engine moves."
+    },
+    {
+     "symptom": "Underboost code",
+     "cause": "Charge air leak or wastegate stuck open; pressure test the intake and command the wastegate."
+    }
+   ],
+   "traps": [
+    "Good fuel pressure at idle does not prove the pump is good. Test it at high load.",
+    "A lean code does not mean a bad oxygen sensor. Add propane and see if the sensor responds.",
+    "A vacuum leak on a speed-density engine often raises idle speed and may have less effect on fuel trim."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers PCV, EGR, secondary air, catalytic converters and EVAP. Know when each system should work, then ask if it is working at the wrong time or not working at all. The symptoms of too much flow and no flow are very different.",
+   "topics": [
+    {
+     "title": "Positive crankcase ventilation",
+     "points": [
+      "The system draws blowby gases into the intake and lets in filtered air.",
+      "A plugged system raises crankcase pressure, causes oil leaks and forms sludge.",
+      "A valve stuck open or a torn diaphragm acts like a vacuum leak and can whistle.",
+      "A fixed orifice is cleaned or replaced like a valve.",
+      "Oil in the air filter housing suggests a plugged PCV or heavy blowby."
+     ]
+    },
+    {
+     "title": "Exhaust gas recirculation",
+     "points": [
+      "EGR lowers peak combustion temperature and reduces NOx.",
+      "Too much flow causes rough idle, stalling and low vacuum.",
+      "No flow can cause spark knock and high NOx.",
+      "When the valve is opened at idle, the engine should run roughly or stall. If not, the passages may be plugged.",
+      "Some engines use variable valve timing in place of an external EGR valve."
+     ]
+    },
+    {
+     "title": "Secondary air and catalytic converter",
+     "points": [
+      "Air is usually pumped to the exhaust ports during a cold start to speed up converter warm-up.",
+      "A failed check valve can let exhaust gas and water damage the pump.",
+      "The upstream air/fuel signal switches or changes quickly. The downstream signal should stay fairly steady with a good converter.",
+      "A downstream signal that copies the upstream one suggests low converter efficiency.",
+      "Repair misfires, rich running and exhaust leaks before replacing a converter."
+     ]
+    },
+    {
+     "title": "Evaporative emissions",
+     "points": [
+      "The purge valve is normally closed. The vent valve is normally open on most systems.",
+      "A purge valve stuck open can cause hard starting after refueling and a rough idle.",
+      "A blocked vent can cause high tank vacuum or make the tank hard to fill.",
+      "Leak monitors need a fuel level of about 15 to 85 percent and usually a cold start.",
+      "Smoke test at very low pressure only. Never use shop air.",
+      "Filling the tank past the first click can soak the canister with liquid fuel."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Rough idle, smooth at cruise",
+     "cause": "EGR valve or purge valve stuck open; block each one and recheck the idle."
+    },
+    {
+     "symptom": "Oil leaks and pressure in the crankcase",
+     "cause": "Plugged PCV or heavy blowby; test crankcase vacuum, then cylinder leakage."
+    },
+    {
+     "symptom": "Hard start after refueling",
+     "cause": "Purge valve stuck open; check for vacuum at the closed valve."
+    },
+    {
+     "symptom": "P0420 code",
+     "cause": "Exhaust leak, earlier misfire or worn converter; check for leaks and compare sensor signals."
+    },
+    {
+     "symptom": "EGR insufficient flow code",
+     "cause": "Plugged passages or a valve that does not move; command the valve and watch position and idle."
+    },
+    {
+     "symptom": "Fuel nozzle keeps shutting off",
+     "cause": "Blocked vent path, filter or filler pipe; test vent flow."
+    }
+   ],
+   "traps": [
+    "A loose fuel cap causes a leak code. It does not cause a rough idle.",
+    "EGR problems do not all feel the same. Stuck open hurts idle; stuck closed causes knock under load.",
+    "A new converter will fail again if the misfire or oil burning is not repaired first."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "This is the largest area. It covers OBD II codes and monitors, sensor and actuator tests, power and ground circuits, data networks and module programming. Treat a code as the place to start testing, compare scan data with real conditions, and prove the wiring before replacing a module.",
+   "topics": [
+    {
+     "title": "Codes, monitors and freeze frame",
+     "points": [
+      "Record codes and freeze frame data before clearing anything.",
+      "A one-trip fault turns the MIL on at once. Most faults need two trips in a row.",
+      "A flashing MIL means a misfire that can damage the converter.",
+      "A permanent code is erased only by the PCM after its monitor runs and passes.",
+      "Clearing codes resets all non-continuous readiness monitors.",
+      "Misfire, fuel system and component monitors run continuously."
+     ]
+    },
+    {
+     "title": "Sensor testing",
+     "points": [
+      "NTC temperature sensors: resistance goes down as temperature goes up.",
+      "A coolant reading of -40 F means an open circuit. A very hot reading on a cold engine means a short to ground.",
+      "After an overnight soak, coolant, intake air and outside temperature should be close together.",
+      "With the key on and engine off, the MAP sensor should equal barometric pressure.",
+      "A zirconia oxygen sensor reads about 0.1 V lean and 0.9 V rich. A wideband sensor is read through scan data.",
+      "Two pedal or throttle sensors must agree with each other, or the PCM limits power."
+     ]
+    },
+    {
+     "title": "Power, ground and reference circuits",
+     "points": [
+      "Test PCM grounds by voltage drop with the engine running. About 0.1 V or less is typical.",
+      "If several sensors have faults, check their shared 5-volt reference and sensor ground.",
+      "Unplug sensors one at a time to find one that pulls the reference down.",
+      "A poor ground can shift many sensor readings at once.",
+      "Do not replace a PCM until its feeds, grounds and outputs are tested."
+     ]
+    },
+    {
+     "title": "Actuators and scope use",
+     "points": [
+      "An injector makes a voltage spike when it turns off. A low spike means shorted turns.",
+      "Use scan tool commands to see whether the PCM can operate an output.",
+      "Current waveforms show the health of injectors, coils and pumps without removing them.",
+      "A scope finds short dropouts that a DMM or scan tool may miss."
+     ]
+    },
+    {
+     "title": "Networks, related systems and programming",
+     "points": [
+      "High-speed CAN uses terminals 6 and 14, with about 60 ohms between them.",
+      "Traction control, cruise, A/C, transmission and security systems can all change engine torque or stop it from starting.",
+      "Added accessories can disturb signals or overload a circuit. Disconnect them and retest.",
+      "Use a stable power supply when programming, and perform security and other relearns afterward.",
+      "Verify a repair by running the monitor that set the code."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Coolant temperature reads -40 F",
+     "cause": "Open sensor or wire; jumper the connector and see if the reading goes hot."
+    },
+    {
+     "symptom": "Several sensor codes at the same time",
+     "cause": "Shorted 5-volt reference or lost sensor ground; unplug sensors one at a time."
+    },
+    {
+     "symptom": "Reduced power message",
+     "cause": "Pedal or throttle signals do not agree; graph both sensors through full travel."
+    },
+    {
+     "symptom": "Hard cold start with no codes",
+     "cause": "Skewed coolant sensor; compare it with air temperature after a cold soak."
+    },
+    {
+     "symptom": "Power cuts with the traction lamp flashing",
+     "cause": "Torque reduction from a false wheel speed signal; graph the wheel speeds."
+    },
+    {
+     "symptom": "No communication, no start",
+     "cause": "PCM power, ground or bus fault; check the main relay, grounds and bus voltage."
+    },
+    {
+     "symptom": "Monitors will not complete",
+     "cause": "Enable conditions not met; check the fuel level, temperatures and pending codes."
+    }
+   ],
+   "traps": [
+    "No code does not mean no fault. A sensor can be wrong but still within its allowed range.",
+    "An oxygen sensor code may be telling the truth about the mixture. Test the sensor response first.",
+    "Clearing codes before an inspection resets the monitors, and the vehicle may be rejected."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Intake vacuum at idle, sea level",
+   "value": "17 to 21 in. Hg, steady (typical)"
+  },
+  {
+   "item": "Vacuum change with altitude",
+   "value": "About 1 in. Hg less per 1,000 ft"
+  },
+  {
+   "item": "Compression, lowest to highest cylinder",
+   "value": "Lowest at least 75% of the highest (typical)"
+  },
+  {
+   "item": "Cylinder leakage",
+   "value": "Under about 20% is usually acceptable"
+  },
+  {
+   "item": "Exhaust back pressure at idle",
+   "value": "About 1.25 psi or less (typical)"
+  },
+  {
+   "item": "Exhaust back pressure at 2,500 rpm",
+   "value": "About 3 psi or less (typical)"
+  },
+  {
+   "item": "Total fuel trim",
+   "value": "Within about +/-10% (typical)"
+  },
+  {
+   "item": "Stoichiometric ratio, gasoline without ethanol",
+   "value": "14.7 to 1"
+  },
+  {
+   "item": "Zirconia oxygen sensor",
+   "value": "About 0.1 V lean, 0.9 V rich"
+  },
+  {
+   "item": "Sensor reference voltage",
+   "value": "5 V on most systems"
+  },
+  {
+   "item": "PCM ground voltage drop",
+   "value": "About 0.1 V or less (typical)"
+  },
+  {
+   "item": "Open NTC temperature sensor circuit",
+   "value": "Reads about -40 F"
+  },
+  {
+   "item": "Barometric pressure at sea level",
+   "value": "About 29.9 in. Hg (101 kPa)"
+  },
+  {
+   "item": "EVAP monitor fuel level",
+   "value": "About 15% to 85% (typical)"
+  },
+  {
+   "item": "EVAP smoke test pressure",
+   "value": "Under about 1 psi; often near 0.5 psi"
+  },
+  {
+   "item": "High-speed CAN resistance",
+   "value": "About 60 ohms at terminals 6 and 14"
+  },
+  {
+   "item": "Port injector turn-off spike",
+   "value": "About 60 V or more (typical)"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Leakage test: air heard at the tailpipe?",
+   "back": "Leaking exhaust valve."
+  },
+  {
+   "area": "A",
+   "front": "Leakage test: air heard at the oil fill opening?",
+   "back": "Worn rings or a damaged piston or cylinder."
+  },
+  {
+   "area": "A",
+   "front": "Low compression that rises with oil in the cylinder?",
+   "back": "Worn piston rings."
+  },
+  {
+   "area": "A",
+   "front": "Blue smoke only at startup?",
+   "back": "Worn valve stem seals."
+  },
+  {
+   "area": "A",
+   "front": "Vacuum falls slowly at a steady 2,500 rpm?",
+   "back": "Restricted exhaust."
+  },
+  {
+   "area": "A",
+   "front": "What does a low peak in a starter current waveform show?",
+   "back": "A cylinder with low compression."
+  },
+  {
+   "area": "B",
+   "front": "Both cylinders on one waste-spark coil misfire?",
+   "back": "Coil or its primary circuit."
+  },
+  {
+   "area": "B",
+   "front": "High firing voltage on one cylinder?",
+   "back": "Wide gap, open wire or lean mixture."
+  },
+  {
+   "area": "B",
+   "front": "Low firing voltage on one cylinder?",
+   "back": "Fouled plug, shorted wire, small gap or low compression."
+  },
+  {
+   "area": "B",
+   "front": "Primary current rises almost straight up?",
+   "back": "Shorted turns in the coil primary winding."
+  },
+  {
+   "area": "B",
+   "front": "No spark, no injector pulse, 0 rpm while cranking?",
+   "back": "Check the crankshaft position sensor, its wiring and its target."
+  },
+  {
+   "area": "C",
+   "front": "Fuel trim high at idle, normal at 2,500 rpm?",
+   "back": "Vacuum leak."
+  },
+  {
+   "area": "C",
+   "front": "Fuel trim normal at idle, high under load?",
+   "back": "Low fuel volume or a MAF sensor that reads low."
+  },
+  {
+   "area": "C",
+   "front": "What drives the high-pressure pump on most GDI engines?",
+   "back": "A camshaft lobe."
+  },
+  {
+   "area": "C",
+   "front": "Wastegate stuck closed causes what?",
+   "back": "Overboost."
+  },
+  {
+   "area": "C",
+   "front": "What should follow throttle body cleaning?",
+   "back": "An idle or throttle relearn."
+  },
+  {
+   "area": "D",
+   "front": "Symptom of an EGR valve stuck open?",
+   "back": "Rough idle or stalling, with low vacuum."
+  },
+  {
+   "area": "D",
+   "front": "Symptom of EGR that does not flow?",
+   "back": "Spark knock and high NOx."
+  },
+  {
+   "area": "D",
+   "front": "Hard start just after refueling?",
+   "back": "EVAP purge valve stuck open."
+  },
+  {
+   "area": "D",
+   "front": "Downstream oxygen sensor copies the upstream sensor?",
+   "back": "Low converter efficiency; check for exhaust leaks first."
+  },
+  {
+   "area": "D",
+   "front": "What does a plugged PCV system cause?",
+   "back": "Crankcase pressure, oil leaks and sludge."
+  },
+  {
+   "area": "E",
+   "front": "How is a permanent DTC erased?",
+   "back": "By the PCM, after its monitor runs and passes."
+  },
+  {
+   "area": "E",
+   "front": "What does a flashing MIL mean?",
+   "back": "A misfire that can damage the converter."
+  },
+  {
+   "area": "E",
+   "front": "Several sensors read wrong and 5-volt reference is low?",
+   "back": "Unplug sensors one at a time to find the short."
+  },
+  {
+   "area": "E",
+   "front": "What should MAP read with the key on and engine off?",
+   "back": "Barometric pressure."
+  },
+  {
+   "area": "E",
+   "front": "Coolant sensor check with no scan code?",
+   "back": "Compare it with intake and outside air temperature after a cold soak."
+  },
+  {
+   "area": "E",
+   "front": "What resets the readiness monitors?",
+   "back": "Clearing codes, and often disconnecting the battery."
+  },
+  {
+   "area": "E",
+   "front": "Low injector turn-off spike on one cylinder?",
+   "back": "Shorted turns in that injector."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a8-001",
+   "area": "A",
+   "q": "A vacuum gauge on a warm engine at idle and sea level reads a steady 12 in. Hg. The normal reading for this engine is 19 in. Hg. Technician A says that late valve timing could be the cause. Technician B says that one burned exhaust valve could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Late valve timing lowers the vacuum from all cylinders equally, so the needle is low and steady. One burned valve makes the needle drop at regular intervals."
+  },
+  {
+   "id": "a8-002",
+   "area": "A",
+   "q": "Cranking compression on a four-cylinder engine is 90 to 95 psi on all cylinders. The specification is 160 to 180 psi. A wet test raises each reading by only about 5 psi. Which of these is the MOST likely cause?",
+   "choices": [
+    "A timing chain that has jumped teeth",
+    "Worn piston rings on all cylinders",
+    "A leaking exhaust valve on one cylinder",
+    "A head gasket leaking between two cylinders"
+   ],
+   "answer": 0,
+   "why": "Even, low readings that oil does not improve point to valve timing. Worn rings would improve with oil, and the other two faults would affect only one or two cylinders."
+  },
+  {
+   "id": "a8-003",
+   "area": "A",
+   "q": "During a cylinder leakage test, cylinder 2 shows 45 percent leakage at top dead center on the compression stroke. Air is heard coming from the spark plug hole of cylinder 3. Which of these is the cause?",
+   "choices": [
+    "A leaking exhaust valve in cylinder 2",
+    "A head gasket leaking between the cylinders",
+    "A leaking intake valve in cylinder 3",
+    "A set of worn piston rings in cylinder 2"
+   ],
+   "answer": 1,
+   "why": "Air passes directly into the next cylinder through a failed head gasket or a crack between them. A leaking exhaust valve is heard at the tailpipe, and worn rings at the oil fill opening."
+  },
+  {
+   "id": "a8-004",
+   "area": "A",
+   "q": "An engine gives a puff of blue smoke when it is started after sitting overnight. The smoke clears in less than a minute. Technician A says that a leaking fuel injector could be the cause. Technician B says that worn valve stem seals could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Oil seeps past worn seals while the engine sits and burns at startup, which makes blue smoke. A leaking injector causes a rich start with black smoke."
+  },
+  {
+   "id": "a8-005",
+   "area": "A",
+   "q": "A power balance test shows that cylinder 2 is not contributing. The coil, spark plug and injector from cylinder 2 are moved to cylinder 5, but the misfire stays on cylinder 2. The coil and injector control signals are normal. What should be done next?",
+   "choices": [
+    "Replace the coil for cylinder 2",
+    "Replace the spark plugs on all cylinders",
+    "Test the compression on cylinder 2",
+    "Replace the injectors on all cylinders"
+   ],
+   "answer": 2,
+   "why": "The parts that supply spark and fuel work in another cylinder and are being controlled correctly, so a mechanical check of cylinder 2 is next."
+  },
+  {
+   "id": "a8-006",
+   "area": "A",
+   "q": "All cylinders have normal cranking compression. Running compression at idle is 75 psi on three cylinders and 30 psi on cylinder 4. Technician A says that a worn intake camshaft lobe on cylinder 4 could be the cause. Technician B says that the cylinder 4 reading is normal for a running compression test. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Running compression shows how well a cylinder breathes, and a worn lobe limits the air it takes in. Running readings are normally lower than cranking readings, but they should be similar between cylinders."
+  },
+  {
+   "id": "a8-007",
+   "area": "A",
+   "q": "An engine with oil-operated variable valve timing has a code for camshaft position over-advanced. The vehicle is far past its oil change interval. What should be checked first?",
+   "choices": [
+    "Camshaft phaser and its lock pin",
+    "Crankshaft position sensor air gap",
+    "Timing chain and guide wear",
+    "Oil level, condition and viscosity"
+   ],
+   "answer": 3,
+   "why": "The phaser depends on clean oil of the correct grade and pressure, and checking it is quick and simple. Low, dirty or wrong oil can cause this code before any part has failed."
+  },
+  {
+   "id": "a8-008",
+   "area": "A",
+   "q": "The exhaust valve clearance on an engine with solid lifters is less than specified. Technician A says that the valves could burn. Technician B says that the valve train will make a loud ticking noise. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Too little clearance can hold a valve off its seat when hot, so it cannot pass its heat to the seat. Ticking comes from too much clearance."
+  },
+  {
+   "id": "a8-009",
+   "area": "A",
+   "q": "An engine overheats at idle. The scan tool commands the electric cooling fan on, and the fan relay clicks. With the fan connector attached, there is 12.5 V at the motor feed terminal and 0.05 V at the ground terminal, but the fan does not turn. Which of these is the cause?",
+   "choices": [
+    "A failed cooling fan motor",
+    "A failed cooling fan relay",
+    "A failed coolant temperature sensor",
+    "An open ground wire to the fan motor"
+   ],
+   "answer": 0,
+   "why": "The motor has full voltage and a good ground, so it should run. An open ground wire would show close to battery voltage on the ground terminal."
+  },
+  {
+   "id": "a8-010",
+   "area": "A",
+   "q": "The active grille shutters on a vehicle are stuck in the closed position. Technician A says that high engine temperature while towing in hot weather could result. Technician B says that high A/C condenser pressure could result. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Closed shutters limit airflow through both the radiator and the condenser. Both effects are worst when heat load is high."
+  },
+  {
+   "id": "a8-011",
+   "area": "A",
+   "q": "With the fuel and ignition disabled, a scope and amp clamp record starter current while an engine cranks. One current peak in each firing cycle is much lower than the others. What does this indicate?",
+   "choices": [
+    "High resistance in the starter cable",
+    "Low compression in one cylinder",
+    "Excessive drag from the starter motor",
+    "Low state of charge in the battery"
+   ],
+   "answer": 1,
+   "why": "The starter works hardest as each cylinder comes up on compression, so a low peak means a cylinder that is easy to turn. The other faults would change the entire pattern."
+  },
+  {
+   "id": "a8-012",
+   "area": "A",
+   "q": "A vehicle has transmission, stability control and engine codes stored, and all started on the same day. With the engine running, battery voltage is 11.3 V. Technician A says that the number of codes shows that the PCM has failed. Technician B says that each code should be diagnosed separately before the charging system is tested. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Low system voltage can cause false codes in many modules at once. Repair the charging fault first, clear the codes, and then see which ones return."
+  },
+  {
+   "id": "a8-013",
+   "area": "A",
+   "q": "An engine has a deep knocking noise under light load. The noise almost disappears when the cylinder 3 injector is disabled. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn hydraulic valve lifter",
+    "A loose torque converter bolt",
+    "A worn connecting rod bearing",
+    "A stretched camshaft timing chain"
+   ],
+   "answer": 2,
+   "why": "Disabling the cylinder removes the combustion load from its rod bearing, so the knock gets quieter. The other noises do not depend on the load from one cylinder."
+  },
+  {
+   "id": "a8-014",
+   "area": "A",
+   "q": "An engine cranks faster than normal with an even sound, but it does not start. Technician A says that starter current draw will be higher than normal. Technician B says that a broken timing belt could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "With the camshaft not turning, the cylinders build little compression, so the engine spins quickly and easily. Starter current is lower than normal, not higher."
+  },
+  {
+   "id": "a8-015",
+   "area": "B",
+   "q": "An amp clamp on the primary circuit of one ignition coil shows current jumping almost straight up to its limit. The other coils show a gradual ramp. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open circuit in the coil primary winding",
+    "High resistance in the coil primary circuit",
+    "A wide gap on the spark plug for that coil",
+    "Shorted turns in the coil primary winding"
+   ],
+   "answer": 3,
+   "why": "Normal winding inductance makes the current rise gradually, and shorted turns remove most of that effect. An open winding would give no current, and high resistance would give a lower peak."
+  },
+  {
+   "id": "a8-016",
+   "area": "B",
+   "q": "An engine with coil-on-plug ignition has a P0303 code. After the coils for cylinders 3 and 5 are exchanged and the codes are cleared, P0305 sets. Technician A says that the coil that is now on cylinder 5 should be replaced. Technician B says that the cylinder 3 fuel injector should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The misfire moved with the coil, so the coil is at fault. If the injector had failed, the misfire would have stayed on cylinder 3."
+  },
+  {
+   "id": "a8-017",
+   "area": "B",
+   "q": "A secondary ignition scope pattern at idle shows a firing voltage of 25 kV on one cylinder and 10 to 12 kV on the others. Which of these could be the cause?",
+   "choices": [
+    "A spark plug with a worn, wide gap",
+    "A spark plug fouled with carbon",
+    "A spark plug wire shorted to ground",
+    "A cylinder with low compression"
+   ],
+   "answer": 0,
+   "why": "More voltage is needed to jump a wide gap. Fouling, a grounded wire and low compression all make the spark easier to create or give it a shortcut, so firing voltage is lower."
+  },
+  {
+   "id": "a8-018",
+   "area": "B",
+   "q": "An engine has spark knock during moderate acceleration. Base timing and fuel octane are correct. Technician A says that an EGR system that does not flow could be the cause. Technician B says that heavy carbon deposits in the combustion chambers could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "EGR lowers combustion temperature, so a loss of flow can cause knock. Deposits raise the compression ratio and hold heat, which has the same effect."
+  },
+  {
+   "id": "a8-019",
+   "area": "B",
+   "q": "An engine cranks but has no spark, and scan data shows 0 rpm. The three-wire Hall-effect crankshaft sensor has its correct feed voltage and ground, and its reluctor is in good condition. The signal wire stays at 5 V while cranking. Touching the signal wire to ground repeatedly at the sensor connector makes an rpm reading appear. Which of these is the cause?",
+   "choices": [
+    "A failed powertrain control module",
+    "A failed crankshaft position sensor",
+    "An open in the sensor signal wire",
+    "An open in the sensor ground wire"
+   ],
+   "answer": 1,
+   "why": "Pulsing the wire by hand produced an rpm reading, so the wire and PCM can process a signal. The sensor has power and ground but is not switching."
+  },
+  {
+   "id": "a8-020",
+   "area": "B",
+   "q": "A four-cylinder engine with waste-spark ignition misfires on cylinders 1 and 4, which share a coil. Technician A says that a failed coil could be the cause. Technician B says that an open coil primary control wire could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Both cylinders lose spark if their shared coil fails or if its primary circuit is never switched. Check for a control signal before replacing the coil."
+  },
+  {
+   "id": "a8-021",
+   "area": "B",
+   "q": "An engine misfires under heavy load in damp weather. Inspection of the coil-on-plug system shows a thin black line down the outside of one spark plug insulator and a matching line inside its boot. What should be done?",
+   "choices": [
+    "Clean the spark plug and reuse the boot",
+    "Replace the plug and clean the old boot",
+    "Replace both the spark plug and the boot",
+    "Reduce the plug gap and reuse both parts"
+   ],
+   "answer": 2,
+   "why": "The line is a carbon track that conducts spark to ground. It forms on both parts, so leaving either one in place can quickly ruin the new part."
+  },
+  {
+   "id": "a8-022",
+   "area": "B",
+   "q": "A knock sensor that bolts to the engine block is being replaced. Technician A says that the tightening torque is not important as long as the sensor is snug. Technician B says that thread sealing tape should be wrapped around the bolt to improve the signal. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The sensor must be clamped at the specified torque against clean metal to sense vibration correctly. Tape or incorrect torque can change the signal and set codes or affect timing."
+  },
+  {
+   "id": "a8-023",
+   "area": "B",
+   "q": "A three-wire ignition coil with a built-in driver has no spark output. While cranking, there is 12 V at its feed wire, a good ground and a clean 0 to 5 V square-wave signal at its control wire. What should be replaced?",
+   "choices": [
+    "The PCM",
+    "The crankshaft sensor",
+    "The ignition relay",
+    "The ignition coil"
+   ],
+   "answer": 3,
+   "why": "The coil has power, ground and a trigger signal but gives no spark, so the coil is at fault. The trigger signal proves that the PCM and crankshaft sensor are working, and the feed voltage proves the relay is too."
+  },
+  {
+   "id": "a8-024",
+   "area": "B",
+   "q": "A secondary scope pattern shows that one cylinder has a high firing voltage and a spark line of 0.6 ms. The others have a spark line of 1.5 ms. Technician A says that a lean mixture in that cylinder could be the cause. Technician B says that a fuel-fouled spark plug in that cylinder could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A lean mixture is harder to ionize, so more coil energy is used to start the spark and less is left to keep it burning. A fouled plug lowers firing voltage and usually lengthens the spark line."
+  },
+  {
+   "id": "a8-025",
+   "area": "C",
+   "q": "An engine with a MAF sensor has long-term fuel trim of +22 percent at idle and +3 percent at 2,500 rpm. Technician A says that a leaking intake manifold gasket could be the cause. Technician B says that a weak fuel pump could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A vacuum leak is a large share of the air at idle but a small share at higher airflow, so trim improves with rpm. A weak pump shows up as trim that gets worse as fuel demand rises."
+  },
+  {
+   "id": "a8-026",
+   "area": "C",
+   "q": "An engine lacks power and has fuel trim of +4 percent at idle and +20 percent at high load. Fuel pressure stays within specification under load. Airflow on the scan tool is much lower than expected at wide-open throttle. Which of these is the MOST likely cause?",
+   "choices": [
+    "A contaminated mass airflow sensor",
+    "A restricted in-line fuel filter",
+    "A fuel injector that is leaking",
+    "A small intake manifold gasket leak"
+   ],
+   "answer": 0,
+   "why": "A dirty MAF sensor reports less air than enters, and the error grows with airflow, so the PCM must add fuel. Fuel pressure is good under load, which rules out the filter."
+  },
+  {
+   "id": "a8-027",
+   "area": "C",
+   "q": "A port-injected engine with a returnless fuel system cranks for a long time after sitting. Fuel rail pressure falls to zero within five minutes after shutdown. With the fuel supply line blocked off at the rail, the pressure still falls at the same rate. Which of these is the MOST likely cause?",
+   "choices": [
+    "A leaking fuel pump check valve",
+    "A leaking fuel injector",
+    "A leaking in-tank pressure regulator",
+    "A restricted fuel supply line"
+   ],
+   "answer": 1,
+   "why": "Blocking the supply line isolates the rail from the tank, so the pressure must be escaping at the rail through an injector. A bad check valve or in-tank regulator could not bleed down an isolated rail."
+  },
+  {
+   "id": "a8-028",
+   "area": "C",
+   "q": "A direct-injected engine lacks power. At high load, the commanded rail pressure is 2,200 psi and the actual pressure is 600 psi. The low-pressure supply to the high-pressure pump stays within specification during the test. Technician A says that a restricted low-pressure fuel filter could be the cause. Technician B says that a worn high-pressure pump follower or cam lobe could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The camshaft drives the high-pressure pump, so wear shortens the pump stroke and lowers rail pressure. The supply is in specification at the same load, so the filter is not restricting flow."
+  },
+  {
+   "id": "a8-029",
+   "area": "C",
+   "q": "The high-pressure fuel line on a gasoline direct injection engine is being serviced. Technician A says that a fitting can be loosened slightly while the engine idles to check for fuel flow. Technician B says that a one-time-use line can be reinstalled if its sealing ends look smooth. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Fuel at these pressures can penetrate the skin and start a fire, so the pressure must be relieved before any fitting is opened. One-time-use lines deform when tightened and may leak if reused."
+  },
+  {
+   "id": "a8-030",
+   "area": "C",
+   "q": "A fuel pump does not deliver enough pressure. At the pump connector, the feed wire has 12.3 V with the connector unplugged. With the pump connected and commanded on, the feed wire has 5.8 V, and the ground terminal has 0.05 V. Battery voltage is 12.4 V. Which of these is the cause?",
+   "choices": [
+    "High resistance in the pump ground circuit",
+    "An open winding inside the fuel pump motor",
+    "High resistance in the pump feed circuit",
+    "A restricted fuel filter after the fuel pump"
+   ],
+   "answer": 2,
+   "why": "The voltage drops only when current flows, so there is resistance between the battery and the pump. The low ground reading is good, and an open motor would draw no current and cause no drop."
+  },
+  {
+   "id": "a8-031",
+   "area": "C",
+   "q": "An engine has low power at high speed. At 2,500 rpm, exhaust pressure is 5 psi at the upstream oxygen sensor port and 0.3 psi at the port just after the catalytic converter. Which of these is the cause?",
+   "choices": [
+    "A restricted muffler or tailpipe",
+    "A leaking exhaust manifold gasket",
+    "A normal pressure drop in the converter",
+    "A restricted catalytic converter"
+   ],
+   "answer": 3,
+   "why": "High pressure before the converter with almost none after it places the restriction inside the converter. A plugged muffler would raise the pressure at both ports."
+  },
+  {
+   "id": "a8-032",
+   "area": "C",
+   "q": "An electronically controlled throttle body has been cleaned, and the engine now idles too fast. There are no vacuum leaks. Technician A says that the throttle plate stop screw should be adjusted to lower the idle speed. Technician B says that the throttle or idle relearn procedure should be performed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The PCM had learned to hold the throttle open farther to make up for deposits, and it must relearn the clean position. The factory stop screw is not an idle adjustment."
+  },
+  {
+   "id": "a8-033",
+   "area": "C",
+   "q": "A turbocharged gasoline engine has a low-boost (underboost) code. Any of these could be the cause EXCEPT:",
+   "choices": [
+    "a wastegate valve stuck closed",
+    "a wastegate valve stuck open",
+    "a split charge air cooler hose",
+    "a restricted exhaust system"
+   ],
+   "answer": 0,
+   "why": "A wastegate stuck closed sends all of the exhaust through the turbine and causes too much boost. The other faults lose boost or reduce the energy that drives the turbine."
+  },
+  {
+   "id": "a8-034",
+   "area": "C",
+   "q": "A technician puts 90 ml of gasoline and 10 ml of water into a 100 ml graduated cylinder, shakes it and lets it settle. The lower layer now measures 25 ml. About how much ethanol is in the 90 ml fuel sample?",
+   "choices": [
+    "10 ml",
+    "15 ml",
+    "25 ml",
+    "35 ml"
+   ],
+   "answer": 1,
+   "why": "Ethanol leaves the gasoline and joins the water, so the growth of the lower layer is the ethanol: 25 - 10 = 15 ml, or about 17 percent of the sample. The full 25 ml includes the water that was added."
+  },
+  {
+   "id": "a8-035",
+   "area": "C",
+   "q": "A front-wheel-drive vehicle with a MAF sensor hesitates and nearly stalls when accelerating in DRIVE but runs well in REVERSE. Which of these is the MOST likely cause?",
+   "choices": [
+    "A dirty sensing element in the MAF sensor",
+    "A restricted engine air filter element",
+    "A split in the air duct after the MAF sensor",
+    "A leaking fuel pressure regulator diaphragm"
+   ],
+   "answer": 2,
+   "why": "The engine rocks in opposite directions in DRIVE and REVERSE, so a split duct can open in only one of them and let in unmetered air. The other faults do not change with engine movement."
+  },
+  {
+   "id": "a8-036",
+   "area": "D",
+   "q": "An engine has oil leaks at several gaskets, and a gauge shows positive pressure in the crankcase at idle. Technician A says that a plugged PCV passage could be the cause. Technician B says that worn piston rings could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Crankcase pressure builds if the PCV system cannot remove normal blowby or if worn rings make more blowby than it can handle. Check the PCV system first because it is simple, then test the cylinders."
+  },
+  {
+   "id": "a8-037",
+   "area": "D",
+   "q": "A warm engine idles roughly and stalls, but it runs smoothly at highway speed. Manifold vacuum is low at idle. Which of these could be the cause?",
+   "choices": [
+    "An EGR passage plugged by carbon",
+    "An EGR valve that is stuck closed",
+    "An EGR solenoid winding that is open",
+    "An EGR valve held open by carbon"
+   ],
+   "answer": 3,
+   "why": "Exhaust gas is not wanted at idle, and it dilutes the mixture until the engine misfires or stalls. The other three faults stop EGR flow, which does not upset the idle."
+  },
+  {
+   "id": "a8-038",
+   "area": "D",
+   "q": "An engine has an EGR insufficient flow code. When a scan tool commands the EGR valve open at idle, the position sensor shows that the valve moves, but the idle does not change. Technician A says that plugged EGR passages could be the cause. Technician B says that an open in the EGR valve control circuit could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The valve opens, so its control circuit works, but no exhaust gas reaches the cylinders. Cleaning the passages is the likely repair."
+  },
+  {
+   "id": "a8-039",
+   "area": "D",
+   "q": "A vehicle has a P0420 catalyst efficiency code. What should be done before the converter is replaced?",
+   "choices": [
+    "Check for exhaust leaks and other codes",
+    "Replace both of the oxygen sensors",
+    "Clear the code and replace the fuel filter",
+    "Disconnect the battery to reset the PCM"
+   ],
+   "answer": 0,
+   "why": "An exhaust leak can give false sensor readings, and a misfire or rich condition will ruin a new converter. Sensors should be tested, not replaced as a guess."
+  },
+  {
+   "id": "a8-040",
+   "area": "D",
+   "q": "A secondary air injection system has an insufficient flow code. The electric air pump runs when commanded, but no air reaches the exhaust ports. Technician A says that open contacts in the pump relay could be the cause. Technician B says that an air control valve that is stuck closed could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The pump runs, so its relay is working. A control or check valve that is stuck closed or plugged blocks the air after the pump."
+  },
+  {
+   "id": "a8-041",
+   "area": "D",
+   "q": "An engine is hard to start and runs roughly for a short time, but only right after the fuel tank is filled. Which of these is the MOST likely cause?",
+   "choices": [
+    "An EVAP vent valve that is stuck open",
+    "An EVAP purge valve that is stuck open",
+    "A fuel cap seal that does not seal well",
+    "A fuel level sensor that reads too low"
+   ],
+   "answer": 1,
+   "why": "Filling the tank pushes vapor toward the canister, and a leaking purge valve lets the engine draw it in and become too rich. A bad cap seal or a vent stuck open causes a leak code, not a rich start."
+  },
+  {
+   "id": "a8-042",
+   "area": "D",
+   "q": "An EVAP system is being checked for a leak with a smoke machine. Technician A says that regulated shop air at 30 psi should be used so that small leaks are easier to see. Technician B says that the system should be tested at a very low pressure, under about 1 psi. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "EVAP parts are made for only inches of water pressure, and 30 psi can damage the tank, canister and sensors. An approved tester uses low pressure and, where specified, an inert gas."
+  },
+  {
+   "id": "a8-043",
+   "area": "D",
+   "q": "Scan data shows high vacuum in the fuel tank while the EVAP system is purging. The vent valve is commanded open. Which of these is the MOST likely cause?",
+   "choices": [
+    "A purge valve that is stuck closed",
+    "A fuel cap seal that is leaking",
+    "A blocked canister vent filter or hose",
+    "A vent valve that is stuck open"
+   ],
+   "answer": 2,
+   "why": "With the vent commanded open, fresh air should relieve tank vacuum, so a blocked vent path traps it. A leaking cap or a purge valve stuck closed would keep vacuum from building."
+  },
+  {
+   "id": "a8-044",
+   "area": "D",
+   "q": "An EVAP monitor has not run after a repair. The vehicle is driven every day, and no codes are stored. Technician A says that a fuel level that is too high or too low could be the cause. Technician B says that a missing cold-soak period could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "EVAP monitors run only when conditions such as fuel level, usually about 15 to 85 percent, and a cold start are met. The exact enable criteria are in the service information."
+  },
+  {
+   "id": "a8-045",
+   "area": "E",
+   "q": "Scan data shows -40 degrees F for engine coolant temperature on a warm engine. When the two sensor connector terminals are connected with a jumper wire, the reading changes to over 280 degrees F. Which of these is the cause?",
+   "choices": [
+    "An open in the sensor signal wire",
+    "A shorted coolant temperature sensor",
+    "A signal wire shorted to ground",
+    "An open coolant temperature sensor"
+   ],
+   "answer": 3,
+   "why": "The reading changed from one extreme to the other, so the wiring and PCM are good and the sensor is open. A broken signal wire would keep the reading at -40 degrees F."
+  },
+  {
+   "id": "a8-046",
+   "area": "E",
+   "q": "A vehicle has been repaired, but a permanent DTC is still stored. Technician A says that the permanent DTC can be erased with the clear-codes function of a scan tool. Technician B says that the permanent DTC can be erased by disconnecting the battery. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A permanent DTC is erased by the PCM itself after its own monitor runs and passes. This keeps codes from being cleared just before an emissions inspection."
+  },
+  {
+   "id": "a8-047",
+   "area": "E",
+   "q": "A customer says that the malfunction indicator lamp flashed during hard acceleration and then stayed on steadily. What does the flashing lamp indicate?",
+   "choices": [
+    "A misfire that could damage the converter",
+    "A leak that was found in the EVAP system",
+    "A monitor that has not finished running",
+    "A fault in the PCM data communication bus"
+   ],
+   "answer": 0,
+   "why": "A flashing MIL is used for a misfire severe enough to overheat the catalytic converter. Other emissions faults turn the lamp on without flashing."
+  },
+  {
+   "id": "a8-048",
+   "area": "E",
+   "q": "Several engine sensors have low-voltage codes. The shared 5-volt reference circuit measures 0.2 V. When the A/C pressure sensor is unplugged, the reference voltage returns to 5.0 V. Technician A says that a short inside the A/C pressure sensor could be the cause. Technician B says that the PCM should be replaced because its reference supply has failed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The reference recovered when the sensor was unplugged, so the sensor was pulling it down and the PCM supply is good. One shorted sensor can affect every sensor on the same reference circuit."
+  },
+  {
+   "id": "a8-049",
+   "area": "E",
+   "q": "An upstream zirconia oxygen sensor reads a steady 0.1 V on a running engine. When propane is added to the intake, the sensor quickly rises to 0.9 V. What does this indicate?",
+   "choices": [
+    "The sensor works and the mixture is rich",
+    "The sensor works and the mixture is lean",
+    "The sensor signal wire is shorted to ground",
+    "The sensor is contaminated and slow to react"
+   ],
+   "answer": 1,
+   "why": "Low voltage means lean, and the fast change with propane proves that the sensor and its circuit respond. Find the cause of the lean condition, such as a vacuum leak or low fuel pressure."
+  },
+  {
+   "id": "a8-050",
+   "area": "E",
+   "q": "A vehicle is in reduced-power mode. Accelerator pedal sensor 1 is specified to read twice the voltage of sensor 2 at all positions. At rest, sensor 1 reads 1.0 V and sensor 2 reads 0.5 V. With the pedal fully pressed, sensor 1 reads 3.6 V and sensor 2 reads 1.1 V. Technician A says that the readings are normal. Technician B says that a fault in one of the sensors or its circuit could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "At full pedal, sensor 2 should be 1.8 V, so the two signals do not agree. The PCM limits power because it cannot trust the driver's request."
+  },
+  {
+   "id": "a8-051",
+   "area": "E",
+   "q": "With the engine running and loads on, a DMM reads 0.6 V between a PCM power ground terminal and the battery negative post. The specification is 0.1 V or less. What should be done?",
+   "choices": [
+    "Replace the PCM and program the new unit",
+    "Replace the battery and clear its stored codes",
+    "Clean and repair the PCM ground connection",
+    "Repair the 5-volt reference circuit at the PCM"
+   ],
+   "answer": 2,
+   "why": "The reading is a voltage drop caused by resistance in the ground path, and it can shift sensor signals and cause strange faults. The PCM should not be judged until its power and grounds are good."
+  },
+  {
+   "id": "a8-052",
+   "area": "E",
+   "q": "A PCM has been diagnosed as faulty and is being replaced. Technician A says that the replacement may need the latest calibration for that vehicle. Technician B says that an immobilizer relearn may be needed before the engine will start. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "New modules often arrive without the vehicle's software, so they must be programmed for the VIN. Many security systems must also learn the new PCM."
+  },
+  {
+   "id": "a8-053",
+   "area": "E",
+   "q": "A V6 engine with one MAF sensor has lean codes for both banks. Any of these could be the cause EXCEPT:",
+   "choices": [
+    "a vacuum leak at the intake plenum",
+    "a fuel pump with low output volume",
+    "a MAF sensor that reads too little air",
+    "an exhaust leak ahead of one upstream sensor"
+   ],
+   "answer": 3,
+   "why": "An exhaust leak at one upstream sensor affects only that bank. The other faults affect the air or fuel for the whole engine."
+  },
+  {
+   "id": "a8-054",
+   "area": "E",
+   "q": "On a speed-density engine at sea level, barometric pressure is 29.9 in. Hg. With the key on and the engine off, the MAP sensor reads 22 in. Hg absolute. If the sensor also reads low with the engine running, how will this first affect fuel delivery?",
+   "choices": [
+    "The PCM will deliver too little fuel",
+    "The PCM will deliver too much fuel",
+    "The PCM will raise the fuel pressure",
+    "The PCM will turn off all injectors"
+   ],
+   "answer": 0,
+   "why": "The PCM uses manifold pressure to calculate air, so a falsely low reading looks like a light load and the injector pulse is shortened. Fuel trim then goes positive to make up for the lean mixture."
+  },
+  {
+   "id": "a8-055",
+   "area": "E",
+   "q": "An engine loses power for a moment on dry, smooth roads while the traction control lamp flashes. Engine fuel and ignition tests are normal. Technician A says that a torque reduction request from the traction control system could be the cause. Technician B says that an erratic wheel speed sensor signal could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A false wheel speed signal looks like wheel slip, so the brake module asks the PCM to reduce torque. Check the data in both modules before looking for an engine fault."
+  },
+  {
+   "id": "a8-056",
+   "area": "E",
+   "q": "A vehicle failed an emissions inspection because its readiness monitors were not complete. Codes were cleared the day before, and the vehicle has no faults. What should be done?",
+   "choices": [
+    "Clear the codes again and retest the vehicle",
+    "Drive it under the monitor enable conditions",
+    "Replace the sensors for incomplete monitors",
+    "Leave it idling until all the monitors are set"
+   ],
+   "answer": 1,
+   "why": "Clearing codes resets the monitors, and they complete only when their driving conditions are met. Clearing again would start the process over, and idling alone does not meet every condition."
+  },
+  {
+   "id": "a8-057",
+   "area": "E",
+   "q": "A scan tool will not communicate with any module on a high-speed CAN bus. At the data link connector, terminal 16 has 12.5 V, the grounds at terminals 4 and 5 are good, and resistance between terminals 6 and 14 with the battery disconnected is 60 ohms. Technician A says that the resistance shows that one terminating resistor is open. Technician B says that the data link connector has lost its battery feed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Sixty ohms is normal for two 120-ohm resistors in parallel, and terminal 16 has battery voltage. Look next for a bus wire shorted to power or ground, a module that is upsetting the bus, or a scan tool fault."
+  },
+  {
+   "id": "a8-058",
+   "area": "E",
+   "q": "Scope patterns of the port fuel injectors show a voltage spike of about 60 V when each injector turns off. One injector has a spike of only 25 V. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open circuit in that injector winding",
+    "A clogged nozzle on that injector tip",
+    "Shorted turns in that injector winding",
+    "A low fuel pressure at that injector"
+   ],
+   "answer": 2,
+   "why": "The spike comes from the collapse of the winding's magnetic field, and shorted turns make it weaker. An open winding gives no spike, and nozzle or pressure faults do not change it this way."
+  },
+  {
+   "id": "a8-059",
+   "area": "E",
+   "q": "An engine is hard to start after sitting overnight, and no codes are stored. Before starting, with the air at 70 degrees F, the intake air sensor reads 70 degrees F and the coolant sensor reads 140 degrees F. Technician A says that the coolant sensor circuit must be good because no code is stored. Technician B says that the PCM may deliver too little fuel for a cold start. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "After an overnight soak the two sensors should read about the same, so the coolant reading is wrong. The value is believable enough that a code may not set, but the PCM will not add enough fuel for a cold engine."
+  },
+  {
+   "id": "a8-060",
+   "area": "E",
+   "q": "A PCM has no power, and its main relay does not supply voltage. With the relay installed, its coil has 12 V on one side and a good ground on the other, and contact terminal 30 has 12 V. Terminal 87 has 0 V. Which of these is the cause?",
+   "choices": [
+    "An open fuse feeding terminal 30",
+    "An open relay coil control circuit",
+    "A short to power at terminal 87",
+    "A failed main relay"
+   ],
+   "answer": 3,
+   "why": "The coil has power and ground, and the contacts have a feed, yet nothing comes out, so the relay has failed. The fuse and control circuit are proven good by the readings."
+  }
+ ]
+}

@@ -1,0 +1,1269 @@
+{
+ "id": "a7",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This is the largest area of the test. It covers performance testing, reading pressures and temperatures, refrigerant handling from identification to charging, and the engine cooling and heater systems. Work from evidence: compare every reading with the ambient temperature, the label charge and the service specification before naming a part.",
+   "topics": [
+    {
+     "title": "Performance testing and gauge readings",
+     "points": [
+      "Record ambient temperature, humidity, engine speed, vent temperature and both pressures, then compare them with the chart for that vehicle.",
+      "High humidity raises normal vent temperature and high-side pressure, because condensing moisture adds heat load.",
+      "Both sides low usually means a low charge. Confirm by recovering and weighing the refrigerant.",
+      "Both sides high usually means poor condenser airflow, an overcharge, or air in the system.",
+      "Low side high with high side low, and little change with engine speed, means a weak compressor or one stuck at minimum displacement.",
+      "Low side very low or in a vacuum means a restriction: orifice tube, expansion valve, drier or liquid line. Frost or a sharp temperature drop marks the spot.",
+      "Static pressure (engine off, temperatures equalized) follows the pressure-temperature chart whenever any liquid is present. It does not show how much refrigerant is in the system."
+     ]
+    },
+    {
+     "title": "Refrigerant identification, recovery and storage",
+     "points": [
+      "Identify the refrigerant before connecting recovery equipment. Keep unknown or mixed refrigerant in a separate, marked container.",
+      "Air in otherwise pure refrigerant is not contamination by another refrigerant. Recycling equipment can purge it.",
+      "R-1234yf is mildly flammable and needs its own approved machine, leak detector and ventilation.",
+      "Use only approved refillable recovery cylinders, and never fill them beyond 80% of capacity.",
+      "Never refill a disposable cylinder. Recover what is left, make it unusable, and recycle the metal.",
+      "To test a tank for air, let it stabilize at a known temperature, then compare its pressure with the chart. A higher reading means non-condensable gas.",
+      "Section 609 certification is required to service vehicle A/C for payment. It is separate from ASE certification."
+     ]
+    },
+    {
+     "title": "Leak testing, evacuation, oil and charging",
+     "points": [
+      "Electronic detectors go below the suspected leak, moving slowly, because refrigerant is heavier than air.",
+      "Check for evaporator leaks with the blower off, at the case drain or another low opening.",
+      "Evacuation removes air and boils off moisture. It does not remove oil, metal or dirt.",
+      "After evacuation, a vacuum that rises and levels off suggests moisture. One that keeps rising suggests a leak.",
+      "Replace the oil that was removed with each part and during recovery. Too much oil hurts cooling, and too little damages the compressor.",
+      "Charge by weight to the underhood label. With the engine running, charge only into the low side.",
+      "After a compressor failure, replace the accumulator or drier and the metering device, and flush or replace the condenser as specified."
+     ]
+    },
+    {
+     "title": "Engine cooling system",
+     "points": [
+      "A pressure cap must hold its rated pressure and also let coolant return as the engine cools. A collapsed hose on a cold engine points to a stuck vacuum valve or plugged return hose.",
+      "A thermostat stuck open causes slow warm-up, weak heat and a low-temperature code. One stuck closed causes overheating.",
+      "A refractometer shows freeze protection. Use the correct scale for ethylene glycol or propylene glycol.",
+      "Voltage between the coolant and battery negative that jumps when a load turns on means that load has a poor ground.",
+      "Trouble at idle but not on the highway points to the fan. Trouble on the highway points to radiator flow or blocked ram air.",
+      "Use the coolant type the maker specifies and bleed the system. Trapped air causes poor heat and false temperature readings."
+     ]
+    },
+    {
+     "title": "Heater, fogging and electrified vehicles",
+     "points": [
+      "Both heater hoses hot with cool air points to a door or airflow problem. One hot and one cool points to low coolant flow in the core.",
+      "An oily, sweet-smelling film on the windshield with falling coolant level means a leaking heater core.",
+      "Fog without coolant loss can come from stuck recirculation, a plugged evaporator drain or wet carpet.",
+      "PTC heaters gain resistance as they warm, so current falls by itself. That is normal.",
+      "Hybrids and stop-start cars use an electric auxiliary pump to keep heat flowing with the engine off.",
+      "Before touching orange cables: disconnect, wait the specified time, then prove zero volts with a rated meter and high-voltage gloves."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Cools on the highway, warm at idle, high side very high",
+     "cause": "Poor condenser airflow. Check fan operation, shroud and fins; a water mist that quickly lowers the pressure supports this."
+    },
+    {
+     "symptom": "Low side high, high side low",
+     "cause": "Worn compressor or minimum displacement. Raise engine speed and see whether the readings separate."
+    },
+    {
+     "symptom": "Low side near zero or in a vacuum",
+     "cause": "Restriction or a nearly empty system. Compare static pressure with the chart and look for a frost spot."
+    },
+    {
+     "symptom": "High side high with correct charge weight",
+     "cause": "Air in the system or poor condenser airflow. Compare static pressure with the chart after temperatures equalize."
+    },
+    {
+     "symptom": "Weak airflow with a fast, loud blower",
+     "cause": "Plugged cabin filter or iced evaporator. Remove the filter and retest."
+    },
+    {
+     "symptom": "Lukewarm heat, engine at normal temperature",
+     "cause": "Restricted heater core, or a door not reaching full hot. Measure both heater hoses."
+    },
+    {
+     "symptom": "Heat fades at stops when the engine shuts off",
+     "cause": "Auxiliary coolant pump not running. Command it with a scan tool and check power and ground."
+    }
+   ],
+   "traps": [
+    "A static pressure that matches the chart does not mean the system is full. It only shows that some liquid is present.",
+    "Evacuation does not clean a system. Metal and sludge need flushing or new parts.",
+    "A new compressor may come with a full system oil charge. Adjust the amount before installing it.",
+    "A safe high-voltage system is one you measured, not one you only switched off."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers the parts that refrigerant flows through, and the devices that protect them. Know what each part does to pressure, temperature and refrigerant state, and you can predict how its failure will look on the gauges. Protection devices that do their job are a symptom, not the fault.",
+   "topics": [
+    {
+     "title": "Compressor, clutch and drive",
+     "points": [
+      "Set the clutch air gap with shims behind the hub: removing shims closes the gap, and adding shims opens it.",
+      "Too large a gap causes slipping under load. Too small a gap causes drag when the clutch is off.",
+      "Measure the gap at several places around the plate to find a bent hub.",
+      "Clutchless compressors turn all the time. Their drive hub is made to break if the compressor seizes.",
+      "A belt that is too long moves the automatic tensioner to the end of its range.",
+      "A noise that stops when the clutch engages usually comes from the pulley bearing."
+     ]
+    },
+    {
+     "title": "Displacement control and evaporator temperature",
+     "points": [
+      "A variable compressor changes stroke to match demand instead of cycling a clutch.",
+      "An electronic control valve is driven by a module. Most default to minimum stroke when the valve is unplugged.",
+      "A compressor stuck at full stroke can ice the evaporator. One stuck at minimum stroke cools poorly.",
+      "Fixed compressors are cycled by a pressure switch or an evaporator temperature sensor to prevent ice.",
+      "Iced fins block airflow, so the air gets weaker and may turn warm until the ice melts."
+     ]
+    },
+    {
+     "title": "Metering devices, driers and heat exchangers",
+     "points": [
+      "An expansion valve controls evaporator superheat. A sensing bulb that reads warm makes the valve open more.",
+      "An expansion valve stuck open gives a high low side and almost no superheat. One stuck closed gives a low low side and high superheat.",
+      "An orifice tube has a fixed opening and is used with an accumulator on the low side.",
+      "A receiver/drier sits on the high side and is used with an expansion valve. In many cars it is built into the condenser.",
+      "Replace the drier or accumulator if the system was left open, if desiccant has come loose, or after a compressor failure.",
+      "An internal heat exchanger (IHX) moves heat from the liquid line to the suction line. An internal leak in it acts like a weak compressor."
+     ]
+    },
+    {
+     "title": "Protection devices, lines and seals",
+     "points": [
+      "A low-pressure cutoff protects the compressor when the charge and oil flow are low.",
+      "A high-pressure cutoff stops the compressor. Look for airflow, overcharge or air before blaming the switch.",
+      "The relief valve vents only at extreme pressure. Find out why the pressure got that high.",
+      "Replace O-rings and sealing washers whenever a joint is opened, and coat them with the specified oil.",
+      "Service port caps are a secondary seal, so replace any that are missing.",
+      "Keep the condenser air seals and dams in place so that air goes through the core and not around it."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Clutch slips under load with good coil voltage",
+     "cause": "Air gap too large or worn surfaces. Measure the gap at several points."
+    },
+    {
+     "symptom": "Pulley turns but the clutchless compressor shaft does not",
+     "cause": "Broken drive hub from a seized compressor. Try to turn the shaft by hand."
+    },
+    {
+     "symptom": "Suction line very cold and wet back to the compressor",
+     "cause": "Evaporator flooding: expansion valve stuck open or sensing bulb loose. Measure superheat."
+    },
+    {
+     "symptom": "Compressor cuts out at high pressure, then returns",
+     "cause": "High-pressure protection is working. Check condenser airflow and charge."
+    },
+    {
+     "symptom": "Clear water on the passenger carpet",
+     "cause": "Plugged evaporator drain. Clear the tube and see whether water runs out under the car."
+    },
+    {
+     "symptom": "Cooling fades on long trips, airflow drops",
+     "cause": "Evaporator icing. Check the evaporator sensor reading and compressor control."
+    }
+   ],
+   "traps": [
+    "Bypassing a low-pressure switch is only a brief test. If the clutch then engages, the usual fault is a low charge, not the switch.",
+    "Thread sealant does not belong on A/C fittings. They seal at the O-ring or flare.",
+    "An electric compressor needs its specified non-conductive oil. A small amount of the wrong oil or dye can cause an isolation fault."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers blowers, clutch circuits, fans, doors, sensors and automatic temperature control. Most questions give you a voltage, a scan value or a symptom and ask where the fault lies. Split each circuit into input, module, output, power and ground, and test which part has failed.",
+   "topics": [
+    {
+     "title": "Blower and clutch circuits",
+     "points": [
+      "A resistor-type blower that works only on HIGH has an open resistor or thermal fuse. Check motor current and airflow before fitting a new one.",
+      "Battery voltage on both blower terminals with the motor not turning means an open on the ground side.",
+      "Voltage drop must be measured with the circuit operating. Find whether the loss is on the feed side or the ground side.",
+      "A shorted clutch diode blows the fuse. An open diode lets voltage spikes into other electronics.",
+      "If bypassing a relay runs the load, the load and its wiring are good. Check the relay and its control side.",
+      "A higher than normal current draw points to a dragging motor. Lower than normal points to resistance or restricted airflow."
+     ]
+    },
+    {
+     "title": "Compressor and fan control by modules",
+     "points": [
+      "The module checks pressure, coolant temperature, throttle position, evaporator temperature and ambient temperature before it turns on the compressor.",
+      "Compressor cutoff at wide-open throttle or with an overheated engine is normal.",
+      "Compare the A/C request, the command and the actual result on the scan tool to find the failed step.",
+      "A 5-volt reference that recovers when a sensor is unplugged means the sensor is shorted.",
+      "Many fan modules run at full speed when the command signal is lost.",
+      "Low or high refrigerant pressure can keep the relay off with no electrical fault."
+     ]
+    },
+    {
+     "title": "Doors, actuators, cables and vacuum",
+     "points": [
+      "Clicking behind the dash after a setting change usually means stripped actuator gears.",
+      "After replacing an actuator or module, run the calibration or relearn procedure.",
+      "Vacuum doors that move to defrost under load point to a check valve or reservoir that does not hold.",
+      "Defrost is the usual default position, so that the windshield stays clear if control is lost.",
+      "A vacuum diaphragm should hold the vacuum you apply with a hand pump.",
+      "A cable control that springs back before full travel needs adjustment or rerouting."
+     ]
+    },
+    {
+     "title": "Automatic temperature control and networks",
+     "points": [
+      "The in-car sensor needs air drawn across it. Test the aspirator with a small piece of paper at the grille.",
+      "NTC sensors read very cold when open and very hot when shorted.",
+      "An evaporator sensor that reads too warm causes icing. One that reads too cold keeps the compressor off.",
+      "Sunload sensors can set a code in a dark shop. Test them in bright light.",
+      "Low blower speed on a cold start in AUTO is normal until the coolant warms.",
+      "If one module is missing from the network and the rest respond, check its power and ground first.",
+      "On dual-zone cars, a temperature difference between sides can be a low charge as well as a door fault."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Blower works on HIGH only",
+     "cause": "Open blower resistor or thermal fuse. Check motor current draw too."
+    },
+    {
+     "symptom": "Clutch fuse blows when A/C is commanded",
+     "cause": "Shorted diode, coil or wiring. Measure the coil with the diode disconnected."
+    },
+    {
+     "symptom": "Air moves to defrost on hills",
+     "cause": "Loss of vacuum storage. Test the check valve and reservoir with a hand pump."
+    },
+    {
+     "symptom": "One zone stuck at one temperature with clicking",
+     "cause": "Failed blend door actuator. Watch commanded and actual position on a scan tool."
+    },
+    {
+     "symptom": "Scan shows no A/C request when the button is pressed",
+     "cause": "Failed panel switch or its input circuit. Check the switch before the relay or clutch."
+    },
+    {
+     "symptom": "ATC overcools the cabin",
+     "cause": "In-car sensor reading warm or its aspirator tube off. Compare scan data with a thermometer."
+    },
+    {
+     "symptom": "Cooling fan runs at full speed all the time",
+     "cause": "Lost fan command signal or a stored fault. Check the control wire at the fan module."
+    }
+   ],
+   "traps": [
+    "A stored code names a circuit or a condition, not always a bad part.",
+    "A voltage reading with the circuit off proves little. Test under load.",
+    "Do not replace an actuator for a side-to-side temperature difference until the charge is confirmed."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "R-134a static pressure at 70°F",
+   "value": "About 71 psi"
+  },
+  {
+   "item": "R-134a static pressure at 80°F",
+   "value": "About 87 psi"
+  },
+  {
+   "item": "R-134a static pressure at 90°F",
+   "value": "About 104 psi"
+  },
+  {
+   "item": "R-1234yf static pressure",
+   "value": "Close to R-134a, slightly higher at shop temperatures; use its own chart"
+  },
+  {
+   "item": "R-134a low side, running, about 80°F ambient (typical)",
+   "value": "25-45 psi"
+  },
+  {
+   "item": "R-134a high side, running (typical rule of thumb)",
+   "value": "About 2.2 to 2.5 times ambient °F in psi"
+  },
+  {
+   "item": "Center vent temperature, dry 80°F day (typical)",
+   "value": "40-50°F"
+  },
+  {
+   "item": "Evaporator icing control point (typical)",
+   "value": "Just above 32°F at the core"
+  },
+  {
+   "item": "Deep vacuum target (typical)",
+   "value": "500 microns or less"
+  },
+  {
+   "item": "Evacuation time (typical)",
+   "value": "At least 30 minutes, longer if the system was open"
+  },
+  {
+   "item": "Maximum fill of a recovery cylinder",
+   "value": "80% of capacity"
+  },
+  {
+   "item": "Clutch air gap (typical)",
+   "value": "0.014-0.030 inch; check the specification"
+  },
+  {
+   "item": "Clutch coil resistance (typical 12 V)",
+   "value": "About 3-5 ohms"
+  },
+  {
+   "item": "Voltage drop across a closed relay contact (typical limit)",
+   "value": "About 0.2 volt or less"
+  },
+  {
+   "item": "Coolant freeze point, 50/50 ethylene glycol",
+   "value": "About -34°F"
+  },
+  {
+   "item": "Pressure cap effect on boiling point",
+   "value": "About +3°F for each 1 psi"
+  },
+  {
+   "item": "Coolant-to-ground voltage (typical limit)",
+   "value": "About 0.1 volt, with loads on"
+  },
+  {
+   "item": "High-speed CAN bus resistance, power off",
+   "value": "About 60 ohms"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Both gauges low",
+   "back": "Most often a low charge. Find the leak, then charge by weight."
+  },
+  {
+   "area": "A",
+   "front": "Both gauges high",
+   "back": "Poor condenser airflow, overcharge, or air in the system."
+  },
+  {
+   "area": "A",
+   "front": "Low side high, high side low",
+   "back": "Weak compressor or minimum displacement."
+  },
+  {
+   "area": "A",
+   "front": "What does static pressure tell you?",
+   "back": "Whether any liquid is present and whether air is mixed in. It does not tell you the amount of charge."
+  },
+  {
+   "area": "A",
+   "front": "Vacuum rises, then levels off",
+   "back": "Moisture is still boiling in the system. Keep evacuating, and replace the drier if needed."
+  },
+  {
+   "area": "A",
+   "front": "Vacuum rises and keeps rising",
+   "back": "There is a leak to atmosphere."
+  },
+  {
+   "area": "A",
+   "front": "What does evacuation remove?",
+   "back": "Air and moisture. It does not remove debris or oil."
+  },
+  {
+   "area": "A",
+   "front": "Where do you probe for an evaporator leak?",
+   "back": "At the case drain or another low opening, with the blower off."
+  },
+  {
+   "area": "A",
+   "front": "Heater inlet hose hot, outlet hose much cooler",
+   "back": "Low flow through the heater core, usually a partly plugged core."
+  },
+  {
+   "area": "A",
+   "front": "Upper radiator hose collapses as the engine cools",
+   "back": "The cap vacuum valve is stuck or the recovery hose is plugged."
+  },
+  {
+   "area": "A",
+   "front": "What does PTC mean?",
+   "back": "Positive temperature coefficient: resistance rises as the heater warms, so current falls."
+  },
+  {
+   "area": "B",
+   "front": "How do you reduce a clutch air gap?",
+   "back": "Remove shims from behind the hub."
+  },
+  {
+   "area": "B",
+   "front": "Expansion valve stuck open",
+   "back": "High low-side pressure, near-zero superheat and a cold, wet suction line."
+  },
+  {
+   "area": "B",
+   "front": "Expansion valve stuck closed",
+   "back": "Low low-side pressure or a vacuum, and high superheat."
+  },
+  {
+   "area": "B",
+   "front": "Accumulator or receiver/drier: which side?",
+   "back": "Accumulator: low side, used with an orifice tube. Receiver/drier: high side, used with an expansion valve."
+  },
+  {
+   "area": "B",
+   "front": "When must the drier be replaced?",
+   "back": "After a long time open, compressor failure, loose desiccant, or moisture contamination."
+  },
+  {
+   "area": "B",
+   "front": "What does the IHX do?",
+   "back": "It moves heat from the liquid line to the suction vapor, for better subcooling and efficiency."
+  },
+  {
+   "area": "B",
+   "front": "Oil for a high-voltage electric compressor",
+   "back": "Only the specified non-conductive oil, usually a POE type."
+  },
+  {
+   "area": "C",
+   "front": "Blower works only on HIGH",
+   "back": "Open resistor block or its thermal fuse."
+  },
+  {
+   "area": "C",
+   "front": "Battery voltage at both motor terminals, motor stopped",
+   "back": "The ground side of the circuit is open."
+  },
+  {
+   "area": "C",
+   "front": "Shorted or open clutch diode: what happens?",
+   "back": "Shorted: the fuse blows. Open: voltage spikes when the clutch releases."
+  },
+  {
+   "area": "C",
+   "front": "Open NTC sensor on the scan tool",
+   "back": "Reads extremely cold, often about -40°F."
+  },
+  {
+   "area": "C",
+   "front": "Shorted NTC sensor on the scan tool",
+   "back": "Reads extremely hot."
+  },
+  {
+   "area": "C",
+   "front": "Vacuum doors go to defrost on a hill",
+   "back": "The check valve or reservoir is not holding vacuum."
+  },
+  {
+   "area": "C",
+   "front": "Actuator replaced: what is the last step?",
+   "back": "Run the calibration or relearn so that the module learns the end stops."
+  },
+  {
+   "area": "C",
+   "front": "How do you test an in-car sensor aspirator?",
+   "back": "Hold a small piece of paper at the grille with the blower on. It should be pulled in."
+  },
+  {
+   "area": "C",
+   "front": "One module silent on a working network",
+   "back": "Check its fuses, power and ground before replacing it."
+  },
+  {
+   "area": "C",
+   "front": "Why does the compressor drop out at wide-open throttle?",
+   "back": "The engine module does this on purpose to free up engine power."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a7-001",
+   "area": "A",
+   "q": "A performance test is being run on a car with a correctly operating R-134a system. The ambient temperature is 85°F. Technician A says that high relative humidity will raise the center vent temperature that can be expected. Technician B says that high relative humidity will lower the high-side pressure that can be expected. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Condensing moisture on the evaporator uses up cooling capacity, so humid days give warmer vent air. The extra heat load raises high-side pressure; it does not lower it."
+  },
+  {
+   "id": "a7-002",
+   "area": "A",
+   "q": "An R-134a system cools poorly at 85°F ambient. At 1,500 rpm the low side reads 60 psi and the high side reads 130 psi, with the compressor driving. Raising engine speed barely changes either reading, and the recovered charge matches the label. Which of these is the MOST likely cause?",
+   "choices": [
+    "Restricted airflow through the condenser",
+    "A plugged screen at the orifice tube inlet",
+    "An overcharge of refrigerant in the system",
+    "Worn internal parts in the compressor"
+   ],
+   "answer": 3,
+   "why": "A high low side with a low high side, and little response to speed, means the compressor is not pumping. A plugged orifice tube would pull the low side down, and the other two would raise the high side."
+  },
+  {
+   "id": "a7-003",
+   "area": "A",
+   "q": "An orifice-tube system cools poorly. With the cycling switch bypassed to keep the compressor on for a short test, the low side reads 4 psi and the high side is slightly below normal. Frost forms on the line just after the orifice tube. The charge was recovered and reinstalled by weight, with no change. What is the MOST likely cause?",
+   "choices": [
+    "A low refrigerant charge",
+    "A slipping compressor clutch",
+    "A restricted orifice tube",
+    "A missing orifice tube O-ring"
+   ],
+   "answer": 2,
+   "why": "With the charge confirmed, a very low low side and frost at the orifice tube show that it is starving the evaporator. A missing O-ring or a slipping clutch would let the low side rise."
+  },
+  {
+   "id": "a7-004",
+   "area": "A",
+   "q": "A car idles in the shop at 85°F ambient with the A/C on MAX. The low side reads 48 psi and the high side reads 350 psi. The charge is the correct weight and overnight static pressure matched the temperature-pressure chart. Spraying water on the condenser quickly drops the high side to 220 psi. What should be checked first?",
+   "choices": [
+    "Air trapped in the refrigerant",
+    "Airflow across the condenser",
+    "Restriction in the orifice tube",
+    "Oil level in the compressor"
+   ],
+   "answer": 1,
+   "why": "The water did the job that moving air should be doing, so the fan, shroud, shutters and fins come first. The static pressure test already ruled out non-condensable air."
+  },
+  {
+   "id": "a7-005",
+   "area": "A",
+   "q": "A system that was repaired and dyed last year is low on refrigerant again. Technician A says that old dye around a fitting should be cleaned off before the fitting is called a current leak. Technician B says that the electronic detector probe should be moved slowly along the underside of lines and fittings. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Leftover dye can point to a leak that is already fixed, so clean it off and recheck. Refrigerant is heavier than air, so it collects below the leak."
+  },
+  {
+   "id": "a7-006",
+   "area": "A",
+   "q": "A technician suspects a small evaporator leak and wants to use an electronic leak detector without taking the case apart. Which method is MOST likely to find it?",
+   "choices": [
+    "Let the case sit with the blower off, then probe at the case drain",
+    "Run the blower on high, then probe at the center dash outlet",
+    "Run the A/C on MAX, then probe along the cowl air intake",
+    "Evacuate the system, then probe at the blower inlet"
+   ],
+   "answer": 0,
+   "why": "With the blower off, the heavy refrigerant pools in the bottom of the case, where the drain opening gives access. A running blower dilutes it, and a system under vacuum leaks inward."
+  },
+  {
+   "id": "a7-007",
+   "area": "A",
+   "q": "Before recovery, a refrigerant identifier shows that the refrigerant in a car is 99.8% R-134a and that the sample also contains 7% air. Technician A says that the refrigerant can be recovered with the shop's R-134a machine, which can purge the air. Technician B says that the refrigerant must go into a separate cylinder as contaminated refrigerant. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Air is a non-condensable gas that R-134a recycling equipment is designed to purge. The contaminated cylinder is for mixed or unknown refrigerants, and this refrigerant is pure."
+  },
+  {
+   "id": "a7-008",
+   "area": "A",
+   "q": "A car with weak A/C has been parked overnight at 80°F. Gauges connected with the engine off read 87 psi on both sides, which matches the R-134a temperature-pressure chart. What does this show?",
+   "choices": [
+    "The system holds the full charge listed on the label",
+    "The system is low by about half of its label charge",
+    "The compressor has failed and the pressures equalized",
+    "Some liquid refrigerant is present, but not how much"
+   ],
+   "answer": 3,
+   "why": "As long as any liquid remains, static pressure follows temperature, whether the system is nearly empty or full. The only way to know the charge is to recover and weigh it."
+  },
+  {
+   "id": "a7-009",
+   "area": "A",
+   "q": "A system is evacuated to 500 microns and the vacuum pump is valved off. Over 10 minutes the reading climbs to about 4,000 microns, then holds steady there. What is the MOST likely cause?",
+   "choices": [
+    "A fitting is leaking to atmosphere",
+    "The vacuum pump oil is contaminated",
+    "Moisture remains in the system",
+    "The compressor shaft seal is leaking"
+   ],
+   "answer": 2,
+   "why": "Trapped moisture boils off and raises the pressure, but only to a limit, so the reading levels out far below atmospheric pressure. An air leak would keep climbing toward atmospheric pressure."
+  },
+  {
+   "id": "a7-010",
+   "area": "A",
+   "q": "A compressor has failed internally and the orifice tube screen is packed with metal. All of the following belong in the repair EXCEPT:",
+   "choices": [
+    "installing a new orifice tube of the specified size",
+    "flushing the accumulator so that it can be reused",
+    "flushing or replacing the condenser as specified",
+    "setting the oil quantity to the maker's specification"
+   ],
+   "answer": 1,
+   "why": "An accumulator holds desiccant and a filter that cannot be flushed clean, so it must be replaced. The other steps are normal after a compressor failure."
+  },
+  {
+   "id": "a7-011",
+   "area": "A",
+   "q": "An R-1234yf system has been evacuated and is ready to charge. Technician A says that with the engine running, liquid refrigerant should be charged into the high side. Technician B says that the amount charged should be the weight listed on the underhood label. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Charge by weight to the label. The high side is above supply pressure when the compressor is running, and opening it can send high-pressure refrigerant back into the supply."
+  },
+  {
+   "id": "a7-012",
+   "area": "A",
+   "q": "A new compressor arrives with 8 oz of oil in it. The technician drains 3 oz from the old one. Service information says to install the new compressor with the amount drained from the old one plus 1/2 oz. What should be done?",
+   "choices": [
+    "Drain the new compressor, then put back 3 1/2 oz of new oil",
+    "Install the new compressor with the full 8 oz it came with",
+    "Pour 3 1/2 oz of oil into the new compressor on top of its 8 oz",
+    "Drain the new compressor, then put back 4 1/2 oz of new oil"
+   ],
+   "answer": 0,
+   "why": "The target is 3 + 1/2 = 3 1/2 oz in the compressor, because the rest of the oil is still spread through the system. Leaving all 8 oz in would overfill the system and hurt cooling."
+  },
+  {
+   "id": "a7-013",
+   "area": "A",
+   "q": "Airflow is weak from every outlet in every mode. The blower motor sounds as if it is spinning faster than normal, and its current draw on HIGH is below specification. What is the MOST likely cause?",
+   "choices": [
+    "Worn blower motor bushings",
+    "High resistance in the blower feed",
+    "A blend door stuck at full cold",
+    "A plugged cabin air filter"
+   ],
+   "answer": 3,
+   "why": "When a squirrel-cage fan is starved of air it does less work, so it speeds up and draws less current. Worn bushings or a poor feed would make the motor turn slower."
+  },
+  {
+   "id": "a7-014",
+   "area": "A",
+   "q": "A heater case must come out, which means removing the dash and the passenger airbag. Technician A says that the yellow airbag connectors can be checked with a test light while the battery is connected. Technician B says that work on the airbag can start as soon as the negative battery cable is off. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A test light can pass enough current to deploy an airbag. After the battery is disconnected, the specified wait is still needed so that the backup power supply can discharge."
+  },
+  {
+   "id": "a7-015",
+   "area": "A",
+   "q": "During a monthly check of a recovery/recharge machine, a certified 10.0 lb weight makes its refrigerant scale reading rise by only 9.0 lb. If this machine is used to charge a car that takes 1.8 lb, what will happen?",
+   "choices": [
+    "The car will get about 1.6 lb, an undercharge",
+    "The car will get 1.8 lb, as scale errors cancel out",
+    "The car will get about 2.0 lb, an overcharge",
+    "The machine will stop early, at about 0.9 lb"
+   ],
+   "answer": 2,
+   "why": "The scale reads 90% of the true weight, so when it shows that 1.8 lb has left the tank, 1.8 / 0.9 = 2.0 lb has really gone into the car. The scale must be recalibrated before use."
+  },
+  {
+   "id": "a7-016",
+   "area": "A",
+   "q": "A tank of recycled R-134a has been stored at a steady 80°F for a day. Its pressure is 112 psi, and the chart lists 87 psi for R-134a at 80°F. Technician A says that the tank contains air or another non-condensable gas. Technician B says that the test would be unreliable if the tank had just come in from a hot vehicle. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Pressure well above the chart value shows non-condensables. The comparison only works when the temperature of the refrigerant itself is known, so the tank has to stabilize first."
+  },
+  {
+   "id": "a7-017",
+   "area": "A",
+   "q": "A hybrid needs an electric A/C compressor. The high-voltage service disconnect has been removed and the specified wait time has passed. What should be done next?",
+   "choices": [
+    "Wearing leather work gloves, unplug the orange compressor connector",
+    "Wearing insulated gloves, check for zero volts with a suitably rated meter",
+    "Using a 12-volt test light, check the orange cables for stored voltage",
+    "Using a jumper wire, discharge the compressor terminals to the body"
+   ],
+   "answer": 1,
+   "why": "Never assume that the system is dead. Prove it with a meter rated for the voltage (CAT III or better) while wearing tested high-voltage gloves."
+  },
+  {
+   "id": "a7-018",
+   "area": "A",
+   "q": "Heater output is lukewarm. The engine runs at 198°F and the blend door moves to its full-hot stop. With the blower on HIGH, the heater inlet hose measures 190°F and the outlet hose measures 95°F. What is the MOST likely cause?",
+   "choices": [
+    "A partly plugged heater core",
+    "A thermostat that is stuck open",
+    "A leaking cooling system pressure cap",
+    "A recirculation door stuck on inside air"
+   ],
+   "answer": 0,
+   "why": "A large drop across the core means coolant is moving through it too slowly. A stuck-open thermostat would lower engine temperature, which is normal here."
+  },
+  {
+   "id": "a7-019",
+   "area": "A",
+   "q": "On cool, rainy days the inside of the windshield fogs up quickly. The coolant level is not dropping. Technician A says that the air inlet door could be stuck in the recirculation position. Technician B says that the evaporator case drain could be plugged. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Recirculation traps passenger moisture in the cabin, and a plugged drain leaves water in the case for the blower to pick up. The steady coolant level points away from the heater core."
+  },
+  {
+   "id": "a7-020",
+   "area": "A",
+   "q": "One meter lead is on the battery negative post and the other is dipped in the coolant. With the engine idling, the meter reads 0.05 volt. It jumps to 0.8 volt each time the electric cooling fan turns on. What is the MOST likely cause?",
+   "choices": [
+    "Worn-out corrosion inhibitors in the coolant",
+    "Combustion gas leaking into the coolant",
+    "An open cooling fan relay control circuit",
+    "A poor ground in the cooling fan circuit"
+   ],
+   "answer": 3,
+   "why": "Voltage that appears with one load shows that its current is finding a path to ground through the coolant. Depleted coolant would give a fairly steady reading, whatever is switched on."
+  },
+  {
+   "id": "a7-021",
+   "area": "A",
+   "q": "An engine runs at normal temperature, but the upper radiator hose is found collapsed each time the engine has cooled off. The hose is in good condition. What is the MOST likely cause?",
+   "choices": [
+    "A weak pressure spring in the pressure cap",
+    "A thermostat that opens at too low a temperature",
+    "A stuck vacuum valve in the pressure cap",
+    "An external leak at the radiator lower tank"
+   ],
+   "answer": 2,
+   "why": "As coolant cools it contracts, and the vacuum valve must open to draw coolant back from the reservoir. A weak spring or a leak would let pressure out but would not create a vacuum."
+  },
+  {
+   "id": "a7-022",
+   "area": "A",
+   "q": "Two technicians are discussing coolant testing. Technician A says that a hydrometer marked for ethylene glycol is accurate with propylene glycol coolant. Technician B says that coolant mixed at more than about 70% antifreeze transfers heat less well than a 50/50 mix. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Propylene glycol has a different density, so an ethylene glycol hydrometer misreads it. Too much antifreeze reduces heat transfer and also raises the freeze point."
+  },
+  {
+   "id": "a7-023",
+   "area": "A",
+   "q": "A car cools well at idle, but the high-side pressure climbs too high during steady highway driving. The charge is correct. Technician A says that an electric cooling fan that does not run could be the cause. Technician B says that active grille shutters that are stuck closed could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "At highway speed, ram air cools the condenser without help from the fan, so a dead fan shows up at idle. Closed shutters block that ram air."
+  },
+  {
+   "id": "a7-024",
+   "area": "A",
+   "q": "A hybrid has good cabin heat while the engine is running. At long stops with the engine off, the vent air soon turns cool even though the coolant in the engine is still hot. What is the MOST likely cause?",
+   "choices": [
+    "A heater core with restricted tubes",
+    "An auxiliary coolant pump that does not run",
+    "An engine thermostat that is stuck closed",
+    "A coolant temperature sensor that reads high"
+   ],
+   "answer": 1,
+   "why": "With the engine off, only the electric auxiliary pump moves hot coolant through the heater core. A restricted core would also give poor heat with the engine running."
+  },
+  {
+   "id": "a7-025",
+   "area": "A",
+   "q": "A vehicle has an electric PTC air heater. On a cold start, a current clamp on the heater feed reads 30 amps at first. The reading falls smoothly to 14 amps as the heater warms up, and the vent air is warm. What does this indicate?",
+   "choices": [
+    "The heater is operating normally",
+    "The heater has an element that is shorting",
+    "The heater feed has high resistance",
+    "The heater relay contacts are failing"
+   ],
+   "answer": 0,
+   "why": "PTC means positive temperature coefficient: resistance rises with heat, so current falls by itself as the element warms. No repair is needed."
+  },
+  {
+   "id": "a7-026",
+   "area": "B",
+   "q": "A high-voltage electric A/C compressor is being replaced on a hybrid. Technician A says that any PAG oil of the correct viscosity can be used in the system. Technician B says that any A/C leak dye can be added, because dye does not affect the compressor. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "These compressors need the specified non-conductive oil, usually a POE (ND-11 type). The wrong oil, or a dye with the wrong carrier, can lower the insulation resistance and set a high-voltage isolation fault."
+  },
+  {
+   "id": "a7-027",
+   "area": "B",
+   "q": "During long idling on a hot day, the high side climbs to 430 psi and the compressor clutch drops out. It re-engages when the pressure falls. The high-pressure switch is specified to open at 430 psi. Technician A says that the high-pressure switch should be replaced. Technician B says that the cause of the high pressure should be found, starting with condenser airflow. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The switch opened exactly where it should, protecting the system. The fault is whatever drives the pressure up, such as a fan that does not run or a blocked condenser."
+  },
+  {
+   "id": "a7-028",
+   "area": "B",
+   "q": "A compressor clutch will not engage at 80°F ambient. It engages when the low-pressure switch is bypassed for a moment. Gauges show 18 psi on both sides with the engine off. What should be done next?",
+   "choices": [
+    "Replace the low-pressure switch",
+    "Replace the clutch relay",
+    "Adjust the clutch air gap",
+    "Find and repair the refrigerant leak"
+   ],
+   "answer": 3,
+   "why": "At 80°F, a system with any liquid in it would read about 87 psi, so this one is nearly empty. The switch is correctly keeping the compressor off."
+  },
+  {
+   "id": "a7-029",
+   "area": "B",
+   "q": "A serpentine belt squeals when the A/C clutch engages. The automatic tensioner pointer sits past the end of its wear range, and the tensioner arm moves freely. All pulleys spin smoothly. What is the MOST likely cause?",
+   "choices": [
+    "A seized tensioner pivot",
+    "An oversized compressor pulley",
+    "A stretched or overlong belt",
+    "An overcharged A/C system"
+   ],
+   "answer": 2,
+   "why": "When a belt is too long, the tensioner moves to the end of its travel and can no longer hold tension. A larger pulley would take up slack, and the arm is known to move freely."
+  },
+  {
+   "id": "a7-030",
+   "area": "B",
+   "q": "A compressor clutch slips under heavy load. Coil voltage and current are normal. The air gap measures 0.045 inch, and the specification is 0.014 to 0.026 inch. The friction surfaces are in good condition. What should be done?",
+   "choices": [
+    "Add shims behind the clutch hub",
+    "Remove shims from behind the clutch hub",
+    "Replace the compressor front seal",
+    "Replace the clutch coil and relay"
+   ],
+   "answer": 1,
+   "why": "Taking out shims moves the hub closer to the pulley and closes the gap, so that the magnetic field can hold the plate. Adding shims would open the gap further."
+  },
+  {
+   "id": "a7-031",
+   "area": "B",
+   "q": "A car with a clutchless compressor has no cooling. The belt and compressor pulley turn, but the center of the compressor shaft does not turn. Equal pressures show on both gauges. What is the MOST likely cause?",
+   "choices": [
+    "The drive hub broke away because the compressor seized",
+    "The control solenoid is stuck in its minimum stroke position",
+    "The compressor relay has failed with its contacts open",
+    "The expansion valve has failed in its closed position"
+   ],
+   "answer": 0,
+   "why": "A clutchless compressor has a hub made to break so that a seized compressor does not destroy the belt drive. At minimum stroke the shaft would still turn with the pulley."
+  },
+  {
+   "id": "a7-032",
+   "area": "B",
+   "q": "A car with an externally controlled variable-displacement compressor cools well at first, then loses airflow on long drives as the evaporator ices over. The evaporator sensor reads accurately, and the module lowers its displacement command as the evaporator gets cold, but the low side stays at 14 psi. What is the MOST likely cause?",
+   "choices": [
+    "A compressor with leaking internal valves",
+    "An evaporator sensor with an open circuit",
+    "A cooling fan that is stuck on high speed",
+    "A control valve sticking at full displacement"
+   ],
+   "answer": 3,
+   "why": "The command drops but suction pressure does not rise, so the compressor is not destroking. Leaking compressor valves would raise the low side, not hold it low."
+  },
+  {
+   "id": "a7-033",
+   "area": "B",
+   "q": "A refrigerant line is being replaced. Technician A says that the new O-rings should be coated with the specified refrigerant oil before assembly. Technician B says that the flare and O-ring threads should be wrapped with PTFE tape to help them seal. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Oil lets the O-ring seat without twisting or tearing. These joints seal at the O-ring or flare face, not at the threads, and loose tape can clog the system."
+  },
+  {
+   "id": "a7-034",
+   "area": "B",
+   "q": "Which of these is the LEAST likely reason to replace an accumulator or receiver/drier?",
+   "choices": [
+    "The system sat open for two weeks after a crash",
+    "Desiccant beads were found at the orifice tube",
+    "The recovered charge was slightly below the label",
+    "The compressor failed and shed metal debris"
+   ],
+   "answer": 2,
+   "why": "A slightly low charge means a leak to find; it does not harm the drier. Long exposure to air, loose desiccant and compressor debris all mean the drier must be replaced."
+  },
+  {
+   "id": "a7-035",
+   "area": "B",
+   "q": "An expansion valve system cools poorly. The low side is high, the high side is near normal, and the suction line is sweating heavily all the way back to the compressor. Superheat at the evaporator outlet is 0°F. The charge is correct. What is the MOST likely cause?",
+   "choices": [
+    "An expansion valve stuck closed",
+    "An expansion valve stuck open",
+    "A restricted receiver/drier",
+    "A loose compressor drive belt"
+   ],
+   "answer": 1,
+   "why": "Zero superheat means liquid is leaving the evaporator because the valve feeds too much. A closed valve or a plugged drier would give a low low side and high superheat."
+  },
+  {
+   "id": "a7-036",
+   "area": "B",
+   "q": "Clear, odorless water runs onto the front passenger carpet during right turns on humid days with the A/C on. The coolant level is steady. What is the MOST likely cause?",
+   "choices": [
+    "A plugged evaporator case drain",
+    "A leaking heater core tube",
+    "A leaking evaporator core",
+    "A missing cabin air filter"
+   ],
+   "answer": 0,
+   "why": "Normal condensate that cannot drain builds up in the case and spills over in turns. Heater core leaks use coolant and are slick or sweet-smelling, and an evaporator core leaks refrigerant, not water."
+  },
+  {
+   "id": "a7-037",
+   "area": "B",
+   "q": "A car has an internal heat exchanger (IHX) in its refrigerant lines. Technician A says that the IHX moves heat from the warm liquid line to the cool suction vapor. Technician B says that an internal leak in the IHX can give pressure readings like those of a worn compressor. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The IHX adds subcooling to the liquid and superheat to the vapor. If the passages leak into each other, high-side refrigerant bypasses to the low side, which raises the low side and lowers the high side."
+  },
+  {
+   "id": "a7-038",
+   "area": "C",
+   "q": "A blower runs only on HIGH. The thermal fuse on the resistor block is open, and this is the second resistor block to fail in two months. What should be checked before another one is installed?",
+   "choices": [
+    "Blower switch contact resistance",
+    "Blend door actuator travel",
+    "HIGH-speed relay coil resistance",
+    "Blower motor current draw"
+   ],
+   "answer": 3,
+   "why": "A dragging motor draws too much current and overheats the resistor. Restricted airflow over the resistor should also be checked. The HIGH-speed relay bypasses the resistor, so it does not overheat it."
+  },
+  {
+   "id": "a7-039",
+   "area": "C",
+   "q": "A blower motor gets battery voltage directly, and a power module controls its ground side. The blower does not run at any speed. With a medium speed commanded, 12.6 volts is measured from each motor terminal to a good chassis ground. Where is the fault?",
+   "choices": [
+    "Between the fuse and the motor",
+    "Inside the motor, at an open brush",
+    "Between the motor and ground",
+    "Inside the motor, at an open winding"
+   ],
+   "answer": 2,
+   "why": "Voltage on both terminals means current can get through the motor but not on to ground, so the module or its ground is open. An open motor would show 0 volts on its ground-side terminal."
+  },
+  {
+   "id": "a7-040",
+   "area": "C",
+   "q": "A blower turns slowly on HIGH. Charging voltage at the battery is 13.8 volts. With the blower running on HIGH, there is 11.0 volts at the motor's positive terminal and 0.1 volt at its negative terminal, both measured to battery negative. Technician A says that burned contacts in the blower relay could be the cause. Technician B says that corrosion at the blower ground connection could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The feed side is losing 2.8 volts, which fits burned relay contacts or a poor feed connection. The ground side is losing only 0.1 volt, so it is good."
+  },
+  {
+   "id": "a7-041",
+   "area": "C",
+   "q": "The A/C clutch fuse blows each time the clutch is commanded on. With the fuse out, the clutch coil resistance is 3.6 ohms (specification 3.2 to 4.0 ohms) with its suppression diode disconnected, but nearly 0 ohms with the diode connected, whichever way the meter leads are placed. What is the cause?",
+   "choices": [
+    "An open clutch diode",
+    "A shorted clutch diode",
+    "A shorted clutch coil",
+    "An open clutch relay coil"
+   ],
+   "answer": 1,
+   "why": "A shorted diode is a direct path around the coil, so the fuse blows. An open diode would not change the coil reading or blow the fuse; it would only let voltage spikes through."
+  },
+  {
+   "id": "a7-042",
+   "area": "C",
+   "q": "A/C is requested, but the clutch does not engage and the relay does not click. Jumping the relay socket between the fused supply terminal and the clutch output terminal makes the clutch engage. Technician A says that the jumper test shows that the clutch coil and its wiring can operate the clutch. Technician B says that a pressure sensor input could be causing the control module to keep the relay off. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The jumper proves the load side of the circuit. The module grounds the relay only when all inputs, including refrigerant pressure, are within limits, so the scan data should be checked next."
+  },
+  {
+   "id": "a7-043",
+   "area": "C",
+   "q": "A scan tool shows 0 psi for A/C pressure, but the gauges show 90 psi. At the 3-wire pressure sensor, the 5-volt reference wire reads 0.2 volt. When the sensor is unplugged, the reference wire returns to 5.0 volts. What is the MOST likely cause?",
+   "choices": [
+    "A pressure sensor shorted internally",
+    "A reference wire shorted to ground",
+    "A signal wire with an open circuit",
+    "A control module with a bad reference"
+   ],
+   "answer": 0,
+   "why": "The reference recovers as soon as the sensor is unplugged, so the sensor was pulling it down. A grounded wire or a faulty module would leave it low with the sensor unplugged."
+  },
+  {
+   "id": "a7-044",
+   "area": "C",
+   "q": "An A/C clutch never engages, but the clutch circuit tests good and the refrigerant charge is correct. The engine control module controls the clutch relay. Technician A says that a throttle position signal that reads wide open at idle could be the cause. Technician B says that a coolant temperature signal that reads far too hot could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The module drops the compressor at wide-open throttle to save power, and when the engine overheats to cut load. A false signal from either sensor can keep the clutch off."
+  },
+  {
+   "id": "a7-045",
+   "area": "C",
+   "q": "An electric cooling fan with a pulse-width-modulated control module runs at full speed whenever the ignition is on, even with a cold engine and the A/C off. A fan control circuit code is stored. What is the MOST likely cause?",
+   "choices": [
+    "An open in the fan motor power feed",
+    "A low refrigerant charge in the system",
+    "A thermostat that has stuck partly open",
+    "An open in the fan control signal wire"
+   ],
+   "answer": 3,
+   "why": "Many fan modules default to full speed when they lose the command signal, to protect the engine. An open power feed would keep the fan from running at all."
+  },
+  {
+   "id": "a7-046",
+   "area": "C",
+   "q": "A dual-zone car blows cold air on the passenger side whatever temperature is set. A rapid clicking comes from behind the dash for several seconds after the passenger temperature is changed. The driver side works normally. What is the MOST likely cause?",
+   "choices": [
+    "An open ambient temperature sensor circuit",
+    "A restricted passenger side panel duct",
+    "Stripped gears in the passenger blend door actuator",
+    "Low coolant flow through the heater core"
+   ],
+   "answer": 2,
+   "why": "Clicking as the motor runs is the usual sign of broken actuator gear teeth. The driver side heats normally, so coolant flow is good."
+  },
+  {
+   "id": "a7-047",
+   "area": "C",
+   "q": "A mode door actuator has been replaced on a car with a climate control module. The selected outlets now do not match the actual airflow. Technician A says that the actuator calibration (relearn) procedure should be performed. Technician B says that battery voltage should be applied to the actuator feedback terminal to center the door. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The module must relearn the end stops of the new actuator. The feedback circuit runs on a low reference voltage, and battery voltage there can damage the actuator and the module."
+  },
+  {
+   "id": "a7-048",
+   "area": "C",
+   "q": "On a car with vacuum-operated mode doors, air moves from the panel outlets to the defroster on long uphill pulls, then returns to the panel on level road. What is the MOST likely cause?",
+   "choices": [
+    "A panel door that is binding on its shaft",
+    "A vacuum check valve that does not hold",
+    "A vacuum restrictor missing from a hose",
+    "A mode switch that is connected backward"
+   ],
+   "answer": 1,
+   "why": "Manifold vacuum falls under load. The check valve and reservoir should hold enough vacuum to keep the doors in place; when they do not, the doors go to their default position, usually defrost."
+  },
+  {
+   "id": "a7-049",
+   "area": "C",
+   "q": "A vacuum-controlled system sends air to the defroster in every mode, even at idle. A steady 18 in. Hg is measured at the supply hose to the dash control head. Technician A says that a leaking vacuum reservoir is the cause. Technician B says that a vacuum check valve that is stuck open is the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Full, steady vacuum is reaching the control head, so the source, reservoir and check valve are good enough at idle. The fault is after that point: the control head, its output hoses, or the mode actuators."
+  },
+  {
+   "id": "a7-050",
+   "area": "C",
+   "q": "After dash repairs on a car with a cable-operated temperature door, the heater is never fully hot, although the heater hoses are equally hot and max cold is normal. The knob springs back slightly from the full-hot position. What should be done first?",
+   "choices": [
+    "Check the temperature cable adjustment",
+    "Back-flush the heater core",
+    "Replace the engine thermostat",
+    "Replace the dash control panel"
+   ],
+   "answer": 0,
+   "why": "A cable that springs back shows the door hits its stop before the knob does, so it is out of adjustment or misrouted. Equally hot hoses show good coolant flow."
+  },
+  {
+   "id": "a7-051",
+   "area": "C",
+   "q": "With both zones at full cold, a dual-zone car blows 42°F air on the driver side and 60°F on the passenger side. Both blend doors are confirmed against their full-cold stops. A thermal camera shows one side of the evaporator much warmer than the other. What is the MOST likely cause?",
+   "choices": [
+    "A failed sunload sensor",
+    "A shorted blend door motor",
+    "A clogged cabin air filter",
+    "A low refrigerant charge"
+   ],
+   "answer": 3,
+   "why": "An undercharged evaporator boils off its refrigerant early, so part of the core stays warm and feeds one zone. The doors are proven good, so replacing an actuator would not help."
+  },
+  {
+   "id": "a7-052",
+   "area": "C",
+   "q": "An automatic temperature control system does not hold the set temperature. The in-car sensor uses an aspirator tube to draw cabin air across it. Technician A says that a small piece of paper held at the sensor grille should be pulled toward it with the blower running. Technician B says that a disconnected aspirator tube could let the sensor read warm air from behind the dash and overcool the cabin. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The paper test confirms that air is being drawn through. Without that airflow, the sensor measures heat trapped in the dash instead of cabin air, and the system adds cooling that is not needed."
+  },
+  {
+   "id": "a7-053",
+   "area": "C",
+   "q": "A sunload sensor code sets while a car is inside a dim shop. It is not present when the car is checked outdoors in sunlight. Technician A says that the code can be normal under these conditions, and the sensor should be checked in bright light. Technician B says that the sunload sensor should be replaced, because any stored code proves that a part has failed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Many sunload sensors look like an open circuit in the dark or under shop lights, so the module can set a code. Test the sensor in sunlight or under the specified lamp before condemning it."
+  },
+  {
+   "id": "a7-054",
+   "area": "C",
+   "q": "The evaporator core ices up. The system uses a negative temperature coefficient (NTC) evaporator sensor to cycle the compressor. Technician A says that a sensor circuit that is open, so that it reads extremely cold, could be the cause. Technician B says that a sensor that reads 12°F warmer than the actual core temperature could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A sensor that reads warm lets the compressor run after the core has frozen. An open NTC circuit reads very cold, so the module would keep the compressor off."
+  },
+  {
+   "id": "a7-055",
+   "area": "C",
+   "q": "A car controls heat with a coolant control valve instead of a blend door. At full cold, vent air is 65°F, although air leaving the evaporator is 41°F. Clamping the heater supply hose brings the vent air down to 43°F. What is the MOST likely cause?",
+   "choices": [
+    "An evaporator sensor that is reading too cold",
+    "An expansion valve that is not opening fully",
+    "A coolant control valve that does not close fully",
+    "A heater core with a restriction in its tubes"
+   ],
+   "answer": 2,
+   "why": "Stopping the coolant flow fixed the problem, so hot coolant is getting past a valve that should be shut. The evaporator is doing its job at 41°F."
+  },
+  {
+   "id": "a7-056",
+   "area": "C",
+   "q": "A scan tool communicates with every module on the CAN bus except the HVAC module. The dash HVAC display is blank. Bus voltage at the HVAC connector is about 2.5 volts on each wire, the same as at other modules. What should be checked next?",
+   "choices": [
+    "Bus resistance at the data link connector",
+    "Power and ground at the HVAC module",
+    "Refrigerant pressure sensor signal voltage",
+    "Software level of the instrument cluster"
+   ],
+   "answer": 1,
+   "why": "The network is healthy and reaches the HVAC connector, and the dead display points to a module that is not powered. Check its fuses, feeds and grounds under load before replacing it."
+  },
+  {
+   "id": "a7-057",
+   "area": "C",
+   "q": "An HVAC control module is being replaced on a late-model car. Technician A says that a new module can always be plugged in and used without any setup. Technician B says that the new module may need programming or configuration, followed by an actuator calibration. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Many modules must be configured for the vehicle options, or have software loaded, and must then learn the door positions. Check service information before starting."
+  },
+  {
+   "id": "a7-058",
+   "area": "C",
+   "q": "The compressor never engages when the A/C button is pressed, and the button light stays off. All other functions on the panel work. Scan data shows A/C REQUEST: NO while the button is held, and normal refrigerant pressure. What is the MOST likely cause?",
+   "choices": [
+    "A failed A/C switch in the control panel",
+    "A failed compressor clutch relay",
+    "An open in the compressor clutch coil",
+    "A blown fuse in the clutch coil circuit"
+   ],
+   "answer": 0,
+   "why": "The request never reaches the module, so the fault is at the input. A bad relay, coil or clutch fuse would leave the request showing YES with no engagement."
+  },
+  {
+   "id": "a7-059",
+   "area": "C",
+   "q": "On a 10°F morning, a car with automatic temperature control is started in AUTO at 72°F. The blower stays on its lowest speed, with air at the defroster, for the first few minutes. Then blower speed rises and air moves to the floor. Operation is normal after that. Technician A says that the blower power module is failing and should be replaced. Technician B says that the in-car temperature sensor is open and should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "This is cold-engine lockout: the system holds the blower down until the coolant is warm enough to avoid blowing cold air on the occupants. Nothing is wrong."
+  },
+  {
+   "id": "a7-060",
+   "area": "C",
+   "q": "After a radio was replaced, the left center dash outlet has almost no airflow in PANEL mode. The other dash outlets blow hard, and air can be heard rushing behind the dash. What is the MOST likely cause?",
+   "choices": [
+    "A mode door stuck in the floor position",
+    "A blower motor running below full speed",
+    "A cabin filter installed the wrong way",
+    "A duct disconnected behind the dash"
+   ],
+   "answer": 3,
+   "why": "Only one outlet is weak, and air can be heard escaping behind the dash right after work in that spot. A mode door, blower or filter fault would affect all of the dash outlets."
+  }
+ ]
+}

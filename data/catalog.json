@@ -1,0 +1,780 @@
+[
+ {
+  "id": "a1",
+  "code": "A1",
+  "series": "auto",
+  "title": "Engine Repair",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 45,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Engine Diagnosis",
+    "weight": 0.4,
+    "bank": 24,
+    "exam": 24
+   },
+   {
+    "id": "B",
+    "name": "Cylinder Head & Valve Train",
+    "weight": 0.13333333333333333,
+    "bank": 8,
+    "exam": 8
+   },
+   {
+    "id": "C",
+    "name": "Engine Block",
+    "weight": 0.08888888888888889,
+    "bank": 5,
+    "exam": 5
+   },
+   {
+    "id": "D",
+    "name": "Lubrication & Cooling Systems",
+    "weight": 0.17777777777777778,
+    "bank": 11,
+    "exam": 11
+   },
+   {
+    "id": "E",
+    "name": "Fuel, Electrical, Ignition, Air Induction & Exhaust",
+    "weight": 0.2,
+    "bank": 12,
+    "exam": 12
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "code": "A2",
+  "series": "auto",
+  "title": "Automatic Transmission/Transaxle",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 45,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Transmission/Transaxle Diagnosis",
+    "weight": 0.5777777777777777,
+    "bank": 35,
+    "exam": 35
+   },
+   {
+    "id": "B",
+    "name": "In-Vehicle Maintenance & Repair",
+    "weight": 0.26666666666666666,
+    "bank": 16,
+    "exam": 16
+   },
+   {
+    "id": "C",
+    "name": "Removal, Inspection & Installation",
+    "weight": 0.15555555555555556,
+    "bank": 9,
+    "exam": 9
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "code": "A3",
+  "series": "auto",
+  "title": "Manual Drive Train & Axles",
+  "examQuestions": 50,
+  "minutes": 60,
+  "scored": 40,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Clutch",
+    "weight": 0.15,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "B",
+    "name": "Transmission",
+    "weight": 0.175,
+    "bank": 9,
+    "exam": 9
+   },
+   {
+    "id": "C",
+    "name": "Transaxle",
+    "weight": 0.175,
+    "bank": 9,
+    "exam": 9
+   },
+   {
+    "id": "D",
+    "name": "Drive Shaft, Half-Shaft, U-Joint & CV Joint",
+    "weight": 0.125,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "E",
+    "name": "Drive Axle",
+    "weight": 0.175,
+    "bank": 9,
+    "exam": 9
+   },
+   {
+    "id": "F",
+    "name": "Four-Wheel / All-Wheel Drive",
+    "weight": 0.2,
+    "bank": 10,
+    "exam": 10
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "code": "A4",
+  "series": "auto",
+  "title": "Suspension & Steering",
+  "examQuestions": 50,
+  "minutes": 60,
+  "scored": 40,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Steering Systems",
+    "weight": 0.3,
+    "bank": 15,
+    "exam": 15
+   },
+   {
+    "id": "B",
+    "name": "Suspension Systems",
+    "weight": 0.3,
+    "bank": 15,
+    "exam": 15
+   },
+   {
+    "id": "C",
+    "name": "Wheel Alignment",
+    "weight": 0.275,
+    "bank": 14,
+    "exam": 14
+   },
+   {
+    "id": "D",
+    "name": "Wheels & Tires",
+    "weight": 0.125,
+    "bank": 6,
+    "exam": 6
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "code": "A5",
+  "series": "auto",
+  "title": "Brakes",
+  "examQuestions": 55,
+  "minutes": 75,
+  "scored": 45,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Hydraulic, Power Assist & Parking Brake",
+    "weight": 0.4222222222222222,
+    "bank": 23,
+    "exam": 23
+   },
+   {
+    "id": "B",
+    "name": "Drum Brakes",
+    "weight": 0.1111111111111111,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "C",
+    "name": "Disc Brakes",
+    "weight": 0.24444444444444444,
+    "bank": 14,
+    "exam": 14
+   },
+   {
+    "id": "D",
+    "name": "Electronic Brake Control (ABS/TCS/ESC)",
+    "weight": 0.2222222222222222,
+    "bank": 12,
+    "exam": 12
+   }
+  ]
+ },
+ {
+  "id": "a6",
+  "code": "A6",
+  "series": "auto",
+  "title": "Electrical/Electronic Systems",
+  "examQuestions": 60,
+  "minutes": 90,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Electrical/Electronic Diagnosis",
+    "weight": 0.26,
+    "bank": 16,
+    "exam": 16
+   },
+   {
+    "id": "B",
+    "name": "Battery & Starting",
+    "weight": 0.18,
+    "bank": 11,
+    "exam": 11
+   },
+   {
+    "id": "C",
+    "name": "Charging System",
+    "weight": 0.1,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "D",
+    "name": "Lighting Systems",
+    "weight": 0.12,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "E",
+    "name": "Body Electrical Systems",
+    "weight": 0.34,
+    "bank": 20,
+    "exam": 20
+   }
+  ]
+ },
+ {
+  "id": "a7",
+  "code": "A7",
+  "series": "auto",
+  "title": "Heating & Air Conditioning",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "HVAC & Refrigerant System Service and Diagnosis",
+    "weight": 0.42,
+    "bank": 25,
+    "exam": 25
+   },
+   {
+    "id": "B",
+    "name": "Refrigeration System Components",
+    "weight": 0.2,
+    "bank": 12,
+    "exam": 12
+   },
+   {
+    "id": "C",
+    "name": "Operating Systems & Related Controls",
+    "weight": 0.38,
+    "bank": 23,
+    "exam": 23
+   }
+  ]
+ },
+ {
+  "id": "a8",
+  "code": "A8",
+  "series": "auto",
+  "title": "Engine Performance",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Diagnosis",
+    "weight": 0.24,
+    "bank": 14,
+    "exam": 14
+   },
+   {
+    "id": "B",
+    "name": "Ignition System",
+    "weight": 0.16,
+    "bank": 10,
+    "exam": 10
+   },
+   {
+    "id": "C",
+    "name": "Fuel, Air Induction & Exhaust",
+    "weight": 0.18,
+    "bank": 11,
+    "exam": 11
+   },
+   {
+    "id": "D",
+    "name": "Emissions Control Systems",
+    "weight": 0.16,
+    "bank": 9,
+    "exam": 9
+   },
+   {
+    "id": "E",
+    "name": "Computerized Engine Controls",
+    "weight": 0.26,
+    "bank": 16,
+    "exam": 16
+   }
+  ]
+ },
+ {
+  "id": "a9",
+  "code": "A9",
+  "series": "auto",
+  "title": "Light Vehicle Diesel Engines",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Diagnosis",
+    "weight": 0.18,
+    "bank": 11,
+    "exam": 11
+   },
+   {
+    "id": "B",
+    "name": "Cylinder Head & Valve Train",
+    "weight": 0.1,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "C",
+    "name": "Engine Block",
+    "weight": 0.1,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "D",
+    "name": "Lubrication & Cooling Systems",
+    "weight": 0.12,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "E",
+    "name": "Air Induction & Exhaust",
+    "weight": 0.24,
+    "bank": 14,
+    "exam": 14
+   },
+   {
+    "id": "F",
+    "name": "Fuel System",
+    "weight": 0.26,
+    "bank": 16,
+    "exam": 16
+   }
+  ]
+ },
+ {
+  "id": "t1",
+  "code": "T1",
+  "series": "truck",
+  "title": "Gasoline Engines",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Engine Diagnosis",
+    "weight": 0.28,
+    "bank": 17,
+    "exam": 17
+   },
+   {
+    "id": "B",
+    "name": "Cylinder Head & Valve Train",
+    "weight": 0.08,
+    "bank": 5,
+    "exam": 5
+   },
+   {
+    "id": "C",
+    "name": "Engine Block",
+    "weight": 0.08,
+    "bank": 5,
+    "exam": 5
+   },
+   {
+    "id": "D",
+    "name": "Lubrication & Cooling Systems",
+    "weight": 0.06,
+    "bank": 4,
+    "exam": 4
+   },
+   {
+    "id": "E",
+    "name": "Ignition System",
+    "weight": 0.12,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "F",
+    "name": "Fuel, Air Induction & Exhaust",
+    "weight": 0.12,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "G",
+    "name": "Emissions Control Systems",
+    "weight": 0.1,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "H",
+    "name": "Computerized Engine Controls",
+    "weight": 0.16,
+    "bank": 9,
+    "exam": 9
+   }
+  ]
+ },
+ {
+  "id": "t2",
+  "code": "T2",
+  "series": "truck",
+  "title": "Diesel Engines",
+  "examQuestions": 65,
+  "minutes": 90,
+  "scored": 55,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Engine Diagnosis",
+    "weight": 0.2,
+    "bank": 13,
+    "exam": 13
+   },
+   {
+    "id": "B",
+    "name": "Cylinder Head & Valve Train",
+    "weight": 0.07272727272727272,
+    "bank": 5,
+    "exam": 5
+   },
+   {
+    "id": "C",
+    "name": "Engine Block",
+    "weight": 0.09090909090909091,
+    "bank": 6,
+    "exam": 6
+   },
+   {
+    "id": "D",
+    "name": "Lubrication & Cooling Systems",
+    "weight": 0.10909090909090909,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "E",
+    "name": "Air Induction & Exhaust",
+    "weight": 0.10909090909090909,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "F",
+    "name": "Fuel System",
+    "weight": 0.2909090909090909,
+    "bank": 19,
+    "exam": 19
+   },
+   {
+    "id": "G",
+    "name": "Starting & Charging System",
+    "weight": 0.07272727272727272,
+    "bank": 5,
+    "exam": 5
+   },
+   {
+    "id": "H",
+    "name": "Engine Brakes",
+    "weight": 0.05454545454545454,
+    "bank": 3,
+    "exam": 3
+   }
+  ]
+ },
+ {
+  "id": "t3",
+  "code": "T3",
+  "series": "truck",
+  "title": "Drive Train",
+  "examQuestions": 50,
+  "minutes": 60,
+  "scored": 40,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Clutch",
+    "weight": 0.275,
+    "bank": 14,
+    "exam": 14
+   },
+   {
+    "id": "B",
+    "name": "Transmission",
+    "weight": 0.325,
+    "bank": 16,
+    "exam": 16
+   },
+   {
+    "id": "C",
+    "name": "Driveshaft & Universal Joint",
+    "weight": 0.175,
+    "bank": 9,
+    "exam": 9
+   },
+   {
+    "id": "D",
+    "name": "Drive Axle",
+    "weight": 0.225,
+    "bank": 11,
+    "exam": 11
+   }
+  ]
+ },
+ {
+  "id": "t4",
+  "code": "T4",
+  "series": "truck",
+  "title": "Brakes",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Air Brakes",
+    "weight": 0.64,
+    "bank": 38,
+    "exam": 38
+   },
+   {
+    "id": "B",
+    "name": "Hydraulic Brakes",
+    "weight": 0.22,
+    "bank": 13,
+    "exam": 13
+   },
+   {
+    "id": "C",
+    "name": "Air & Hydraulic ABS, ATC & Stability Control",
+    "weight": 0.14,
+    "bank": 9,
+    "exam": 9
+   }
+  ]
+ },
+ {
+  "id": "t5",
+  "code": "T5",
+  "series": "truck",
+  "title": "Suspension & Steering",
+  "examQuestions": 60,
+  "minutes": 75,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Steering System",
+    "weight": 0.24,
+    "bank": 14,
+    "exam": 14
+   },
+   {
+    "id": "B",
+    "name": "Suspension, Frame & Fifth Wheel",
+    "weight": 0.32,
+    "bank": 19,
+    "exam": 19
+   },
+   {
+    "id": "C",
+    "name": "Wheel Alignment",
+    "weight": 0.26,
+    "bank": 16,
+    "exam": 16
+   },
+   {
+    "id": "D",
+    "name": "Wheels, Tires & Hub",
+    "weight": 0.18,
+    "bank": 11,
+    "exam": 11
+   }
+  ]
+ },
+ {
+  "id": "t6",
+  "code": "T6",
+  "series": "truck",
+  "title": "Electrical/Electronic Systems",
+  "examQuestions": 60,
+  "minutes": 90,
+  "scored": 50,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "General Electrical/Electronic Diagnosis",
+    "weight": 0.28,
+    "bank": 17,
+    "exam": 17
+   },
+   {
+    "id": "B",
+    "name": "Battery & Starting System",
+    "weight": 0.22,
+    "bank": 13,
+    "exam": 13
+   },
+   {
+    "id": "C",
+    "name": "Charging System",
+    "weight": 0.14,
+    "bank": 9,
+    "exam": 9
+   },
+   {
+    "id": "D",
+    "name": "Lighting Systems",
+    "weight": 0.12,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "E",
+    "name": "Related Vehicle Systems",
+    "weight": 0.24,
+    "bank": 14,
+    "exam": 14
+   }
+  ]
+ },
+ {
+  "id": "t7",
+  "code": "T7",
+  "series": "truck",
+  "title": "Heating, Ventilation & Air Conditioning",
+  "examQuestions": 50,
+  "minutes": 60,
+  "scored": 40,
+  "remote": false,
+  "areas": [
+   {
+    "id": "A",
+    "name": "HVAC Systems Diagnosis & Service",
+    "weight": 0.15,
+    "bank": 8,
+    "exam": 8
+   },
+   {
+    "id": "B",
+    "name": "A/C System & Components",
+    "weight": 0.5,
+    "bank": 25,
+    "exam": 25
+   },
+   {
+    "id": "C",
+    "name": "Heating & Engine Cooling",
+    "weight": 0.15,
+    "bank": 7,
+    "exam": 7
+   },
+   {
+    "id": "D",
+    "name": "Operating Systems & Related Controls",
+    "weight": 0.2,
+    "bank": 10,
+    "exam": 10
+   }
+  ]
+ },
+ {
+  "id": "t8",
+  "code": "T8R",
+  "series": "truck",
+  "title": "Preventive Maintenance & Inspection (Recert)",
+  "examQuestions": 25,
+  "minutes": 30,
+  "scored": null,
+  "remote": true,
+  "areas": [
+   {
+    "id": "A",
+    "name": "Engine Systems",
+    "weight": 0.2,
+    "bank": 10,
+    "exam": 5
+   },
+   {
+    "id": "B",
+    "name": "Cab & Hood",
+    "weight": 0.1,
+    "bank": 5,
+    "exam": 3
+   },
+   {
+    "id": "C",
+    "name": "Electrical/Electronics",
+    "weight": 0.2,
+    "bank": 10,
+    "exam": 5
+   },
+   {
+    "id": "D",
+    "name": "Frame & Chassis",
+    "weight": 0.44,
+    "bank": 22,
+    "exam": 11
+   },
+   {
+    "id": "E",
+    "name": "Road/Operational Test",
+    "weight": 0.06,
+    "bank": 3,
+    "exam": 1
+   }
+  ]
+ }
+]

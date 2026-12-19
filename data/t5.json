@@ -1,0 +1,1272 @@
+{
+ "id": "t5",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area covers the path from the steering wheel to the steer tires, plus the hydraulic or electric assist. Separate mechanical faults (present at all engine speeds) from hydraulic ones (change with rpm, temperature or load). Use flow and pressure tests to decide between the pump and the gear before replacing either.",
+   "topics": [
+    {
+     "title": "Hydraulic testing",
+     "points": [
+      "Closing the analyzer load valve briefly isolates the pump: low pressure then means a bad pump or relief valve.",
+      "If the pump makes full pressure but the gear does not at full turn, the gear is leaking internally.",
+      "Use spacer blocks at the axle stops when testing gear leakage so the poppets stay closed.",
+      "Never hold the load valve closed or the wheel against a stop for more than a few seconds because the fluid overheats quickly.",
+      "Test at normal operating temperature, typically 125 to 135 F or as the maker specifies."
+     ]
+    },
+    {
+     "title": "Gear and linkage",
+     "points": [
+      "Adjust sector shaft lash with the gear centered and the drag link disconnected.",
+      "Pitman arm and sector shaft timing marks must line up.",
+      "Poppets (unloading valves) must relieve pressure just before the axle stops touch.",
+      "Tie rod ends must be threaded in past the clamp slot, with clamps clear of the axle beam at full cut.",
+      "Drag link length centers the steering wheel and gear; it does not set toe."
+     ]
+    },
+    {
+     "title": "Column, shaft and SRS",
+     "points": [
+      "Steering shaft U-joint yokes must be in phase, and pinch bolts must be torqued.",
+      "Disconnect the battery and wait the specified time before unplugging an airbag.",
+      "Carry a live airbag with the trim cover away from your body and set it down cover up.",
+      "Center the clock spring before installing the steering wheel.",
+      "Electric or torque-overlay steering needs sensor calibration after major parts are replaced."
+     ]
+    },
+    {
+     "title": "Fluid and drive",
+     "points": [
+      "Use only the fluid the maker specifies, and do not mix types.",
+      "Foamy, tan fluid means air; milky fluid can also mean water.",
+      "Purge air with slow turns at idle while keeping the reservoir full.",
+      "After a pump or gear failure, flush the system and replace the reservoir filter."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Hard steering at idle, normal at higher rpm",
+     "cause": "Low pump output or slipping drive; do a flow test"
+    },
+    {
+     "symptom": "Hard steering at all speeds",
+     "cause": "Binding kingpins, shaft joints or low relief pressure; disconnect the drag link to isolate"
+    },
+    {
+     "symptom": "Growling pump with foamy fluid",
+     "cause": "Air drawn in on the suction side; check hose clamps and fluid level"
+    },
+    {
+     "symptom": "Uneven effort through each wheel turn",
+     "cause": "Shaft out of phase or a binding U-joint"
+    },
+    {
+     "symptom": "Reduced wheel cut one way only",
+     "cause": "Mistimed pitman arm or wrongly set axle stop; check timing marks"
+    },
+    {
+     "symptom": "Excess free play",
+     "cause": "Loose pitman arm, worn drag link ends, or sector lash; watch each joint while an assistant rocks the wheel"
+    }
+   ],
+   "traps": [
+    "Replacing the pump for every hard steering complaint: prove the fault with an analyzer first.",
+    "Assuming the poppets control system pressure: they only unload the gear near full turn.",
+    "Adjusting the sector shaft off center: this can make the gear bind when driving straight."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers kingpins, springs, air suspension, axle locating parts, frames and coupling devices. Ask what each part does: springs and air bags support weight, shocks damp movement, and torque or radius rods locate the axle. That usually points straight to the failed part.",
+   "topics": [
+    {
+     "title": "Front axle and springs",
+     "points": [
+      "Check kingpin bushing wear with the axle raised and the brakes applied to remove bearing play.",
+      "Shims between the knuckle and the beam set vertical clearance.",
+      "Loose U-bolts lead to broken center bolts, broken leaves and shifted axles.",
+      "Torque U-bolts with weight on the springs, then retorque at the maker's interval.",
+      "Replace springs in axle pairs to keep ride height equal."
+     ]
+    },
+    {
+     "title": "Air suspension",
+     "points": [
+      "The height control valve sets ride height by filling or exhausting the air springs.",
+      "Measure ride height on level ground at normal system pressure.",
+      "The pressure protection valve saves brake air if the suspension leaks.",
+      "Wrong ride height changes driveline angles and can cause vibration.",
+      "A lift axle needs its load springs exhausted before the lift springs can raise it."
+     ]
+    },
+    {
+     "title": "Frame",
+     "points": [
+      "Diamond: one rail is ahead of the other, so diagonals differ.",
+      "Sidesway is a sideways bend, sag is a downward bend, and twist means the rails are not level with each other.",
+      "Do not drill or weld rail flanges unless the maker allows it.",
+      "Protect electronics before welding and place the ground clamp close to the weld.",
+      "Replace worn rivets with high-strength bolts in close-fitting holes."
+     ]
+    },
+    {
+     "title": "Coupling devices",
+     "points": [
+      "A dry fifth wheel plate causes heavy steering and poor recovery.",
+      "Loose jaw-to-kingpin clearance causes a thud when starting and stopping.",
+      "Slider plungers may stay locked under load; move the tractor slightly to free them.",
+      "Worn pintle hooks are replaced, not built up with weld."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Air springs empty overnight, brake air holds",
+     "cause": "Leak in the suspension circuit; soap test bags, lines and height valve"
+    },
+    {
+     "symptom": "Vibration after torque rod work",
+     "cause": "Wrong pinion angle; measure U-joint working angles"
+    },
+    {
+     "symptom": "Thud on starting and stopping",
+     "cause": "Loose fifth wheel jaws or slider; check with a kingpin gauge"
+    },
+    {
+     "symptom": "Truck leans",
+     "cause": "Sagged or broken spring, or faulty height control; measure both sides"
+    },
+    {
+     "symptom": "Wheelbase differs side to side",
+     "cause": "Broken center bolt, worn hanger or radius rod bushing"
+    },
+    {
+     "symptom": "One trailer axle skids easily",
+     "cause": "Seized equalizer; weigh each axle"
+    }
+   ],
+   "traps": [
+    "Blaming shocks for a lean: shocks do not hold the vehicle up.",
+    "Judging a shock only by leaks: a dry shock can still have no damping.",
+    "Raising ride height to gain clearance: this changes driveline angles."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers caster, camber, KPI, toe, turning angle and rear axle thrust. Check tires, ride height, wheel bearings, kingpins and linkage first, because alignment readings mean nothing with loose parts. Then decide whether the fault pulls constantly, only on braking, or only after turns.",
+   "topics": [
+    {
+     "title": "Steering angles",
+     "points": [
+      "Caster affects straight-line stability and return; a truck leads toward the side with less positive caster.",
+      "With the axle below the spring, a shim with its thick end to the rear increases positive caster.",
+      "Camber on a solid axle is not a routine adjustment; a wrong reading means bent or worn parts.",
+      "Camber wrong with KPI correct points to the spindle; both wrong points to the beam.",
+      "Too much caster can cause shimmy and heavy steering."
+     ]
+    },
+    {
+     "title": "Toe and turning angle",
+     "points": [
+      "Toe is the angle that most affects steer tire wear.",
+      "With the tube behind the axle, a longer tube increases toe-in.",
+      "Feather edges facing inboard mean toe-in; facing outboard means toe-out.",
+      "Roll the truck forward before the final toe reading.",
+      "Wrong toe-out on turns with correct toe means a bent tie rod arm."
+     ]
+    },
+    {
+     "title": "Rear axles",
+     "points": [
+      "Thrust angle makes the driver steer against the rear axle and puts the wheel off center.",
+      "An axle points toward the side that is set back, and the truck pulls the opposite way.",
+      "Tandem axles must be parallel: compare center-to-center distance on both sides.",
+      "Correct the drive axles before setting the steering wheel."
+     ]
+    },
+    {
+     "title": "Electronics",
+     "points": [
+      "Steering angle sensors may need calibration after alignment.",
+      "Forward radar and camera systems can need aiming when the thrust line changes.",
+      "Follow the maker's procedure and confirm that the codes clear.",
+      "Center the steering with the wheels straight ahead before calibrating."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Wander on a level road",
+     "cause": "Low caster, steering play or tight kingpins; inspect before aligning"
+    },
+    {
+     "symptom": "Pull only while braking",
+     "cause": "Unequal brake force, not alignment"
+    },
+    {
+     "symptom": "Drift follows the last turn",
+     "cause": "Binding kingpins or joints (memory steer)"
+    },
+    {
+     "symptom": "Shimmy after a bump",
+     "cause": "Excess caster, loose kingpins or bearings, or imbalance"
+    },
+    {
+     "symptom": "Steering wheel off center, truck goes straight",
+     "cause": "Thrust angle or drag link length; check rear axles first"
+    },
+    {
+     "symptom": "Tire scrub in turns only",
+     "cause": "Bent tie rod arm; check turning angle"
+    }
+   ],
+   "traps": [
+    "Correcting camber with caster shims: shims only rotate the axle for caster.",
+    "Resetting the steering wheel to hide a thrust angle: correct the rear axle first.",
+    "Setting toe with loose bearings or tie rod ends: the reading will not hold."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers tire wear patterns, vibration, wheel mounting and hub service. Read the wear pattern first, then measure runout, end play and pressure. Many wheel-off accidents come from poor clamp load or bearing setup, so procedure matters.",
+   "topics": [
+    {
+     "title": "Tire diagnosis",
+     "points": [
+      "Both shoulders worn means underinflation; center wear means overinflation.",
+      "Cupping means bounce: imbalance, weak shocks or loose parts.",
+      "Duals must match in diameter; the smaller tire slips and the larger one is overloaded.",
+      "A tire at 80 percent of specified pressure or less is treated as run flat: remove and inspect it.",
+      "Inflate a suspect tire only in a restraining device using a clip-on chuck and remote gauge."
+     ]
+    },
+    {
+     "title": "Wheel mounting",
+     "points": [
+      "Hub-piloted wheels center on hub pads and use two-piece flange nuts.",
+      "Stud-piloted (ball-seat) wheels center on the nuts.",
+      "Mounting faces must be clean, flat and free of thick paint.",
+      "Torque in stages in a star pattern, then recheck after 50 to 100 miles.",
+      "If one stud breaks, replace it and the one on each side; if two or more break, replace them all."
+     ]
+    },
+    {
+     "title": "Hubs and bearings",
+     "points": [
+      "Manually adjusted bearings: 0.001 to 0.005 inch end play, checked with a dial indicator.",
+      "Replace bearing cups and cones as matched sets.",
+      "Fill oil hubs to the line on the cap window, and refill slowly because oil takes time to pass the bearing.",
+      "Preset hubs need the correct spacer and specified spindle nut torque.",
+      "Unitized hubs are replaced, not adjusted."
+     ]
+    },
+    {
+     "title": "TPMS",
+     "points": [
+      "Direct systems measure pressure with a sensor in or on each wheel.",
+      "Indirect systems infer low pressure from differences in wheel speed.",
+      "Relearn sensor positions after rotation or replacement.",
+      "Always confirm a warning with an accurate gauge on cold tires."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Cupped steer tire",
+     "cause": "Imbalance, weak shocks or loose bearings"
+    },
+    {
+     "symptom": "Vibration at highway speed only",
+     "cause": "Imbalance or runout; measure radial and lateral runout"
+    },
+    {
+     "symptom": "One dual worn faster",
+     "cause": "Mismatched diameter or pressure"
+    },
+    {
+     "symptom": "Rust streaks at the stud holes",
+     "cause": "Loose nuts; remove the wheel and inspect holes and studs"
+    },
+    {
+     "symptom": "Milky hub oil",
+     "cause": "Water entry; inspect seal, cap and bearings"
+    }
+   ],
+   "traps": [
+    "Using balance weight to correct runout: weight cannot make an assembly round.",
+    "Adding air to a tire that has been run very low: inspect it off the wheel first.",
+    "Mixing nuts or studs between hub-piloted and stud-piloted systems: the parts are not interchangeable."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Manually adjusted wheel bearing end play",
+   "value": "0.001 to 0.005 in., by dial indicator"
+  },
+  {
+   "item": "Hub-piloted M22 flange nut torque",
+   "value": "450 to 500 lb-ft, typical"
+  },
+  {
+   "item": "Wheel nut recheck after installation",
+   "value": "50 to 100 miles, typical"
+  },
+  {
+   "item": "Tire treated as run flat",
+   "value": "80% of specified pressure or less"
+  },
+  {
+   "item": "Steer axle toe, loaded highway tractor",
+   "value": "About 1/16 in. toe-in, typical; check the maker"
+  },
+  {
+   "item": "Dual tire diameter difference, size 8.25 and larger",
+   "value": "1/4 in. maximum, typical (3/4 in. in circumference)"
+  },
+  {
+   "item": "Positive caster, power steering",
+   "value": "About +3 to +5 degrees, typical"
+  },
+  {
+   "item": "Camber, steer axle",
+   "value": "Close to 0, typically within about 1/2 degree"
+  },
+  {
+   "item": "Power steering test fluid temperature",
+   "value": "About 125 to 135 F, typical"
+  },
+  {
+   "item": "Minimum steer tire tread (49 CFR 393.75)",
+   "value": "4/32 in."
+  },
+  {
+   "item": "Minimum tread, other tires (49 CFR 393.75)",
+   "value": "2/32 in."
+  },
+  {
+   "item": "Steering wheel play, 20 in. wheel (49 CFR 393.209)",
+   "value": "5-1/4 in. power, 2-1/2 in. manual"
+  },
+  {
+   "item": "Suspension air supply (49 CFR 393.207)",
+   "value": "No air to suspension until brakes have at least 55 psi"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Load valve closed, pressure low. Pump or gear?",
+   "back": "Pump or its relief valve. The gear is isolated."
+  },
+  {
+   "area": "A",
+   "front": "What do steering gear poppets do?",
+   "back": "Unload pressure near full turn, just before the axle stops touch."
+  },
+  {
+   "area": "A",
+   "front": "Tan, foamy power steering fluid means?",
+   "back": "Air is entering, usually on the suction side."
+  },
+  {
+   "area": "A",
+   "front": "Where is sector shaft lash adjusted?",
+   "back": "At gear center, with the drag link disconnected."
+  },
+  {
+   "area": "A",
+   "front": "Which way does a live airbag sit on a bench?",
+   "back": "Trim cover facing up."
+  },
+  {
+   "area": "A",
+   "front": "Hard steering at idle that improves with rpm?",
+   "back": "Low pump flow or a slipping drive."
+  },
+  {
+   "area": "B",
+   "front": "What sets vertical clearance at the knuckle?",
+   "back": "Shims between the knuckle and axle beam."
+  },
+  {
+   "area": "B",
+   "front": "What does the suspension pressure protection valve do?",
+   "back": "Keeps a suspension leak from draining the brake air."
+  },
+  {
+   "area": "B",
+   "front": "Which frame fault has one rail ahead of the other?",
+   "back": "Diamond."
+  },
+  {
+   "area": "B",
+   "front": "When is final U-bolt torque applied?",
+   "back": "With vehicle weight on the springs."
+  },
+  {
+   "area": "B",
+   "front": "What does a dry fifth wheel plate cause?",
+   "back": "Heavy steering and slow recovery after turns."
+  },
+  {
+   "area": "B",
+   "front": "A shock stays cool after a rough road test. Why?",
+   "back": "It is not damping. Replace it."
+  },
+  {
+   "area": "B",
+   "front": "What does a trailer equalizer do?",
+   "back": "Shares load between tandem axles."
+  },
+  {
+   "area": "C",
+   "front": "Caster is unequal. Which way does the truck lead?",
+   "back": "Toward the side with less positive caster."
+  },
+  {
+   "area": "C",
+   "front": "Camber wrong, KPI correct. What is bent?",
+   "back": "The spindle or knuckle."
+  },
+  {
+   "area": "C",
+   "front": "Tie rod tube behind axle: longer tube does what?",
+   "back": "Increases toe-in."
+  },
+  {
+   "area": "C",
+   "front": "What is memory steer?",
+   "back": "Drift in the direction of the last turn, caused by binding."
+  },
+  {
+   "area": "C",
+   "front": "Shim thick end to the rear, axle below spring?",
+   "back": "Increases positive caster."
+  },
+  {
+   "area": "C",
+   "front": "Right wheelbase longer than left: which way does it pull?",
+   "back": "Left. The rear axle thrusts to the right."
+  },
+  {
+   "area": "C",
+   "front": "Toe correct, turning angle wrong?",
+   "back": "Bent tie rod arm."
+  },
+  {
+   "area": "D",
+   "front": "End play, manually adjusted truck bearings?",
+   "back": "0.001 to 0.005 inch."
+  },
+  {
+   "area": "D",
+   "front": "What centers a hub-piloted wheel?",
+   "back": "Pilot pads on the hub."
+  },
+  {
+   "area": "D",
+   "front": "One broken stud: what gets replaced?",
+   "back": "The broken stud and one on each side."
+  },
+  {
+   "area": "D",
+   "front": "Tire found 35% low. What now?",
+   "back": "Remove it and inspect for run-flat damage."
+  },
+  {
+   "area": "D",
+   "front": "Which mismatched dual wears faster?",
+   "back": "The smaller one, because it slips."
+  },
+  {
+   "area": "D",
+   "front": "Tread worn on both shoulders?",
+   "back": "Underinflation."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t5-001",
+   "area": "A",
+   "q": "After an intermediate steering shaft was replaced, steering effort rises and falls twice during each turn of the steering wheel. Technician A says the shaft yokes may be installed out of phase. Technician B says a steering shaft U-joint may be binding. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "An out-of-phase shaft and a binding U-joint both produce effort that changes with shaft rotation. Check yoke phasing first because the shaft was just disturbed, then check each joint for free movement."
+  },
+  {
+   "id": "t5-002",
+   "area": "A",
+   "q": "A power steering system has hard steering. With a flow and pressure analyzer installed, flow is within specification with the load valve open. When the load valve is briefly closed, pressure reaches only 900 psi; the specification is 2,175 psi. What do these results indicate?",
+   "choices": [
+    "The steering gear is leaking internally",
+    "The pump or its relief valve is faulty",
+    "The gear poppet valves open too soon",
+    "The return line to the reservoir is restricted"
+   ],
+   "answer": 1,
+   "why": "Closing the load valve isolates the pump from the gear, so low pressure must come from the pump or its relief valve. Gear leakage and poppet settings cannot affect this reading."
+  },
+  {
+   "id": "t5-003",
+   "area": "A",
+   "q": "A power steering pump reaches its specified relief pressure with the analyzer load valve closed. With the valve open and spacer blocks at the axle stops to keep the poppets closed, holding the wheel at full turn gives only 1,300 psi and flow through the gear is three times the maximum leakage specification. What should the technician do?",
+   "choices": [
+    "Repair or replace the steering gear",
+    "Replace the power steering pump",
+    "Increase the pump relief setting",
+    "Install a larger return hose"
+   ],
+   "answer": 0,
+   "why": "The pump has proved it can make pressure. Low pressure with high flow at full turn means fluid is bypassing inside the gear."
+  },
+  {
+   "id": "t5-004",
+   "area": "A",
+   "q": "A truck has had its axle stops reset to reduce wheel cut. The steering gear has manually adjusted poppet valves. Technician A says the poppets should be reset so they relieve pressure just before the axle stops make contact. Technician B says the poppets set the maximum pressure available while driving straight ahead. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Poppets unload the gear near the ends of wheel travel, so they must be matched to the axle stops. Maximum system pressure is set by the pump relief valve."
+  },
+  {
+   "id": "t5-005",
+   "area": "A",
+   "q": "A power steering pump growls and the fluid in the reservoir is tan and full of foam. There is no water in the fluid. Which of these is the MOST likely cause?",
+   "choices": [
+    "A seeping fitting on the pressure hose",
+    "A pump relief valve that is stuck closed",
+    "A steering gear sector shaft set too tight",
+    "A loose clamp on the pump suction hose"
+   ],
+   "answer": 3,
+   "why": "The suction side runs at or below atmospheric pressure, so a loose clamp there draws in air and aerates the fluid. A leak on the pressure side pushes fluid out."
+  },
+  {
+   "id": "t5-006",
+   "area": "A",
+   "q": "A steering wheel with an airbag must be removed. Technician A says a live airbag module should be set on the bench with its trim cover facing down. Technician B says the battery should be disconnected and the specified waiting time observed before the module is unplugged. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The wait lets the reserve energy in the SRS control unit discharge. A live module is stored trim cover up so that an accidental deployment does not launch it."
+  },
+  {
+   "id": "t5-007",
+   "area": "A",
+   "q": "Since a pitman arm was replaced, wheel cut measures 48 degrees to the left and 36 degrees to the right. The right axle stop is never reached, and the steering gear runs out of travel. What is the MOST likely cause?",
+   "choices": [
+    "The tie rod tube is adjusted too long",
+    "The pump relief pressure is set too low",
+    "The pitman arm is off its timing mark",
+    "The drag link sockets are badly worn"
+   ],
+   "answer": 2,
+   "why": "An arm installed on the wrong spline shifts the gear away from center, leaving too little travel on one side. Toe or relief pressure errors would not use up gear travel in one direction."
+  },
+  {
+   "id": "t5-008",
+   "area": "A",
+   "q": "All of the following can cause excessive steering wheel free play EXCEPT:",
+   "choices": [
+    "a loose pitman arm on the sector shaft",
+    "a seized steering shaft U-joint",
+    "worn ball sockets on the drag link",
+    "too much lash at the sector shaft"
+   ],
+   "answer": 1,
+   "why": "A seized joint causes binding and uneven effort, not free play. The others all let the steering wheel move without moving the front wheels."
+  },
+  {
+   "id": "t5-009",
+   "area": "A",
+   "q": "A tie rod cross tube and its ends are being installed. Technician A says the tube clamps must be positioned so they clear the axle beam through full wheel cut. Technician B says the end threads must be engaged in the tube past the clamp slot. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Clamps that strike the axle can limit steering or loosen, and a rod end not threaded past the slot cannot be gripped properly. Both checks are needed."
+  },
+  {
+   "id": "t5-010",
+   "area": "A",
+   "q": "A technician is going to check and adjust sector shaft backlash on an integral power steering gear. What should be done first?",
+   "choices": [
+    "Center the gear and disconnect the drag link",
+    "Turn the gear to full left and hold it there",
+    "Back out both poppet adjusting screws fully",
+    "Raise the engine speed to governed rpm"
+   ],
+   "answer": 0,
+   "why": "The high point that controls lash is at the center of gear travel, and disconnecting the drag link removes linkage play from the check. Adjusting off center can leave the gear too tight at center."
+  },
+  {
+   "id": "t5-011",
+   "area": "A",
+   "q": "Steering is very hard at idle but becomes normal when engine speed is raised to 1,500 rpm. The front axle is loaded normally. Technician A says binding kingpins are the cause. Technician B says a seized intermediate shaft slip joint is the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Effort that improves with engine speed points to low pump output at idle, such as a worn pump or slipping drive. Mechanical binding would be present at every engine speed."
+  },
+  {
+   "id": "t5-012",
+   "area": "A",
+   "q": "After a power steering gear is replaced, the system must be purged of air. Which procedure is correct?",
+   "choices": [
+    "Hold the wheel hard against one stop at high idle until the foam disappears",
+    "Loosen the pressure hose at the pump with the engine at governed speed",
+    "Run the engine at high idle with the reservoir at the add mark for 10 minutes",
+    "Turn the wheel slowly from side to side at idle, keeping the reservoir full"
+   ],
+   "answer": 3,
+   "why": "Slow turns at idle move the air back to the reservoir, and a full reservoir stops more air being drawn in. Holding against a stop overheats the fluid and pump."
+  },
+  {
+   "id": "t5-013",
+   "area": "A",
+   "q": "A truck with electric torque-assist steering has a new assist unit with a built-in torque and angle sensor. The truck now pulls to one side and a steering assist code is stored, but toe and tire pressures are correct. What should be done next?",
+   "choices": [
+    "Change the caster with tapered shims",
+    "Replace the new assist unit again",
+    "Perform the sensor calibration procedure",
+    "Raise the hydraulic pump relief pressure"
+   ],
+   "answer": 2,
+   "why": "A new sensor must learn the straight-ahead, zero-torque position. Without that calibration the unit can apply assist when none is needed."
+  },
+  {
+   "id": "t5-014",
+   "area": "A",
+   "q": "A cab with rear air suspension rides harshly after its leveling valve was replaced. Air supply pressure is correct, there are no leaks, and cab ride height is 1 inch below specification. What should the technician do?",
+   "choices": [
+    "Replace both cab air springs",
+    "Adjust the leveling valve linkage",
+    "Install stiffer cab shock absorbers",
+    "Raise the governor cut-out pressure"
+   ],
+   "answer": 1,
+   "why": "With good supply pressure and no leaks, low cab height after a valve replacement points to linkage adjustment. The valve controls height, not the governor."
+  },
+  {
+   "id": "t5-015",
+   "area": "B",
+   "q": "A front axle has 0.040 inch of vertical clearance between the steering knuckle and the axle beam. The maker allows 0.015 inch. The kingpin, bushings and thrust bearing are within specification. How is this corrected?",
+   "choices": [
+    "Install a thicker knuckle shim pack",
+    "Tighten the kingpin draw keys further",
+    "Ream the upper bushing oversize",
+    "Reduce the wheel bearing end play"
+   ],
+   "answer": 0,
+   "why": "Shims between the knuckle and the beam set vertical clearance. Draw keys only lock the kingpin in the beam."
+  },
+  {
+   "id": "t5-016",
+   "area": "B",
+   "q": "Kingpin bushings are being checked for wear with a dial indicator. Technician A says applying the service brakes keeps wheel bearing play out of the reading. Technician B says the tire should stay on the floor carrying full weight during the check. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Locking the hub to the knuckle with the brakes removes bearing play from the measurement. The axle must be raised so the knuckle can be rocked on the kingpin."
+  },
+  {
+   "id": "t5-017",
+   "area": "B",
+   "q": "Right after a long road test on a rough road, three drive-axle shock absorbers are warm to the touch and the fourth is at outside air temperature. None are leaking. What does this indicate?",
+   "choices": [
+    "The three warm shocks are overloaded",
+    "The cool shock has the best damping",
+    "The three warm shocks have lost fluid",
+    "The cool shock is not doing any work"
+   ],
+   "answer": 3,
+   "why": "A working shock turns suspension movement into heat. One that stays cool is not damping and should be replaced even if it is dry."
+  },
+  {
+   "id": "t5-018",
+   "area": "B",
+   "q": "Leaf spring U-bolts have been replaced on a drive axle. Technician A says the nuts should be retorqued after the vehicle has been in service for the mileage the maker specifies. Technician B says final torque should be applied with the axle hanging and no weight on the springs. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The parts settle in service, so clamp load drops and must be restored. Final torque is applied with the vehicle weight on the springs so the stack is seated."
+  },
+  {
+   "id": "t5-019",
+   "area": "B",
+   "q": "A tandem tractor has a driveline vibration under load that began after a torque rod was replaced on the rear drive axle. The driveshafts are balanced and in phase. What is the MOST likely cause?",
+   "choices": [
+    "The torque rod bushing is too soft for the load",
+    "The rear axle U-bolts were replaced at the same time",
+    "The torque rod length changed the pinion angle",
+    "The rear axle shocks were left off during the repair"
+   ],
+   "answer": 2,
+   "why": "Torque rods locate the axle housing in rotation, so a wrong length tips the pinion and gives unequal U-joint working angles. Measure the angles before replacing driveline parts."
+  },
+  {
+   "id": "t5-020",
+   "area": "B",
+   "q": "A tractor parked overnight with air suspension has empty air springs in the morning, but both brake reservoirs still hold about 70 psi. Where is the leak?",
+   "choices": [
+    "Between the air compressor and the supply reservoir",
+    "Downstream of the suspension pressure protection valve",
+    "In the service brake lines past the foot valve",
+    "In the governor unloader line to the compressor"
+   ],
+   "answer": 1,
+   "why": "The pressure protection valve closes to save brake air when the suspension circuit leaks. Reservoirs that hold pressure show the loss is on the suspension side."
+  },
+  {
+   "id": "t5-021",
+   "area": "B",
+   "q": "Air suspension ride height on a drive axle is 1 inch above specification. Technician A says this cannot affect driveline angles. Technician B says ride height should be measured with the frame jacked up and the axle hanging. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Wrong ride height changes pinion and U-joint angles. Height is measured on level ground, with tires on the floor and the air system at normal pressure."
+  },
+  {
+   "id": "t5-022",
+   "area": "B",
+   "q": "An air-operated lift axle will not raise all the way. The lift springs have full supply pressure, and 25 psi remains in the load (ride) springs with the control in the raise position. What is the MOST likely cause?",
+   "choices": [
+    "The load springs are not being exhausted",
+    "The lift springs are leaking at the bead",
+    "The load regulator is set too low for the axle",
+    "The supply line to the lift springs is kinked"
+   ],
+   "answer": 0,
+   "why": "Pressure trapped in the load springs works against the lift springs. Full pressure in the lift springs rules out a supply restriction or a large leak there."
+  },
+  {
+   "id": "t5-023",
+   "area": "B",
+   "q": "A crack in a frame rail will be welded by a procedure the truck maker approves. Technician A says the batteries should be disconnected and the electronic modules protected as the maker specifies before welding. Technician B says drilling a hole at the end of the crack helps keep it from spreading. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Welding current can destroy electronic modules, so they are isolated first. A stop hole removes the sharp crack tip where the stress concentrates."
+  },
+  {
+   "id": "t5-024",
+   "area": "B",
+   "q": "Diagonal measurements taken between matching points on a truck frame differ by 3/4 inch. Both rails are straight and level, but one rail sits ahead of the other. What is this condition called?",
+   "choices": [
+    "Sidesway",
+    "Twist",
+    "Sag",
+    "Diamond"
+   ],
+   "answer": 3,
+   "why": "Diamond means one rail has moved forward or back relative to the other, so the frame is out of square. Sidesway is a sideways bend, and twist and sag are vertical problems."
+  },
+  {
+   "id": "t5-025",
+   "area": "B",
+   "q": "A tractor steers heavily and is slow to straighten after a turn when coupled to a loaded trailer. It steers normally when bobtail. Technician A says excessive clearance between the lock jaws and the kingpin is the cause. Technician B says a dry fifth wheel top plate may be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A dry plate resists rotation between tractor and trailer, which the driver feels as hard steering and poor recovery. Loose jaws cause fore-and-aft knocking instead."
+  },
+  {
+   "id": "t5-026",
+   "area": "B",
+   "q": "A driver feels a thud when starting and stopping with a trailer. There is no movement at the fifth wheel mounts or slider, and the trailer kingpin is within specification. What should be checked next?",
+   "choices": [
+    "Grease coverage on the top plate",
+    "Drive axle shock absorber mounts",
+    "Lock jaw adjustment to the kingpin",
+    "Trailer landing gear ground clearance"
+   ],
+   "answer": 2,
+   "why": "Excess space between the jaws and the kingpin lets the trailer move fore and aft. Adjust or rebuild the lock after checking it with a kingpin gauge."
+  },
+  {
+   "id": "t5-027",
+   "area": "B",
+   "q": "An air-release sliding fifth wheel will not move. The cylinder has full air pressure and is not leaking, but the locking plungers stay engaged. The trailer is coupled and its brakes are applied. What should be tried first?",
+   "choices": [
+    "Raise the system pressure by changing the governor",
+    "Ease the tractor slightly to unload the plungers",
+    "Cut the plungers out and fit a new slide rail",
+    "Hammer the top plate toward the front of the truck"
+   ],
+   "answer": 1,
+   "why": "Side load on the plungers can hold them in the rack teeth even with good air pressure. Moving the tractor slightly takes the load off so the cylinder can withdraw them."
+  },
+  {
+   "id": "t5-028",
+   "area": "B",
+   "q": "The horn of a pintle hook is worn past the maker's limit. Technician A says the worn area can be built up with weld and ground to shape. Technician B says the pintle hook should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Welding alters the heat treatment of the hook and is not an acceptable repair. A hook worn beyond the limit must be replaced."
+  },
+  {
+   "id": "t5-029",
+   "area": "B",
+   "q": "The wheelbase of a truck with leaf springs measures 1/2 inch shorter on the left side than on the right. Technician A says a broken spring center bolt may have let the axle shift. Technician B says worn parts at the left spring hanger may be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The center bolt locates the axle on the spring, and the hanger locates the spring on the frame. Failure at either point can move one end of the axle."
+  },
+  {
+   "id": "t5-030",
+   "area": "B",
+   "q": "A truck with steel front springs leans to the right on a level floor because the right spring has sagged. Technician A says raising the right front tire pressure above the maximum on the sidewall will correct the lean. Technician B says loosening the left spring U-bolts will level the truck. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A sagged spring is corrected by replacing springs, normally in pairs. Overinflating a tire or loosening U-bolts creates a hazard and leaves the weak spring in place."
+  },
+  {
+   "id": "t5-031",
+   "area": "B",
+   "q": "Worn rivets that hold a crossmember to a frame rail are being replaced. Unless the truck maker says otherwise, what should be used?",
+   "choices": [
+    "Grade 8 bolts in holes reamed for a close fit",
+    "Grade 2 bolts in holes drilled 1/8 inch oversize",
+    "Weld beads run along the rail flange edges",
+    "Stainless screws with nylon locking inserts"
+   ],
+   "answer": 0,
+   "why": "High-strength bolts in close-fitting holes carry the load by clamping and do not let the joint work. Welding the flanges weakens the rail."
+  },
+  {
+   "id": "t5-032",
+   "area": "B",
+   "q": "The front axle of a spring-suspension trailer tandem locks its wheels during moderate braking and weighs 4,000 pounds less than the rear axle. Brake adjustment is equal. What is the MOST likely cause?",
+   "choices": [
+    "A leaking shock absorber on each axle",
+    "Too much toe-in on the rear trailer axle",
+    "Low tire pressure on the front axle duals",
+    "A seized equalizer between the springs"
+   ],
+   "answer": 3,
+   "why": "The equalizer pivots to share load between the two axles. If it seizes, one axle carries less weight and its tires lose grip first."
+  },
+  {
+   "id": "t5-033",
+   "area": "B",
+   "q": "All of the following can make a parked truck lean to one side EXCEPT:",
+   "choices": [
+    "a broken leaf in one spring pack",
+    "a misadjusted height control valve on one side",
+    "a worn-out hydraulic shock absorber",
+    "a sagged spring on the low side"
+   ],
+   "answer": 2,
+   "why": "A conventional hydraulic shock controls movement but does not support the weight of the vehicle. The other faults change the static height on one side."
+  },
+  {
+   "id": "t5-034",
+   "area": "C",
+   "q": "A truck wanders on a level highway. Caster measures +1 degree on both sides and the specification is +4 degrees. The axle mounts below the springs. Technician A says low positive caster can cause wandering and poor steering return. Technician B says tapered shims with the thick end toward the front of the truck will raise the caster reading. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Low caster reduces the self-centering force. With the axle below the spring, the thick end must face the rear to tip the top of the kingpin rearward and increase caster."
+  },
+  {
+   "id": "t5-035",
+   "area": "C",
+   "q": "Front caster measures +2.0 degrees on the left and +4.5 degrees on the right. Tires, brakes, toe and rear axle alignment are good. How will the truck behave on a flat road?",
+   "choices": [
+    "It will lead to the right",
+    "It will lead to the left",
+    "It will shimmy only when stopped",
+    "It will understeer equally each way"
+   ],
+   "answer": 1,
+   "why": "A vehicle leads toward the side with less positive caster, which is the left here."
+  },
+  {
+   "id": "t5-036",
+   "area": "C",
+   "q": "On an I-beam front axle, left camber is 1.5 degrees more positive than specification, and left kingpin inclination is at specification. Wheel bearing and kingpin play are within limits. What is the MOST likely cause?",
+   "choices": [
+    "A bent spindle on the left knuckle",
+    "A bent axle beam near the left spring",
+    "A wrong caster shim on the left side",
+    "A cross tube that is adjusted too long"
+   ],
+   "answer": 0,
+   "why": "If the beam were bent, camber and KPI would change together. A camber error with correct KPI puts the bend in the knuckle or spindle."
+  },
+  {
+   "id": "t5-037",
+   "area": "C",
+   "q": "Camber is out of specification on a forged I-beam axle because the beam is bent. Technician A says the beam should be heated with a torch and bent back. Technician B says tapered caster shims will restore the camber. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Heat destroys the temper of a forged beam, and caster shims rotate the beam without correcting camber. Follow the axle maker, which usually means replacing the beam."
+  },
+  {
+   "id": "t5-038",
+   "area": "C",
+   "q": "Both steer tires have feathered treads with the sharp edges pointing toward the center of the truck. What is the MOST likely cause?",
+   "choices": [
+    "Too much toe-out",
+    "Too little caster",
+    "Too much air pressure",
+    "Too much toe-in"
+   ],
+   "answer": 3,
+   "why": "Excess toe-in scrubs both tires sideways and leaves sharp edges facing inboard. Toe-out leaves them facing outboard."
+  },
+  {
+   "id": "t5-039",
+   "area": "C",
+   "q": "A steer axle has 3/16 inch of toe-out. The specification is 1/16 inch of toe-in. The cross tube is behind the axle. What adjustment is needed?",
+   "choices": [
+    "Shorten the cross tube",
+    "Lengthen the drag link",
+    "Lengthen the cross tube",
+    "Shorten the drag link"
+   ],
+   "answer": 2,
+   "why": "With the tube behind the axle, making it longer pushes the rear of the wheels apart and moves the front edges together. The drag link only changes steering wheel position."
+  },
+  {
+   "id": "t5-040",
+   "area": "C",
+   "q": "Toe is being measured on a heavy truck steer axle. Technician A says the final reading should be taken with the front wheels hanging in the air. Technician B says the truck should be rolled forward to settle the tires before the final reading. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Toe is measured with the vehicle weight on the tires. Rolling forward takes up the linkage clearance in the same direction as driving does."
+  },
+  {
+   "id": "t5-041",
+   "area": "C",
+   "q": "Both drive axles of a tandem tractor are parallel to each other, but they point slightly to the right of the frame centerline. Technician A says this can make the steering wheel sit off center when driving straight. Technician B says recentering the steering wheel with the drag link is a complete repair. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The driver has to steer against the thrust angle, so the wheel sits off center. Moving the wheel hides the symptom while the truck still runs with a thrust angle and wears tires."
+  },
+  {
+   "id": "t5-042",
+   "area": "C",
+   "q": "A technician suspects that the two axles of a drive tandem are not parallel. Which check confirms this?",
+   "choices": [
+    "Compare the tread depth of the inner and outer duals",
+    "Compare axle center-to-center distance on each side",
+    "Compare frame height above the front and rear axles",
+    "Compare the camber reading on all four wheel ends"
+   ],
+   "answer": 1,
+   "why": "Parallel axles have equal center-to-center distances on the left and right sides. A trammel bar or alignment equipment is used for this check."
+  },
+  {
+   "id": "t5-043",
+   "area": "C",
+   "q": "A two-axle truck has a wheelbase 1/2 inch longer on the right side than on the left because the drive axle is skewed. Front alignment is correct. What will the driver notice?",
+   "choices": [
+    "A pull left, with the wheel held to the right",
+    "A pull right, with the wheel held to the left",
+    "Hard steering that is equal in both directions",
+    "Wheel shimmy that stops during acceleration"
+   ],
+   "answer": 0,
+   "why": "With its right end set back, the axle pushes the rear of the truck to the right, which turns the front to the left. The driver must steer right to go straight."
+  },
+  {
+   "id": "t5-044",
+   "area": "C",
+   "q": "Steer tires squeal and scrub in turns, but toe is correct with the wheels straight ahead. With the inside wheel at 20 degrees, the outside wheel turns 20 degrees; the specification is 17.5 degrees. What is the MOST likely cause?",
+   "choices": [
+    "A weak power steering pump",
+    "Uneven front wheel caster",
+    "Loose front spring shackles",
+    "A bent steering (tie rod) arm"
+   ],
+   "answer": 3,
+   "why": "The tie rod arm angles create toe-out on turns. If straight-ahead toe is correct but the turning angle is wrong, a bent arm is the likely cause."
+  },
+  {
+   "id": "t5-045",
+   "area": "C",
+   "q": "The front wheels of a truck shimmy after hitting a bump at 45 mph. Technician A says too much positive caster may be the cause. Technician B says worn kingpin bushings may be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Excess caster increases the tendency of the wheels to oscillate, and loose kingpins let the oscillation build. Both belong on the diagnosis list."
+  },
+  {
+   "id": "t5-046",
+   "area": "C",
+   "q": "A truck tracks straight at all speeds but pulls hard to the right whenever the brakes are applied. Wheel alignment is within specification. What is the MOST likely cause?",
+   "choices": [
+    "A dragging left steer axle brake",
+    "Excess toe-in on the steer axle",
+    "A weak left steer axle brake",
+    "Too little caster on both sides"
+   ],
+   "answer": 2,
+   "why": "A pull only while braking points to unequal brake force. The truck pulls toward the side with the stronger brake, so the left brake is weak."
+  },
+  {
+   "id": "t5-047",
+   "area": "C",
+   "q": "After front-end work, a truck keeps drifting in the direction of the last turn. After a left turn it drifts left, and after a right turn it drifts right. What is the MOST likely cause?",
+   "choices": [
+    "Unequal steer tire pressures",
+    "Binding kingpins or linkage joints",
+    "Worn rear torque rod bushings",
+    "A bent drive axle housing"
+   ],
+   "answer": 1,
+   "why": "This is memory steer: friction keeps the wheels from returning to center. A tire or rear axle fault pulls the same way every time."
+  },
+  {
+   "id": "t5-048",
+   "area": "C",
+   "q": "Front toe has been adjusted on a truck with stability control and a steering angle sensor. Technician A says the sensor needs calibration only if the sensor itself is replaced. Technician B says the maker may require a sensor calibration after the alignment. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Alignment can change the steering wheel position that matches straight ahead. Many makers call for a sensor calibration after alignment or steering work."
+  },
+  {
+   "id": "t5-049",
+   "area": "C",
+   "q": "During an alignment check, the left camber reading changes by 0.5 degree when the top of the raised tire is pushed in and pulled out. With the service brakes applied, the movement stops. What should be done before recording alignment angles?",
+   "choices": [
+    "Adjust the wheel bearings",
+    "Replace the kingpin bushings",
+    "Install new tie rod ends",
+    "Reset the axle stops"
+   ],
+   "answer": 0,
+   "why": "The brakes lock the hub to the knuckle, so movement that disappears is in the wheel bearings. Kingpin play would remain."
+  },
+  {
+   "id": "t5-050",
+   "area": "D",
+   "q": "A steer tire has cupped (scalloped) wear around its tread. Technician A says an out-of-balance wheel assembly may be the cause. Technician B says worn shock absorbers may be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Imbalance makes the tire bounce, and weak shocks fail to control the bounce. Either one leaves cups around the tread."
+  },
+  {
+   "id": "t5-051",
+   "area": "D",
+   "q": "One tire in a dual set is 3/4 inch smaller in diameter than its mate. Both are inflated to the same pressure. What will happen?",
+   "choices": [
+    "The smaller tire will carry most of the load",
+    "The larger tire will run cooler than normal",
+    "The larger tire will turn faster than its mate",
+    "The smaller tire will scuff and wear quickly"
+   ],
+   "answer": 3,
+   "why": "Bolted together, both tires turn at the same rpm, so the smaller one slips on the road and wears. The larger tire is overloaded and runs hotter."
+  },
+  {
+   "id": "t5-052",
+   "area": "D",
+   "q": "Hub-piloted disc wheels are being installed. Technician A says the wheels are centered by the lug nuts. Technician B says the nuts must have ball (spherical) seats. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Hub-piloted wheels are centered by pads on the hub and use two-piece flange nuts. Ball-seat nuts center stud-piloted wheels."
+  },
+  {
+   "id": "t5-053",
+   "area": "D",
+   "q": "Hub-piloted wheels with M22 studs are being installed. The specification is 450 to 500 lb-ft. Which procedure is correct?",
+   "choices": [
+    "Tighten each nut fully in clockwise order, then paint-mark all of the nuts",
+    "Run each nut to full torque with an impact wrench, then road test the truck",
+    "Tighten in stages in a star pattern, then recheck after 50 to 100 miles",
+    "Tighten in stages in a star pattern, then add 100 lb-ft for wheel settling"
+   ],
+   "answer": 2,
+   "why": "Staged tightening in a star pattern seats the wheel evenly, and the recheck catches clamp loss as the parts settle. Overtorquing stretches studs."
+  },
+  {
+   "id": "t5-054",
+   "area": "D",
+   "q": "A steer tire and wheel assembly has 0.140 inch of radial runout measured at the tread. The wheel alone has 0.015 inch. The shop specification is 0.095 inch at the tread. What should be done first?",
+   "choices": [
+    "Replace the wheel hub and bearings",
+    "Check bead seating and remount the tire",
+    "Replace the wheel with a new one",
+    "Add balance weight opposite the high spot"
+   ],
+   "answer": 1,
+   "why": "The wheel is nearly true, so the runout is in the tire or the way it is seated. Balance weight cannot correct an out-of-round assembly."
+  },
+  {
+   "id": "t5-055",
+   "area": "D",
+   "q": "Conventional, manually adjusted truck wheel bearings have been serviced. Technician A says final end play should be between 0.010 and 0.015 inch. Technician B says final end play should be verified with a dial indicator and fall between 0.001 and 0.005 inch. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The widely used specification for manually adjusted bearings is 0.001 to 0.005 inch, measured with a dial indicator. More play shortens bearing and seal life."
+  },
+  {
+   "id": "t5-056",
+   "area": "D",
+   "q": "A unitized steer axle hub is over the maker's end play limit. Technician A says the hub assembly should be replaced as a unit. Technician B says tightening the spindle nut beyond specification will restore the correct end play. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A unitized hub is sealed, with its clearance set during manufacture. Extra nut torque cannot correct wear and can damage the unit."
+  },
+  {
+   "id": "t5-057",
+   "area": "D",
+   "q": "An oil-lubricated hub with a sight-window cap is being checked. Technician A says oil should be filled to the top of the window so there is no air space. Technician B says milky oil is normal and needs no action. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Oil goes to the level line on the cap because overfilling can cause leaks. Milky oil contains water, so the seal, cap and bearings must be inspected."
+  },
+  {
+   "id": "t5-058",
+   "area": "D",
+   "q": "An outer dual tire that should be at 100 psi is found at 65 psi after a highway run. What should the technician do?",
+   "choices": [
+    "Remove the tire and inspect it inside and out",
+    "Inflate it to 100 psi and return it to service",
+    "Inflate it to 110 psi to allow for a slow leak",
+    "Lower the inner dual to 65 psi so they match"
+   ],
+   "answer": 0,
+   "why": "A tire run at 80 percent of its specified pressure or less is treated as run flat and may have a damaged casing. Inflating it without an inspection risks a zipper rupture."
+  },
+  {
+   "id": "t5-059",
+   "area": "D",
+   "q": "After a tire rotation on a truck with direct TPMS, a low-pressure warning is shown for the left steer tire. A gauge shows that the left steer tire is correct, but a drive tire is low. What is the MOST likely cause?",
+   "choices": [
+    "The left steer sensor battery is dead",
+    "The drive tire sensor is the wrong type",
+    "The display module has lost its power feed",
+    "Sensor positions were not relearned"
+   ],
+   "answer": 3,
+   "why": "The sensor now on the drive axle is still assigned to the left steer position. Relearn the positions and correct the low tire."
+  },
+  {
+   "id": "t5-060",
+   "area": "D",
+   "q": "One wheel stud is found broken on a 10-stud hub-piloted drive wheel. The other studs look good. Which studs should be replaced?",
+   "choices": [
+    "Only the broken stud, using a new cap nut",
+    "The broken stud and the one directly opposite",
+    "The broken stud and the one on each side of it",
+    "Every second stud, starting at the broken one"
+   ],
+   "answer": 2,
+   "why": "The studs next to a broken one have carried extra load and are likely to be fatigued. If two or more are broken, replace the whole set."
+  }
+ ]
+}

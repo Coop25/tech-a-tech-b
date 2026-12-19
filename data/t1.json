@@ -1,0 +1,1602 @@
+{
+ "id": "t1",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This is the largest area of the test. It covers choosing the right test and reading its result: vacuum, power balance, compression, leakage, scope patterns, and starting and charging checks. Verify the complaint first, then ask whether a fault affects one cylinder, one bank or the whole engine.",
+   "topics": [
+    {
+     "title": "Mechanical condition tests",
+     "points": [
+      "Normal idle vacuum is typically a steady 17 to 21 in. Hg at sea level; it drops about 1 in. Hg for each 1,000 ft of altitude.",
+      "Steady but low vacuum suggests late ignition timing, late valve timing or an intake leak; a regular drop suggests one leaking valve or a dead cylinder.",
+      "In a power balance test, the cylinder with the smallest rpm drop is contributing the least.",
+      "For a compression test, disable fuel and ignition, hold the throttle open, and crank each cylinder through at least four compression strokes.",
+      "A big rise on a wet compression test points to rings or cylinder wear; little change points to valves, a head gasket or a damaged piston.",
+      "For a leakage test, put the piston at TDC on the compression stroke. Over about 20% leakage usually needs attention."
+     ]
+    },
+    {
+     "title": "Where the air goes in a leakage test",
+     "points": [
+      "Throttle body: intake valve.",
+      "Tailpipe: exhaust valve.",
+      "Oil filler or dipstick tube: rings, piston or cylinder wall.",
+      "Bubbles in the radiator: head gasket, cracked head or cracked block.",
+      "Next spark plug hole: head gasket leaking between cylinders."
+     ]
+    },
+    {
+     "title": "Noise, smoke and odor",
+     "points": [
+      "A rod bearing knock gets quieter when that cylinder is disabled; a main bearing knock is deeper and is worst under load.",
+      "Piston slap is loudest on a cold engine and fades as it warms up.",
+      "Blue smoke is oil: at startup, suspect valve seals; on acceleration, suspect rings.",
+      "Black smoke is a rich mixture. White smoke with a sweet odor is coolant.",
+      "A rotten egg odor usually means a converter working with a rich mixture or high-sulfur fuel."
+     ]
+    },
+    {
+     "title": "Starting system tests",
+     "points": [
+      "High current with slow cranking means a dragging or shorted starter, or a tight engine.",
+      "Low current with slow cranking means high resistance or a weak battery.",
+      "Measure voltage drop while cranking. Typical limits are 0.5 volt for the insulated side and 0.2 volt for the ground side.",
+      "If there is no click, check battery voltage at the solenoid S terminal, then work back through the relay, neutral switch and ignition switch.",
+      "A grinding noise or a starter that spins without turning the engine points to the drive or the ring gear."
+     ]
+    },
+    {
+     "title": "Charging and battery drain",
+     "points": [
+      "Charging voltage is typically 13.5 to 14.8 volts at the battery.",
+      "Higher voltage at the alternator than at the battery, under load, means a voltage drop in the cable or ground.",
+      "Excess AC ripple means a bad diode or stator; a bad diode can also drain the battery with the key off.",
+      "Wait for modules to go to sleep before reading key-off draw. A common limit is about 50 milliamps.",
+      "A worn tensioner or glazed belt can cause undercharging only under high load."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Vacuum is normal at idle and drops slowly at a held 2,500 rpm",
+     "cause": "Restricted exhaust; confirm with a back pressure gauge at the upstream O2 sensor port"
+    },
+    {
+     "symptom": "Cranks fast with even, low compression in all cylinders",
+     "cause": "Jumped timing chain or belt; check cam timing marks"
+    },
+    {
+     "symptom": "Two cylinders next to each other have low compression",
+     "cause": "Head gasket leak between them; confirm with a leakage test"
+    },
+    {
+     "symptom": "Single click or slow crank with low starter current",
+     "cause": "High resistance in cables or solenoid contacts; do a cranking voltage drop test"
+    },
+    {
+     "symptom": "Battery is dead after sitting",
+     "cause": "Parasitic draw or bad alternator diode; measure key-off current after modules sleep"
+    },
+    {
+     "symptom": "Blue smoke for a few seconds after an overnight stop",
+     "cause": "Worn valve stem seals or guides; inspect seals and check for oily plugs"
+    }
+   ],
+   "traps": [
+    "Do not condemn a battery that is discharged. Charge it, then load test it.",
+    "A leakage test with the piston off TDC looks like two bad valves. Compare with the compression result.",
+    "High starter current is not caused by corroded cables. Resistance lowers current."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers head removal, measurement, valve train inspection and correct assembly. Questions often give a measurement and a limit and ask if the part can be reused, machined or must be replaced.",
+   "topics": [
+    {
+     "title": "Cylinder head inspection",
+     "points": [
+      "Check warpage with a straightedge and feeler gauge lengthwise, crosswise and diagonally.",
+      "Compare head thickness with the minimum before resurfacing.",
+      "Use magnetic particle testing on iron only; use dye penetrant or a pressure test on aluminum.",
+      "Loosen head bolts in reverse of the tightening sequence with the engine cold to avoid warping the head.",
+      "Cutting the head on a V engine or an overhead cam engine can change manifold fit or cam timing."
+     ]
+    },
+    {
+     "title": "Valves, guides and seats",
+     "points": [
+      "A wide seat runs cooler but seals less well; a narrow seat seals well but wears and transfers less heat.",
+      "Seat contact should be near the middle of the valve face.",
+      "Use a narrowing stone or cutter of another angle to move the seat contact up or down.",
+      "Service the guide before cutting the seat, because the guide centers the seat cutter.",
+      "Too little margin on the valve head leads to a burned valve."
+     ]
+    },
+    {
+     "title": "Springs and stem height",
+     "points": [
+      "Check springs for free length, squareness and pressure at the specified height.",
+      "Grinding the valve and seat raises the stem tip and increases installed spring height.",
+      "Shims under the spring restore installed height; too many shims can cause coil bind.",
+      "Tall stems on non-adjustable hydraulic lifters can hold the valves open."
+     ]
+    },
+    {
+     "title": "Valve train and assembly",
+     "points": [
+      "Set clearance with the lifter on the base circle of the cam.",
+      "Too little clearance burns valves; too much makes noise and reduces lift.",
+      "Measure lobe lift at the pushrod with a dial indicator and compare cylinders.",
+      "Used flat tappets must go back on the same lobes; install new lifters with a new flat tappet cam.",
+      "Torque-to-yield bolts are tightened to a torque and then turned a set angle, and are normally replaced.",
+      "Clean and dry blind bolt holes before installing bolts."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Ticking at half engine speed",
+     "cause": "Excess valve clearance, worn lobe or a collapsed lifter; measure clearance and lobe lift"
+    },
+    {
+     "symptom": "Popping back through the intake",
+     "cause": "Intake valve not sealing or worn exhaust lobe; check leakage and cam lift"
+    },
+    {
+     "symptom": "Oil fouled plugs with good compression",
+     "cause": "Worn guides or seals; check stem-to-guide clearance"
+    },
+    {
+     "symptom": "Repeat head gasket failure",
+     "cause": "Warped head or block, or poor bolt clamp load; check both surfaces and bolt holes"
+    },
+    {
+     "symptom": "A bent pushrod",
+     "cause": "Sticking valve, coil bind or piston contact; check the guide and spring"
+    }
+   ],
+   "traps": [
+    "Resurfacing does not fix every warped head. If the cut goes below minimum thickness, replace the head.",
+    "New lifters do not repair a worn cam lobe.",
+    "Excess clearance does not hold a valve open. Too little clearance does."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers measurement and fitting of block parts. Know what each measurement means, what tool takes it, and what wear pattern each fault leaves.",
+   "topics": [
+    {
+     "title": "Cylinder bores",
+     "points": [
+      "Taper is the difference in diameter between the top and bottom of ring travel.",
+      "Out-of-round is the difference between two directions at the same depth.",
+      "Most wear is at the top of ring travel across the thrust faces.",
+      "Remove the ring ridge before pushing pistons out.",
+      "After honing, wash the bores with hot soapy water until a white cloth stays clean."
+     ]
+    },
+    {
+     "title": "Pistons and rings",
+     "points": [
+      "Measure the piston at the point given by the maker, usually on the skirt 90 degrees from the pin.",
+      "Check ring end gap with the ring squared in the bore at the bottom of ring travel if the bore is worn.",
+      "Check side clearance with a feeler gauge between the ring and a clean groove.",
+      "Stagger the ring gaps, and install marked rings with the mark up.",
+      "Put the piston mark toward the front and match the rod and cap numbers."
+     ]
+    },
+    {
+     "title": "Crankshaft and bearings",
+     "points": [
+      "Measure journals for wear, taper and out-of-round with a micrometer.",
+      "Plastic gauging material gets wider as clearance gets smaller. Do not turn the crankshaft with it in place.",
+      "End play is set by the thrust bearing and measured with a dial indicator or feeler gauge.",
+      "Wear on all main bearings that is worst in the center suggests a bent crankshaft or a warped block.",
+      "Bearing inserts need spread and crush to stay tight in the bore. Never file bearing caps."
+     ]
+    },
+    {
+     "title": "Timing, damper and flywheel",
+     "points": [
+      "Align all timing marks, then turn the engine by hand two full turns and check again.",
+      "A damper with a moved outer ring or bulging rubber must be replaced.",
+      "Check the flexplate for cracks at the bolt holes and check the ring gear teeth.",
+      "Always install a damper with the correct tool, not a hammer."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Deep knock under load and low oil pressure",
+     "cause": "Worn main bearings; check clearance and journal wear"
+    },
+    {
+     "symptom": "Cold slapping noise that fades when warm",
+     "cause": "Piston-to-wall clearance; measure the bore and piston"
+    },
+    {
+     "symptom": "Clunk when the clutch is pressed",
+     "cause": "Excess crankshaft end play; measure with a dial indicator"
+    },
+    {
+     "symptom": "Knock at idle that looks like a rod bearing",
+     "cause": "Cracked flexplate or loose converter bolts; inspect before removing the pan"
+    },
+    {
+     "symptom": "Vibration and a drifting timing mark",
+     "cause": "Failed damper bond; check ring position against the keyway"
+    }
+   ],
+   "traps": [
+    "Wide plastic gauge means tight clearance, not loose.",
+    "Do not mix up taper and out-of-round when the question gives three bore readings.",
+    "Main cap shims and rod bearings do not change crankshaft end play."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This small area covers oil pressure and engine temperature. Confirm a gauge reading with a test gauge or thermometer before replacing parts.",
+   "topics": [
+    {
+     "title": "Oil pressure",
+     "points": [
+      "Check oil level and condition first, then confirm pressure with a mechanical gauge.",
+      "Low pressure at hot idle that recovers with speed suggests bearing wear or thin oil.",
+      "Low pressure at all speeds suggests a worn pump, a relief valve stuck open or a plugged pickup screen.",
+      "High pressure suggests a relief valve stuck closed, oil that is too thick or a blocked passage.",
+      "Measure oil pump gear or rotor end clearance and tip clearance, and prime the pump at assembly."
+     ]
+    },
+    {
+     "title": "Coolant and pressure",
+     "points": [
+      "Each 1 psi of cap pressure raises the boiling point about 3°F.",
+      "Pressurize a cold system to the cap rating and watch for a drop.",
+      "If pressure drops with no external leak, look for coolant in a cylinder, the oil or the transmission cooler.",
+      "Use a block tester or exhaust analyzer above the coolant to find combustion gas.",
+      "Measure freeze point with a refractometer, and use the coolant type specified.",
+      "Never open a hot cooling system."
+     ]
+    },
+    {
+     "title": "Temperature and airflow",
+     "points": [
+      "A thermostat stuck open causes slow warm-up and P0128; one stuck closed causes quick overheating.",
+      "Overheating at low speed suggests fan, clutch or shroud problems.",
+      "Overheating at high speed suggests radiator restriction, low coolant flow or a collapsed lower hose.",
+      "Bleed air from the system after refilling; trapped air causes overheating and a cold heater.",
+      "An electric fan should run when the A/C is on; check the relay, fuse, ground and control signal."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Slow warm-up and poor heater output",
+     "cause": "Thermostat stuck open; compare the coolant sensor with an infrared thermometer"
+    },
+    {
+     "symptom": "Upper hose collapses when cooling",
+     "cause": "Cap vacuum valve stuck; test or replace the cap"
+    },
+    {
+     "symptom": "Overheats in traffic only",
+     "cause": "Weak fan clutch, dead electric fan or missing shroud; check fan operation hot"
+    },
+    {
+     "symptom": "Bubbles in the radiator at idle",
+     "cause": "Combustion leak; confirm with a block tester"
+    },
+    {
+     "symptom": "Milky oil",
+     "cause": "Coolant in oil from a gasket, crack or cooler; pressure test the cooling system"
+    }
+   ],
+   "traps": [
+    "A relief valve stuck closed raises pressure. Stuck open lowers it.",
+    "Removing the thermostat is not a repair for overheating. It can cause poor flow control and DTCs."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "This area covers spark faults on distributor, waste-spark and coil-on-plug systems. Decide first if the fault is in the primary side, the secondary side or the triggering sensors.",
+   "topics": [
+    {
+     "title": "No-start and misfire logic",
+     "points": [
+      "No spark and no injector pulse usually means a missing crankshaft signal, a power feed fault or an immobilizer.",
+      "Injector pulse with no spark points to the ignition feed, the coil or the module.",
+      "Swap a coil with another cylinder. If the misfire follows it, the coil is bad.",
+      "Two companion cylinders misfiring on waste-spark points to their shared coil, its circuit or a plug wire.",
+      "Use a spark tester that needs about 25 kV or more, not a plug lying on the engine."
+     ]
+    },
+    {
+     "title": "Primary circuit",
+     "points": [
+      "The module or PCM driver grounds the coil primary; the coil fires when that ground opens.",
+      "Check for battery voltage at the coil feed with the circuit loaded.",
+      "Typical primary resistance is under 2 ohms. Too little resistance can burn the driver.",
+      "A current ramp on a scope shows an open, a short or a driver that limits too early."
+     ]
+    },
+    {
+     "title": "Secondary circuit",
+     "points": [
+      "High firing voltage means high resistance, a wide plug gap or a lean mixture.",
+      "Low firing voltage means a fouled plug, a small gap, low compression or a path to ground.",
+      "A short spark line that slopes up suggests high resistance or a lean cylinder.",
+      "Carbon tracks on a plug, boot or coil show where spark has leaked to ground.",
+      "Measure plug wires with an ohmmeter and replace any out of specification."
+     ]
+    },
+    {
+     "title": "Sensors and timing",
+     "points": [
+      "A magnetic sensor makes its own AC signal that grows with speed; test resistance and AC output.",
+      "A Hall-effect sensor needs power and ground and gives a digital on-off signal.",
+      "Advance that is too great causes knock; retard causes low power and high exhaust temperature.",
+      "A knock sensor must be mounted on a clean surface and torqued to specification."
+     ]
+    },
+    {
+     "title": "Reading spark plugs",
+     "points": [
+      "Light tan or gray deposits are normal.",
+      "Dry black soot means a rich mixture, weak spark or too cold a plug.",
+      "Wet oily deposits mean oil control problems.",
+      "White blisters mean overheating from a lean mixture, advanced timing or too hot a plug."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Misfire only under heavy load",
+     "cause": "Weak coil, wide plug gap or bad wire; scope the firing voltage"
+    },
+    {
+     "symptom": "Misfire in wet weather",
+     "cause": "Cracked boots or wires; mist with water in the dark and look for arcing"
+    },
+    {
+     "symptom": "No spark and no rpm on the scan tool while cranking",
+     "cause": "Crankshaft position sensor or its circuit; scope the signal"
+    },
+    {
+     "symptom": "Stalls hot and restarts after cooling",
+     "cause": "Heat-sensitive crank sensor, coil or module; heat the part and retest"
+    },
+    {
+     "symptom": "Spark knock under load",
+     "cause": "Carbon, hot engine, no EGR flow or low octane; check temperature and EGR"
+    }
+   ],
+   "traps": [
+    "Retarded timing does not cause spark knock.",
+    "High firing voltage is not a strong coil. It shows the spark has a hard path.",
+    "P0300-series codes are not always ignition codes. Fuel and compression also cause misfire."
+   ]
+  },
+  {
+   "area": "F",
+   "summary": "This area covers fuel supply, injection, air leaks and exhaust flow. Fuel trim at idle and under load is the fastest way to choose a direction, and pressure and volume must both be tested.",
+   "topics": [
+    {
+     "title": "Fuel trim",
+     "points": [
+      "Positive trim means the PCM is adding fuel for a lean signal; negative means it is removing fuel.",
+      "Trim that is high at idle and near zero at cruise suggests a vacuum leak.",
+      "Trim that gets higher with load suggests low fuel volume or a dirty MAF sensor.",
+      "Trim on one bank only points to a problem on that bank, such as an injector, gasket or O2 sensor.",
+      "Typical acceptable total trim is within about plus or minus 10%."
+     ]
+    },
+    {
+     "title": "Fuel pump and pressure",
+     "points": [
+      "Test pressure, volume and hold after shutdown.",
+      "On a return system, pressure should rise when the vacuum hose is removed from the regulator.",
+      "Fuel in the regulator vacuum hose means a torn diaphragm.",
+      "If pressure leaks down, isolate the pump side and then the rail side.",
+      "Check voltage drop on the feed and ground of the pump before replacing it.",
+      "Relieve fuel pressure before opening a line."
+     ]
+    },
+    {
+     "title": "Injectors and throttle body",
+     "points": [
+      "Unequal drops in an injector pressure drop test show injectors that are restricted or flow too much.",
+      "A noid light checks the pulse; an ohmmeter checks the winding.",
+      "After cleaning or replacing an electronic throttle body, do the idle relearn.",
+      "Electronic throttle systems use two throttle sensors and two or more pedal sensors, and go to limited power if they disagree."
+     ]
+    },
+    {
+     "title": "Air and exhaust",
+     "points": [
+      "Find intake leaks with smoke or propane, and check the duct between the MAF and throttle body.",
+      "Typical exhaust back pressure is under about 1.5 psi at idle and under 3 psi at 2,500 rpm.",
+      "An exhaust leak ahead of the upstream O2 sensor gives a false lean reading.",
+      "Discolored or rattling converters have been overheated or broken inside.",
+      "A missing or damaged air filter lets dirt damage the MAF, turbocharger and rings."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Long crank after sitting",
+     "cause": "Fuel pressure bleeds off through a check valve, injector or regulator; do a hold test"
+    },
+    {
+     "symptom": "Hesitation on acceleration",
+     "cause": "Dirty MAF, low fuel volume or worn throttle sensor; record data on a road test"
+    },
+    {
+     "symptom": "High idle with positive fuel trim",
+     "cause": "Vacuum leak; smoke test the intake"
+    },
+    {
+     "symptom": "Low power that gets worse with speed",
+     "cause": "Plugged exhaust or weak fuel pump; check back pressure and fuel volume"
+    },
+    {
+     "symptom": "Black smoke and negative fuel trim",
+     "cause": "Leaking injector, high fuel pressure or purge fault; check pressure and isolate purge"
+    }
+   ],
+   "traps": [
+    "Good pressure does not prove good volume.",
+    "A lean code does not mean the O2 sensor is bad. Test the sensor with propane first.",
+    "A pump with low voltage is not a bad pump until the circuit is repaired."
+   ]
+  },
+  {
+   "area": "G",
+   "summary": "This area covers PCV, EGR, secondary air, catalyst and EVAP systems. Know when each system should work, and what happens if it works at the wrong time or not at all.",
+   "topics": [
+    {
+     "title": "PCV",
+     "points": [
+      "A plugged valve or passage raises crankcase pressure, which causes oil leaks and oil in the air filter housing.",
+      "A valve stuck open or a wrong valve acts like a vacuum leak and can raise oil use.",
+      "A quick check is to block the valve at idle. Vacuum should be felt and engine speed usually drops a little.",
+      "High blowby from worn rings can overload a good PCV system."
+     ]
+    },
+    {
+     "title": "EGR",
+     "points": [
+      "EGR lowers combustion temperature to reduce NOx.",
+      "EGR is normally off at idle, at wide-open throttle and when the engine is cold.",
+      "Flow at idle causes a rough idle or stall; no flow causes spark knock and NOx.",
+      "Open the valve at idle. If the engine does not stumble, flow is blocked.",
+      "P0401 is low flow and P0402 is too much flow. Check passages, hoses and the pressure feedback sensor."
+     ]
+    },
+    {
+     "title": "Catalyst and secondary air",
+     "points": [
+      "A good converter gives a steady downstream O2 signal.",
+      "Misfire, a rich mixture, burning oil or coolant can destroy a converter. Repair the cause first.",
+      "Secondary air is sent to the exhaust after a cold start to burn HC and CO and heat the converter.",
+      "Check valves keep exhaust out of the pump. Heat damage to the hoses suggests a bad check valve.",
+      "Air sent upstream on a warm engine in closed loop makes the O2 sensor read lean."
+     ]
+    },
+    {
+     "title": "EVAP",
+     "points": [
+      "The purge valve is normally closed and the vent valve is normally open.",
+      "For a leak test, the PCM closes the vent and watches tank pressure or vacuum.",
+      "Use a smoke machine at low pressure, about 0.5 psi or less, to find leaks.",
+      "A purge valve stuck open causes hard starting after refueling.",
+      "A plugged vent can shut off the fuel nozzle early and cause vacuum in the tank.",
+      "Many monitors need a fuel level between about 15% and 85%."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Rough idle that clears off idle",
+     "cause": "EGR valve stuck open; block the valve and retest"
+    },
+    {
+     "symptom": "P0455 large EVAP leak",
+     "cause": "Loose cap, open hose or vent stuck open; smoke test"
+    },
+    {
+     "symptom": "Rotten egg odor",
+     "cause": "Rich mixture into the converter; check trims and fuel pressure"
+    },
+    {
+     "symptom": "Oil in the air cleaner",
+     "cause": "Plugged PCV or high blowby; check crankcase vacuum"
+    },
+    {
+     "symptom": "P0410 secondary air",
+     "cause": "Pump, relay, hose or check valve; command the pump and feel for air"
+    }
+   ],
+   "traps": [
+    "P0420 is not proof that the converter alone is bad. Rule out exhaust leaks and the cause of failure.",
+    "An EGR valve that moves can still have no flow.",
+    "PCV stuck open and PCV plugged give opposite symptoms."
+   ]
+  },
+  {
+   "area": "H",
+   "summary": "This area covers OBD II strategy, scan data and electrical tests on sensors, actuators and the PCM. Let the data narrow the fault, then prove it with a meter or scope before replacing parts.",
+   "topics": [
+    {
+     "title": "OBD II rules",
+     "points": [
+      "Most faults need two trips to turn on the MIL. A misfire that can damage the converter flashes the MIL at once.",
+      "Freeze frame records conditions at the time the code set; use it to repeat the fault.",
+      "Clearing codes also erases freeze frame and resets readiness monitors.",
+      "Continuous monitors are misfire, fuel system and components; others need a drive cycle.",
+      "The repair is verified when the related monitor has run and no pending code returns."
+     ]
+    },
+    {
+     "title": "Sensor circuits",
+     "points": [
+      "An NTC temperature sensor has high resistance when cold. An open circuit reads about -40°F.",
+      "Jump a two-wire temperature sensor connector. If the reading goes to full hot, the circuit is good.",
+      "One shorted sensor can pull down the 5-volt reference for others. Unplug sensors one at a time.",
+      "Zirconia O2 sensors read about 0.1 volt when lean and 0.9 volt when rich.",
+      "A MAP sensor with key on, engine off should match barometric pressure."
+     ]
+    },
+    {
+     "title": "Electrical tests",
+     "points": [
+      "Measure voltage drop with current flowing. Computer grounds should typically be under 0.1 volt.",
+      "Use a meter with at least 10 megohms of input impedance on electronic circuits.",
+      "Use a scope for fast signals and for intermittent dropouts.",
+      "Test an ohmmeter reading only with the power off and the part isolated.",
+      "Current that is too high through an actuator can damage a PCM driver."
+     ]
+    },
+    {
+     "title": "PCM and related systems",
+     "points": [
+      "Check all PCM powers and grounds and look for updates before replacing it.",
+      "Use a stable power supply during programming, and do the relearns for throttle, crank and security.",
+      "Traction control, cruise, A/C and theft deterrent can all change fuel, spark or throttle.",
+      "Badly installed accessories can add noise or load to engine circuits. Disconnect them and retest."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "No codes, but low power",
+     "cause": "Weak MAF, low fuel volume or exhaust restriction; compare load, trims and back pressure"
+    },
+    {
+     "symptom": "Many unrelated sensor codes at once",
+     "cause": "Shared 5-volt reference or ground fault; measure both"
+    },
+    {
+     "symptom": "No communication with the PCM",
+     "cause": "Lost PCM power or ground, or a data line fault; check power and ground first"
+    },
+    {
+     "symptom": "Starts and stalls at once with security light",
+     "cause": "Immobilizer; scan for theft codes and check the key"
+    },
+    {
+     "symptom": "Intermittent stall",
+     "cause": "Crank sensor or loose power connection; record data and do a wiggle test"
+    }
+   ],
+   "traps": [
+    "A code names a circuit or a condition, not a part.",
+    "An O2 sensor that reads lean may be correct.",
+    "MIL off does not mean the monitors have run."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Idle manifold vacuum",
+   "value": "Typical 17-21 in. Hg, steady, at sea level"
+  },
+  {
+   "item": "Vacuum change with altitude",
+   "value": "About 1 in. Hg lower per 1,000 ft"
+  },
+  {
+   "item": "Compression variation",
+   "value": "Typical: lowest cylinder at least 75% of the highest"
+  },
+  {
+   "item": "Cylinder leakage",
+   "value": "Typical: up to about 20% is acceptable"
+  },
+  {
+   "item": "Cranking voltage at the battery",
+   "value": "Typical minimum 9.6 V"
+  },
+  {
+   "item": "Starter cable voltage drop while cranking",
+   "value": "Typical maximum 0.5 V insulated side, 0.2 V ground side"
+  },
+  {
+   "item": "Charging voltage",
+   "value": "Typical 13.5-14.8 V"
+  },
+  {
+   "item": "Parasitic draw",
+   "value": "Typical maximum about 50 mA after modules sleep"
+  },
+  {
+   "item": "Battery state of charge",
+   "value": "12.6 V or more is full; 12.4 V is about 75%"
+  },
+  {
+   "item": "Battery load test",
+   "value": "Half the CCA for 15 s; at least 9.6 V at 70°F"
+  },
+  {
+   "item": "Exhaust back pressure",
+   "value": "Typical maximum 1.5 psi at idle, 3 psi at 2,500 rpm"
+  },
+  {
+   "item": "Total fuel trim",
+   "value": "Typical within plus or minus 10%"
+  },
+  {
+   "item": "Zirconia O2 sensor",
+   "value": "About 0.1 V lean to 0.9 V rich"
+  },
+  {
+   "item": "Computer ground voltage drop",
+   "value": "Typical maximum 0.1 V"
+  },
+  {
+   "item": "Cooling system pressure",
+   "value": "Each 1 psi raises the boiling point about 3°F"
+  },
+  {
+   "item": "Coolant mix",
+   "value": "50/50 ethylene glycol protects to about -34°F"
+  },
+  {
+   "item": "EVAP smoke test pressure",
+   "value": "About 0.5 psi or less"
+  },
+  {
+   "item": "Open temperature sensor circuit",
+   "value": "Scan tool reads about -40°F"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Vacuum falls slowly while speed is held at 2,500 rpm. Suspect?",
+   "back": "A restricted exhaust. Confirm with a back pressure test."
+  },
+  {
+   "area": "A",
+   "front": "Wet compression test: reading rises a lot",
+   "back": "Rings or cylinder wall wear. The oil sealed the leak for a short time."
+  },
+  {
+   "area": "A",
+   "front": "Leakage test: air at the oil filler",
+   "back": "Leakage past the rings, piston or cylinder wall."
+  },
+  {
+   "area": "A",
+   "front": "Slow crank with high current draw",
+   "back": "Starter dragging or shorted, or a tight engine."
+  },
+  {
+   "area": "A",
+   "front": "Slow crank with low current draw",
+   "back": "High circuit resistance or a weak battery."
+  },
+  {
+   "area": "A",
+   "front": "Noise goes away when one cylinder is disabled",
+   "back": "Suspect a rod bearing or other fault loaded by that cylinder."
+  },
+  {
+   "area": "A",
+   "front": "Relative compression test with a scope",
+   "back": "Measures cranking current peaks. A low peak means a cylinder with low compression."
+  },
+  {
+   "area": "B",
+   "front": "Why service valve guides before seats?",
+   "back": "The guide centers the seat cutter. A worn guide gives an off-center seat."
+  },
+  {
+   "area": "B",
+   "front": "Effect of too little valve clearance",
+   "back": "The valve may not close fully, so it loses compression and burns."
+  },
+  {
+   "area": "B",
+   "front": "Why clean blind head bolt holes?",
+   "back": "Trapped liquid can crack the block or give a false torque reading."
+  },
+  {
+   "area": "C",
+   "front": "Cylinder taper",
+   "back": "Diameter at the top of ring travel minus diameter at the bottom."
+  },
+  {
+   "area": "C",
+   "front": "Wide strip of plastic gauging material",
+   "back": "Small bearing clearance."
+  },
+  {
+   "area": "C",
+   "front": "What controls crankshaft end play?",
+   "back": "The thrust bearing."
+  },
+  {
+   "area": "D",
+   "front": "Relief valve stuck open",
+   "back": "Low oil pressure. Stuck closed gives high pressure."
+  },
+  {
+   "area": "D",
+   "front": "Collapsed radiator hose on a cold engine",
+   "back": "The vacuum valve in the pressure cap is not opening."
+  },
+  {
+   "area": "E",
+   "front": "High firing voltage on one cylinder",
+   "back": "Wide plug gap, open wire or high resistance in the secondary circuit."
+  },
+  {
+   "area": "E",
+   "front": "Magnetic sensor versus Hall-effect sensor",
+   "back": "Magnetic makes an AC signal by itself. Hall-effect needs power and gives a digital signal."
+  },
+  {
+   "area": "E",
+   "front": "Misfire moves when the coil is swapped",
+   "back": "Replace the coil."
+  },
+  {
+   "area": "F",
+   "front": "Fuel trim high at idle, normal at cruise",
+   "back": "Vacuum leak."
+  },
+  {
+   "area": "F",
+   "front": "Fuel trim gets higher with load",
+   "back": "Low fuel volume or a dirty MAF sensor."
+  },
+  {
+   "area": "F",
+   "front": "Fuel in the regulator vacuum hose",
+   "back": "Torn regulator diaphragm. Replace the regulator."
+  },
+  {
+   "area": "G",
+   "front": "Plugged PCV system",
+   "back": "Crankcase pressure, oil leaks and oil in the air filter housing."
+  },
+  {
+   "area": "G",
+   "front": "EGR flow at idle",
+   "back": "Rough idle, stalling and low vacuum."
+  },
+  {
+   "area": "G",
+   "front": "Normal position of purge and vent valves with no power",
+   "back": "Purge is closed. Vent is open."
+  },
+  {
+   "area": "G",
+   "front": "Downstream O2 switching like the upstream O2",
+   "back": "Low converter efficiency, if there are no exhaust leaks."
+  },
+  {
+   "area": "H",
+   "front": "Flashing MIL",
+   "back": "A misfire bad enough to damage the converter. Reduce load and repair at once."
+  },
+  {
+   "area": "H",
+   "front": "What does clearing codes do to monitors?",
+   "back": "It resets them to not ready."
+  },
+  {
+   "area": "H",
+   "front": "Coolant sensor reads -40°F",
+   "back": "Open sensor or circuit. Jump the connector to tell which one."
+  },
+  {
+   "area": "H",
+   "front": "5-volt reference pulled low",
+   "back": "Unplug the sensors that share it one at a time until it returns."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t1-001",
+   "area": "A",
+   "q": "The battery in a gasoline delivery truck is dead after sitting for a weekend. With an ammeter in series and all modules asleep, key-off draw is 0.45 amp. The specification is 0.050 amp maximum. Technician A says removing fuses one at a time while watching the ammeter can help isolate the circuit. Technician B says a leaking alternator diode could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Pulling fuses isolates the circuit when the reading drops. A leaking diode lets the battery discharge through the alternator output cable, so it can be the cause even if no body fuse changes the reading."
+  },
+  {
+   "id": "t1-002",
+   "area": "A",
+   "q": "A V8 has a steady 18 in. Hg of manifold vacuum at idle. When engine speed is held at 2,500 rpm, the reading slowly falls to 8 in. Hg. Which of these is the MOST likely cause?",
+   "choices": [
+    "A restricted exhaust system",
+    "A leaking intake manifold gasket",
+    "Valves sticking in their guides",
+    "Late ignition timing"
+   ],
+   "answer": 0,
+   "why": "Exhaust that cannot escape builds back pressure as speed is held, so vacuum falls steadily. A gasket leak or late timing would show a low reading at idle too."
+  },
+  {
+   "id": "t1-003",
+   "area": "A",
+   "q": "A vacuum gauge on a warm, idling engine drops about 4 in. Hg at regular intervals, then returns to normal each time. Technician A says a burned exhaust valve in one cylinder could be the cause. Technician B says late valve timing from a stretched timing chain could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A regular, repeating drop points to one cylinder that does not seal. Late valve timing affects all cylinders and gives a steady low reading."
+  },
+  {
+   "id": "t1-004",
+   "area": "A",
+   "q": "During a power balance test, engine speed drops about 90 rpm for every cylinder except cylinder 5, which shows no change. Cylinder 5 has good compression and a strong spark at the plug. Which of these is the MOST likely cause?",
+   "choices": [
+    "Low fuel rail pressure",
+    "An open injector winding",
+    "A partly plugged catalytic converter",
+    "A leaking throttle body gasket"
+   ],
+   "answer": 1,
+   "why": "Cylinder 5 is not contributing even though it has compression and spark, so it is missing fuel. The other three faults would affect more than one cylinder."
+  },
+  {
+   "id": "t1-005",
+   "area": "A",
+   "q": "Cylinder 3 has 95 psi of compression; the others are all near 160 psi. After a small amount of oil is added to cylinder 3, the reading is 98 psi. Technician A says worn piston rings are the most likely cause. Technician B says a leaking valve could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Oil temporarily seals worn rings, so a ring problem would show a clear increase on the wet test. Almost no change points to a valve, a head gasket or a damaged piston."
+  },
+  {
+   "id": "t1-006",
+   "area": "A",
+   "q": "An engine cranks faster than normal but will not start. Compression is 85 to 90 psi in every cylinder; the specification is 150 psi. A wet test gives nearly the same readings. Which of these is the MOST likely cause?",
+   "choices": [
+    "Worn rings in all of the cylinders",
+    "A head gasket leak between two cylinders",
+    "A timing chain that has jumped",
+    "Heavy carbon on the piston crowns"
+   ],
+   "answer": 2,
+   "why": "Low, even compression with no change on a wet test points to valve timing. Worn rings would improve with oil, a gasket leak would affect only neighboring cylinders, and carbon raises compression."
+  },
+  {
+   "id": "t1-007",
+   "area": "A",
+   "q": "A cylinder leakage tester shows nearly 100% leakage on cylinder 6, with air escaping from both the throttle body and the tailpipe. That cylinder had normal compression. What should the technician do next?",
+   "choices": [
+    "Remove the cylinder head for a valve job",
+    "Add oil to the cylinder and repeat the test",
+    "Replace the intake manifold gasket",
+    "Verify the piston is at TDC on compression"
+   ],
+   "answer": 3,
+   "why": "Air leaving past both valves of a cylinder with normal compression suggests the valves are open because the cylinder is on overlap rather than at TDC compression."
+  },
+  {
+   "id": "t1-008",
+   "area": "A",
+   "q": "A warm engine has a sharp knock at 2,000 rpm under light load. The knock nearly disappears when the spark to cylinder 4 is disabled. Which of these is the MOST likely cause?",
+   "choices": [
+    "Excessive connecting rod bearing clearance",
+    "Excessive crankshaft end play",
+    "A collapsed hydraulic valve lifter",
+    "A loose timing chain"
+   ],
+   "answer": 0,
+   "why": "Removing the combustion load from a cylinder quiets a loose rod bearing on that cylinder. Lifter, chain and end play noises do not depend on one cylinder firing."
+  },
+  {
+   "id": "t1-009",
+   "area": "A",
+   "q": "A warm engine has thick white exhaust with a sweet odor and is losing coolant. Technician A says a leaking cylinder head gasket could be the cause. Technician B says a PCV valve that is stuck open could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Coolant burned in a cylinder makes white, sweet-smelling exhaust. A faulty PCV valve can affect mixture or pull in oil, but it cannot put coolant in the exhaust."
+  },
+  {
+   "id": "t1-010",
+   "area": "A",
+   "q": "A starter cranks slowly and draws 420 amps; the specification is 150 to 220 amps. The batteries pass a load test and the engine turns easily by hand. Which of these is the MOST likely cause?",
+   "choices": [
+    "Corrosion in the battery ground cable",
+    "Dragging of the armature in the starter",
+    "Worn teeth on the flexplate ring gear",
+    "Burned contacts in the starter solenoid"
+   ],
+   "answer": 1,
+   "why": "High draw with slow cranking means a mechanical drag or a short. Because the engine turns freely, the fault is in the starter. Corrosion and burned contacts add resistance and lower the draw."
+  },
+  {
+   "id": "t1-011",
+   "area": "A",
+   "q": "A truck has an undercharged battery. With the engine at 1,500 rpm and the accessories on, there is 14.3 volts at the alternator output stud and 12.8 volts across the battery. The ground-side voltage drop is 0.05 volt. What should be repaired?",
+   "choices": [
+    "The alternator voltage regulator",
+    "The alternator rotor and slip rings",
+    "The alternator output cable connections",
+    "The engine-to-frame ground strap"
+   ],
+   "answer": 2,
+   "why": "The 1.5 volt difference is lost between the output stud and the battery positive post. The alternator is making normal voltage and the ground side is good."
+  },
+  {
+   "id": "t1-012",
+   "area": "A",
+   "q": "An engine cranks slowly. During cranking, a voltmeter reads 0.2 volt from the battery positive post to the starter battery stud, and 1.4 volts from the battery negative post to the engine block. Technician A says the positive battery cable should be replaced. Technician B says the ground cable and its connections need repair. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A drop of 1.4 volts on the ground side is far above the typical 0.2 to 0.5 volt limit. The positive side is fine at 0.2 volt."
+  },
+  {
+   "id": "t1-013",
+   "area": "A",
+   "q": "The starter does not operate and there is 0 volts at the solenoid S terminal with the key in START. The starter relay clicks. At the relay, there is 12.4 volts at the contact feed terminal and 0 volts at the contact output terminal. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open in the ignition switch start circuit",
+    "An open park/neutral position switch",
+    "An open winding in the starter solenoid",
+    "Burned contacts inside the starter relay"
+   ],
+   "answer": 3,
+   "why": "The relay clicks, so its control side works. Power enters the contacts but does not leave them, so the contacts are open. An open solenoid winding would not remove voltage from the relay output."
+  },
+  {
+   "id": "t1-014",
+   "area": "A",
+   "q": "Battery voltage is 16.4 volts with the engine at 1,500 rpm. The specification is 13.8 to 14.8 volts. Technician A says a slipping alternator drive belt could be the cause. Technician B says an open alternator rotor (field) winding could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Both of those faults reduce output and cause undercharging. High voltage comes from a regulator or field control problem that drives the field too hard."
+  },
+  {
+   "id": "t1-015",
+   "area": "A",
+   "q": "A serpentine belt chirps at idle. When water is sprayed on the ribbed side of the belt, the chirp stops for a few seconds and then returns. Which of these is the MOST likely cause?",
+   "choices": [
+    "A misaligned accessory pulley",
+    "A weak belt tensioner spring",
+    "An overcharged battery",
+    "A belt that is too long"
+   ],
+   "answer": 0,
+   "why": "A chirp that water briefly quiets points to misalignment. If water makes the noise louder, the belt is slipping because of low tension, a wrong belt length or high load."
+  },
+  {
+   "id": "t1-016",
+   "area": "A",
+   "q": "A high-current probe on the battery cable and an oscilloscope are being used to check relative compression. With the engine disabled and cranking, one current peak in each firing cycle is clearly lower than the others. Technician A says the low peak indicates a cylinder with low compression. Technician B says a second channel triggered from a known cylinder can help identify which cylinder is low. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The starter needs less current to push a weak cylinder through compression. A sync signal from a known cylinder lets the peaks be matched to the firing order."
+  },
+  {
+   "id": "t1-017",
+   "area": "A",
+   "q": "A coolant temperature gauge with a single-wire sending unit always reads cold. When the sender wire is disconnected and grounded with the key on, the gauge moves to full hot. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open in the sender wire",
+    "An open sending unit",
+    "A blown gauge fuse",
+    "An open gauge winding"
+   ],
+   "answer": 1,
+   "why": "Grounding the wire moved the gauge, so the gauge, its feed and the wire all work. That leaves an open sending unit or a poor ground at the sender."
+  },
+  {
+   "id": "t1-018",
+   "area": "B",
+   "q": "A cylinder head is warped 0.010 in.; the limit is 0.004 in. Its thickness is 4.892 in. and the minimum thickness after machining is 4.885 in. Technician A says the head can be resurfaced flat and reused. Technician B says the head should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Removing about 0.010 in. to clean up the surface would leave 4.882 in., below the minimum. Only 0.007 in. of material is available."
+  },
+  {
+   "id": "t1-019",
+   "area": "B",
+   "q": "Torque-to-yield cylinder head bolts are being installed in blind holes in the block. Technician A says the old bolts should be replaced with new ones. Technician B says liquid left in the holes can crack the block or give a false torque reading. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Torque-to-yield bolts are permanently stretched, so they are normally used once. Trapped oil or coolant cannot compress and will push against the block or stop the bolt before it clamps."
+  },
+  {
+   "id": "t1-020",
+   "area": "B",
+   "q": "After a valve job on an engine with non-adjustable hydraulic lifters, installed valve stem height is 0.060 in. greater than specified on several valves. What is the MOST likely result?",
+   "choices": [
+    "Loud ticking from excessive lash",
+    "Coil bind of the valve springs",
+    "Valves held off of their seats",
+    "Greater valve spring seat pressure"
+   ],
+   "answer": 2,
+   "why": "A tall stem uses up lifter travel until the plunger bottoms and holds the valve open. A greater installed height also lowers spring pressure and moves the spring away from coil bind."
+  },
+  {
+   "id": "t1-021",
+   "area": "B",
+   "q": "An engine has solid valve lifters. Excessive valve clearance can cause all of the following EXCEPT:",
+   "choices": [
+    "a ticking noise at the rocker arms.",
+    "less total lift at the valve.",
+    "a valve that opens late.",
+    "a valve that does not fully close."
+   ],
+   "answer": 3,
+   "why": "Too much clearance makes the valve open late, close early and lift less, with noise. Too little clearance is what keeps a valve from seating and burns it."
+  },
+  {
+   "id": "t1-022",
+   "area": "B",
+   "q": "A pushrod engine has a tick and a weak cylinder. With the rocker arms removed, dial indicator readings at the pushrods show 0.210 in. of lobe lift on that cylinder and 0.272 in. on all the others. Technician A says the camshaft lobe is worn. Technician B says replacing only the lifter will restore the lift. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Low lift measured at the pushrod means the lobe has lost height. The camshaft must be replaced, along with the lifters; a new lifter cannot restore missing lobe height."
+  },
+  {
+   "id": "t1-023",
+   "area": "C",
+   "q": "A cylinder is measured at the top of ring travel. The bore is 4.0085 in. across the thrust faces and 4.0040 in. parallel to the crankshaft. At the bottom, across the thrust faces, it is 4.0025 in. How much out-of-round is the bore at the top?",
+   "choices": [
+    "0.0045 in.",
+    "0.0060 in.",
+    "0.0015 in.",
+    "0.0105 in."
+   ],
+   "answer": 0,
+   "why": "Out-of-round is the difference between two measurements at the same depth: 4.0085 - 4.0040 = 0.0045 in. The 0.0060 in. figure is taper, taken from top to bottom."
+  },
+  {
+   "id": "t1-024",
+   "area": "C",
+   "q": "Piston ring end gap is being checked during an engine overhaul. Technician A says the ring should be squared in the bore with an inverted piston before measuring. Technician B says too little end gap can cause the ring ends to butt together and scuff the cylinder. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A tilted ring gives a false gap, so a piston is used to square it. Rings expand with heat; if the ends meet, the ring is forced hard against the cylinder wall."
+  },
+  {
+   "id": "t1-025",
+   "area": "C",
+   "q": "Main bearing clearance is being checked with plastic gauging material. Technician A says a wider flattened strip means more clearance. Technician B says the crankshaft should be rotated one turn with the caps torqued before reading the strip. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The strip is squeezed wider when clearance is small, so a wide strip means less clearance. Turning the crankshaft smears the strip and ruins the reading."
+  },
+  {
+   "id": "t1-026",
+   "area": "C",
+   "q": "Crankshaft end play measures 0.015 in.; the specification is 0.003 to 0.010 in. The crankshaft thrust surfaces are within specification. What should be done?",
+   "choices": [
+    "Install undersize connecting rod bearings",
+    "Replace the main thrust bearing",
+    "Shim the cap at the front main bearing",
+    "Tighten the vibration damper bolt"
+   ],
+   "answer": 1,
+   "why": "The thrust bearing controls crankshaft fore-and-aft movement. Rod bearing size and main cap shims affect radial clearance only."
+  },
+  {
+   "id": "t1-027",
+   "area": "C",
+   "q": "The timing mark on the outer ring of a crankshaft vibration damper has moved about 20 degrees from its correct position relative to the keyway. Technician A says a new timing mark should be made on the ring and the damper reused. Technician B says the damper should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The ring moved because the rubber bond has failed. The damper can no longer control torsional vibration and the ring could come off."
+  },
+  {
+   "id": "t1-028",
+   "area": "D",
+   "q": "Oil pressure on a warm engine is 5 psi at idle and 48 psi at 2,500 rpm. The specification is 12 psi minimum at idle and 40 to 60 psi at 2,500 rpm. Oil level and viscosity are correct. Technician A says worn main bearings could be the cause. Technician B says a pressure relief valve stuck closed could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Extra bearing clearance bleeds off oil, which shows up most when the pump turns slowly. A relief valve stuck closed causes high pressure, not low."
+  },
+  {
+   "id": "t1-029",
+   "area": "D",
+   "q": "A truck takes a long time to warm up, the heater is only lukewarm on the highway, and P0128 is stored. Coolant level is correct and an infrared thermometer confirms the engine runs cool. Which of these is the MOST likely cause?",
+   "choices": [
+    "A weak radiator pressure cap",
+    "A restricted radiator core",
+    "A thermostat that is stuck open",
+    "A worn water pump impeller"
+   ],
+   "answer": 2,
+   "why": "A stuck-open thermostat sends coolant to the radiator all the time, so the engine cannot reach operating temperature. The other faults tend to cause overheating."
+  },
+  {
+   "id": "t1-030",
+   "area": "D",
+   "q": "The upper radiator hose is found collapsed each time the engine cools after a drive. Coolant level in the recovery tank does not go down during cooling. Which of these is the MOST likely cause?",
+   "choices": [
+    "A head gasket leaking combustion gas",
+    "A water pump drive belt that slips",
+    "A thermostat that opens too early",
+    "A cap vacuum valve that is stuck closed"
+   ],
+   "answer": 3,
+   "why": "As coolant cools it shrinks, and the cap vacuum valve should open to draw coolant back from the tank. If it sticks closed, a vacuum forms and collapses the hose."
+  },
+  {
+   "id": "t1-031",
+   "area": "D",
+   "q": "A truck with a belt-driven viscous fan overheats in slow traffic but not at highway speed. Technician A says a fan that spins freely with almost no drag on a hot, stopped engine indicates a bad fan clutch. Technician B says a missing fan shroud could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "At low speed the fan must pull the air. A slipping clutch or a missing shroud reduces that airflow, while ram air hides the problem at highway speed."
+  },
+  {
+   "id": "t1-032",
+   "area": "E",
+   "q": "An oscilloscope shows a firing voltage of 26 kV on one cylinder and about 11 kV on all the others. Technician A says a spark plug with a worn, wide gap could be the cause. Technician B says a carbon-fouled spark plug could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A wide gap needs more voltage to jump. A fouled plug gives the spark an easy path to ground, so its firing voltage is lower than normal."
+  },
+  {
+   "id": "t1-033",
+   "area": "E",
+   "q": "An engine with a three-wire Hall-effect camshaft sensor has a camshaft sensor DTC. At the connected sensor there is correct supply voltage and a good ground. The signal wire stays at 5 volts while the engine is cranked, and the target wheel is turning and undamaged. What is the MOST likely cause?",
+   "choices": [
+    "A failed camshaft position sensor",
+    "An open sensor supply wire",
+    "A signal wire shorted to ground",
+    "A crankshaft sensor with no output"
+   ],
+   "answer": 0,
+   "why": "The sensor has power, ground and a moving target but does not pull the signal low. A short to ground would hold the signal near 0 volts, and the supply was measured as good."
+  },
+  {
+   "id": "t1-034",
+   "area": "E",
+   "q": "A coil-on-plug engine has P0303. The technician swaps the ignition coils of cylinders 3 and 5, clears the code and road tests. P0305 is now stored. Technician A says the coil that was moved to cylinder 5 should be replaced. Technician B says the PCM driver for the cylinder 3 coil has failed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The misfire followed the coil, so the coil is bad. If a driver, plug or injector on cylinder 3 were at fault, the misfire would have stayed on cylinder 3."
+  },
+  {
+   "id": "t1-035",
+   "area": "E",
+   "q": "An engine has spark knock under load. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "heavy combustion chamber carbon.",
+    "retarded ignition timing.",
+    "an inoperative EGR system.",
+    "a partly restricted radiator."
+   ],
+   "answer": 1,
+   "why": "Retarded timing lowers peak pressure and temperature, so it reduces knock at the cost of power. Carbon, loss of EGR flow and high engine temperature all promote knock."
+  },
+  {
+   "id": "t1-036",
+   "area": "E",
+   "q": "All of the spark plugs from an engine have white, blistered insulators and badly eroded electrodes. Technician A says the plugs may have a heat range that is too cold. Technician B says a lean air-fuel mixture could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Blistering shows the plugs ran too hot. A lean mixture can cause that, as can a plug that is too hot. A plug that is too cold tends to foul with deposits."
+  },
+  {
+   "id": "t1-037",
+   "area": "E",
+   "q": "An engine has a knock sensor DTC and reduced power. Technician A says mounting torque is not important on a bolt-on knock sensor as long as it is tight. Technician B says the PCM usually adds spark advance when it loses the knock sensor signal. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Mounting torque affects how vibration reaches the sensor, so it must be set to specification. Without a knock signal, the PCM normally retards or limits timing to protect the engine."
+  },
+  {
+   "id": "t1-038",
+   "area": "E",
+   "q": "A waste-spark ignition system has one coil for each pair of cylinders. Cylinders 1 and 4 share a coil and both misfire; the other cylinders are normal. The plugs, wires and fuel injectors test good. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open in the feed common to all the coils",
+    "A failed crankshaft position sensor",
+    "An open in the primary circuit of that coil",
+    "A weak battery that lowers coil current"
+   ],
+   "answer": 2,
+   "why": "Only the pair of cylinders sharing a coil is affected, so the fault is in that coil, its control circuit or its driver. The other faults would affect every cylinder."
+  },
+  {
+   "id": "t1-039",
+   "area": "F",
+   "q": "Long-term fuel trim is +22% at idle and +3% at 2,500 rpm on both banks of an engine with a MAF sensor. Which of these is the MOST likely cause?",
+   "choices": [
+    "A fuel pump with low output volume",
+    "A partly restricted fuel filter",
+    "A dirty mass air flow sensor",
+    "A leak at the intake plenum gasket"
+   ],
+   "answer": 3,
+   "why": "Unmetered air from a vacuum leak is a large share of total airflow at idle and a small share at higher speed. Weak fuel delivery and a dirty MAF usually get worse as airflow rises."
+  },
+  {
+   "id": "t1-040",
+   "area": "F",
+   "q": "An engine with returnless fuel injection has long cranking after sitting. Fuel pressure is normal when running, but falls quickly after shutdown. When the supply line is blocked off near the tank right after shutdown, the pressure holds steady. Technician A says leaking fuel injectors are the most likely cause. Technician B says a leaking check valve at the fuel pump could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Isolating the tank side stopped the loss, so the leak is back through the pump check valve or the line to it. Leaking injectors would still bleed off the rail."
+  },
+  {
+   "id": "t1-041",
+   "area": "F",
+   "q": "Fuel pressure and volume are low. With the pump running, there is 13.8 volts at the battery, 10.1 volts from the pump feed terminal to battery negative, and 0.1 volt from the pump ground terminal to battery negative. Technician A says the fuel pump should be replaced first. Technician B says high resistance in the pump ground circuit is the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The feed side is losing 3.7 volts, so a relay, connector or feed wire must be repaired first and the pump retested. The ground drop of 0.1 volt is acceptable."
+  },
+  {
+   "id": "t1-042",
+   "area": "F",
+   "q": "A fuel injector pressure drop test is done on a V6. Each injector is pulsed for the same time from the same starting pressure. The drops are 9, 9, 3, 9, 8 and 9 psi. What does this indicate about injector 3?",
+   "choices": [
+    "It is restricted and runs its cylinder lean",
+    "It is leaking and runs its cylinder rich",
+    "It has a shorted winding and flows too much",
+    "It is normal for that engine position"
+   ],
+   "answer": 0,
+   "why": "A small pressure drop means less fuel left the rail, so the injector is restricted or not opening fully. A leaking injector would show a larger drop."
+  },
+  {
+   "id": "t1-043",
+   "area": "F",
+   "q": "An electronic throttle body with heavy carbon deposits is being serviced. Technician A says an idle relearn may be needed after the throttle body is cleaned. Technician B says the throttle plate should not be forced open by hand with the ignition on. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Cleaning changes the airflow at a given plate angle, so the PCM may have to relearn idle. Forcing the plate against a powered motor can damage the gears and can injure fingers."
+  },
+  {
+   "id": "t1-044",
+   "area": "F",
+   "q": "There is a small crack in an exhaust manifold a few inches ahead of the upstream oxygen sensor. What effect will this MOST likely have at idle?",
+   "choices": [
+    "The sensor reads rich and the PCM removes fuel",
+    "The sensor reads lean and the PCM adds fuel",
+    "The sensor voltage stays fixed at 0.45 volt",
+    "The PCM turns off the sensor heater circuit"
+   ],
+   "answer": 1,
+   "why": "Between exhaust pulses, outside air is drawn in through the crack. The sensor sees extra oxygen, reports lean, and the PCM adds fuel that the engine does not need."
+  },
+  {
+   "id": "t1-045",
+   "area": "F",
+   "q": "A technician puts 90 mL of gasoline and 10 mL of water in a graduated cylinder, shakes it and lets it settle. The lower layer now measures 25 mL. About how much ethanol was in the gasoline?",
+   "choices": [
+    "10%",
+    "25%",
+    "17%",
+    "28%"
+   ],
+   "answer": 2,
+   "why": "The water absorbed the ethanol, so the lower layer grew by 15 mL. 15 divided by 90 is about 17%, which is above the 10% limit for E10 fuel."
+  },
+  {
+   "id": "t1-046",
+   "area": "G",
+   "q": "An engine has oil in the air filter housing and oil seeping from several gaskets. Compression and cylinder leakage are within specification. Which of these is the MOST likely cause?",
+   "choices": [
+    "A leaking intake valve",
+    "A PCV valve stuck open",
+    "An EGR valve stuck closed",
+    "A plugged PCV passage"
+   ],
+   "answer": 3,
+   "why": "With normal blowby and no path to the intake, crankcase pressure rises. It pushes oil vapor back through the fresh air tube and out past gaskets. A PCV valve stuck open acts like a vacuum leak."
+  },
+  {
+   "id": "t1-047",
+   "area": "G",
+   "q": "An engine runs rough and stalls at idle, with low manifold vacuum, but runs well at highway speed. Technician A says plugged EGR passages could be the cause. Technician B says an EGR valve stuck partly open could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Exhaust gas entering at idle dilutes the mixture and causes a rough idle. Plugged passages stop EGR flow, which does not hurt idle but can cause spark knock and high NOx."
+  },
+  {
+   "id": "t1-048",
+   "area": "G",
+   "q": "P0401 (insufficient EGR flow) is stored. When the scan tool commands the EGR valve open at idle, the valve position sensor shows that the valve opens, but engine speed does not change. Which of these is the MOST likely cause?",
+   "choices": [
+    "Carbon blocking the EGR passages",
+    "An open EGR valve control circuit",
+    "A leaking EGR valve seat",
+    "An EGR valve pintle stuck closed"
+   ],
+   "answer": 0,
+   "why": "The valve moves but no exhaust reaches the intake, so the path is blocked. An open circuit or stuck pintle would prevent movement, and a leaking seat causes unwanted flow."
+  },
+  {
+   "id": "t1-049",
+   "area": "G",
+   "q": "A secondary air injection pump has failed and there is moisture and rust inside it. Technician A says a leaking check valve may have let exhaust flow back to the pump. Technician B says an electric air pump normally runs all the time when a warm engine is cruising. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A bad check valve lets hot, wet exhaust back into the pump. An electric pump runs for a short time after a cold start, and for self-tests, to add oxygen to a rich exhaust."
+  },
+  {
+   "id": "t1-050",
+   "area": "G",
+   "q": "P0420 is stored. The downstream oxygen sensor voltage switches almost as often as the upstream sensor on a warm engine at steady cruise. Technician A says this pattern indicates the converter has low oxygen storage. Technician B says exhaust leaks and misfire or rich-mixture faults should be checked before a converter is installed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A good converter evens out the downstream signal. An exhaust leak can give a false code, and a misfire or rich mixture that ruined the first converter will ruin the next one."
+  },
+  {
+   "id": "t1-051",
+   "area": "G",
+   "q": "An engine is hard to start after refueling. With the engine idling and the purge valve electrically disconnected, vacuum is felt at the canister side port of the purge valve. What is the MOST likely cause?",
+   "choices": [
+    "A canister vent valve stuck closed",
+    "A purge valve that is stuck open",
+    "A fuel cap that does not seal",
+    "A faulty fuel tank pressure sensor"
+   ],
+   "answer": 1,
+   "why": "A purge valve is normally closed when unpowered, so vacuum should not pass. Leaking fuel vapor floods the engine after a fill-up, when there is a lot of vapor in the tank."
+  },
+  {
+   "id": "t1-052",
+   "area": "H",
+   "q": "A DTC has been repaired and cleared on an OBD II engine. Technician A says a MIL that stays off during a short idle proves the repair was good. Technician B says clearing the codes sets all readiness monitors to complete. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Clearing codes resets the monitors to not ready. The repair is confirmed only after the enabling conditions are met, the related monitor runs, and no code or pending code returns."
+  },
+  {
+   "id": "t1-053",
+   "area": "H",
+   "q": "P0300 is stored with freeze frame data of 41°F coolant temperature, 750 rpm, 22% load and 0 mph. The engine runs well now at operating temperature. What should the technician do next?",
+   "choices": [
+    "Road test at highway speed with a heavy load",
+    "Clear the code and return the truck to service",
+    "Let it cool fully and test it during a cold idle",
+    "Replace the spark plugs and the ignition coils"
+   ],
+   "answer": 2,
+   "why": "Freeze frame shows the conditions when the fault set: a cold engine at idle. Duplicating those conditions gives the best chance of finding the misfire."
+  },
+  {
+   "id": "t1-054",
+   "area": "H",
+   "q": "A scan tool shows an engine coolant temperature of -40°F on a warm engine. When the two sensor connector terminals are jumped together, the reading changes to over 280°F. Technician A says the sensor is open. Technician B says the wiring and the PCM input circuit are able to respond correctly. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A reading of -40°F means the PCM sees an open circuit. The jumper made the reading swing to very hot, which proves the wires and PCM input work, so the open is in the sensor."
+  },
+  {
+   "id": "t1-055",
+   "area": "H",
+   "q": "A truck has low power and no DTCs. At wide-open throttle the MAF reading is well below specification. Long-term fuel trim is +4% at idle and +18% at high load. Fuel pressure and exhaust back pressure are normal. What is the MOST likely cause?",
+   "choices": [
+    "A vacuum leak at the brake booster",
+    "A plugged catalytic converter",
+    "A leaking EVAP purge valve",
+    "A contaminated MAF sensor"
+   ],
+   "answer": 3,
+   "why": "A dirty MAF under-reports airflow, more so as flow rises, so the mixture is lean and trims climb with load. A vacuum leak shows the most trim at idle."
+  },
+  {
+   "id": "t1-056",
+   "area": "H",
+   "q": "With the engine running, a voltmeter reads 0.7 volt between a PCM ground terminal and the battery negative post. Technician A says this is an acceptable reading for a PCM ground circuit. Technician B says an ohmmeter check with the circuit unpowered is a better test than voltage drop. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A computer ground should typically show less than 0.1 volt of drop. Voltage drop tests the circuit under load; an ohmmeter can show low resistance through a few good strands."
+  },
+  {
+   "id": "t1-057",
+   "area": "H",
+   "q": "Several sensor codes are stored and the shared 5-volt reference measures 0.2 volt. When the A/C pressure sensor is unplugged, the reference returns to 5.0 volts. The harness to that sensor tests good. Which of these is the MOST likely cause?",
+   "choices": [
+    "An internally shorted A/C pressure sensor",
+    "An open in the 5-volt reference wire",
+    "A PCM with a failed voltage regulator",
+    "A poor PCM power supply connection"
+   ],
+   "answer": 0,
+   "why": "The reference returned as soon as that sensor was removed, so the sensor was pulling it to ground. An open wire could not pull down the voltage for the other sensors."
+  },
+  {
+   "id": "t1-058",
+   "area": "H",
+   "q": "An engine starts and stalls about two seconds later every time. The security light flashes, fuel pressure is normal, and injector pulses stop just before the stall. What should the technician check first?",
+   "choices": [
+    "The throttle position sensor voltage",
+    "The theft deterrent (immobilizer) system",
+    "The fuel pump relay and its control",
+    "The upstream oxygen sensor heaters"
+   ],
+   "answer": 1,
+   "why": "A start-and-stall with a flashing security light and lost injector pulse is typical of an immobilizer that does not recognize the key. The normal fuel pressure rules out the pump relay."
+  },
+  {
+   "id": "t1-059",
+   "area": "H",
+   "q": "A failed PCM is being replaced. Its driver for a solenoid was burned out. Technician A says the solenoid and its circuit should be checked for a short before the new PCM is installed. Technician B says a stable power supply should be connected to the battery during programming. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A shorted solenoid will draw too much current and burn the new driver as well. A drop in voltage during programming can corrupt or ruin the module."
+  },
+  {
+   "id": "t1-060",
+   "area": "H",
+   "q": "An upstream zirconia oxygen sensor stays at 0.1 volt on a warm, idling engine. When propane is added to the intake, the sensor quickly rises to 0.9 volt. Technician A says the oxygen sensor should be replaced. Technician B says the engine is running lean. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The sensor responded quickly and fully to a rich mixture, so it is working. Its low voltage is a true report of a lean exhaust; find the cause of the lean condition."
+  }
+ ]
+}

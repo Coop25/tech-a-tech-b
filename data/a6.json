@@ -1,0 +1,1410 @@
+{
+ "id": "a6",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area tests whether you can prove where a circuit has failed using a meter, a scope, a scan tool and a wiring diagram. Think of every circuit as feed, load and ground, and ask where the voltage is being used. Test with the circuit connected and operating whenever you can.",
+   "topics": [
+    {
+     "title": "Voltage and voltage drop",
+     "points": [
+      "The voltage drops around a working series circuit add up to source voltage.",
+      "Measure voltage drop with the circuit on and current flowing; with no current there is no drop.",
+      "Put the meter leads across the part being tested: wire, switch, connection or load.",
+      "Typical limits are about 0.1 V per connection or ground and 0.2 V for a wire or switch, unless the service information says otherwise.",
+      "Source voltage across a closed switch or a fuse means that part is open.",
+      "Full voltage across a load that does not work means the load is open."
+     ]
+    },
+    {
+     "title": "Current, resistance and power",
+     "points": [
+      "Ohm's law: amps = volts / ohms. Power: watts = volts x amps.",
+      "More resistance than normal gives less current; a short across the load gives more current.",
+      "Branch currents in a parallel circuit add together, and total resistance is lower than the smallest branch.",
+      "Use an ohmmeter only with the power off and the part isolated from other paths.",
+      "A wire with one good strand can pass an ohmmeter test and still fail under load.",
+      "A motor that is slow with high current is dragging or shorted; slow with low current means circuit resistance."
+     ]
+    },
+    {
+     "title": "Opens, shorts and protection devices",
+     "points": [
+      "A short to ground before the load blows the fuse; a short to ground after the load may keep the load on.",
+      "A short to power can keep a load on after its switch or fuse is removed.",
+      "Find a short by putting a test lamp or headlamp bulb in place of the fuse and disconnecting sections until it goes out.",
+      "Never install a larger fuse. Replace a fusible link with one of the specified size and length.",
+      "A fusible link is usually four wire gauge numbers smaller than the wire it protects.",
+      "Relay coil diodes and resistors limit the voltage spike made when the coil turns off."
+     ]
+    },
+    {
+     "title": "Key-off battery drain",
+     "points": [
+      "A typical limit is about 50 mA or less after all modules go to sleep; use the vehicle specification.",
+      "Sleep can take from a few minutes to an hour. Latch the doors and hood so the vehicle thinks they are closed.",
+      "Keep the circuit complete while connecting the meter, or use a low-amp clamp, so the fault is not reset.",
+      "Voltage drop across each fuse finds the active circuit without pulling fuses.",
+      "If no fuse shows the draw, check unfused circuits such as the generator output and starter cable."
+     ]
+    },
+    {
+     "title": "Data networks and modules",
+     "points": [
+      "High-speed CAN rests at about 2.5 V on both wires. When sending, CAN high rises to about 3.5 V and CAN low falls to about 1.5 V.",
+      "Two 120-ohm terminating resistors give about 60 ohms between the wires with the battery disconnected.",
+      "LIN is a single-wire network at battery voltage with one master module.",
+      "If one module is silent, check its power, ground and bus connection before replacing it.",
+      "If all modules are silent, check the data link connector power and ground, then look for a bus short.",
+      "Keep battery voltage stable with a suitable power supply while programming, and complete any required setup steps."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Load is dim or slow and voltage across it is low",
+     "cause": "Resistance in the feed or ground; voltage drop test each side with the circuit on."
+    },
+    {
+     "symptom": "Fuse blows at once when the circuit is turned on",
+     "cause": "Short to ground between the fuse and the load; isolate sections with a test lamp in place of the fuse."
+    },
+    {
+     "symptom": "Several unrelated loads act strangely together",
+     "cause": "Open or poor shared ground; find the common ground splice on the wiring diagram and test its voltage drop."
+    },
+    {
+     "symptom": "Battery goes dead overnight",
+     "cause": "Key-off drain above specification; measure after sleep, then check voltage drop across the fuses."
+    },
+    {
+     "symptom": "No communication with one module",
+     "cause": "Lost power, ground or bus connection at that module; test these under load before replacing it."
+    },
+    {
+     "symptom": "No communication with any module on one bus",
+     "cause": "Bus wires shorted together, to power or to ground; check resistance and voltage, then unplug modules one at a time."
+    }
+   ],
+   "traps": [
+    "A reading of 12 V on an unplugged connector does not prove the wire is good. Load the circuit and test again.",
+    "A DMM shows average voltage, so it cannot show a short dropout or a distorted data signal. Use a scope.",
+    "A communication code names the module that cannot be heard, not always the module that has failed."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers battery testing, charging and replacement, and finding the cause of no-crank and slow-crank problems. Always prove the battery first, then use voltage drop and current draw to separate circuit faults from a bad starter or a mechanical problem.",
+   "topics": [
+    {
+     "title": "Battery state of charge and testing",
+     "points": [
+      "Remove the surface charge before reading open-circuit voltage.",
+      "A flooded battery at rest reads about 12.6 V at full charge, 12.4 V at 75 percent and 12.2 V at 50 percent. AGM batteries read slightly higher.",
+      "Load test at half the CCA rating for 15 seconds. At 70 degrees F, voltage should stay at 9.6 V or higher.",
+      "Charge the battery to at least 75 percent before a load test.",
+      "A capacitance or conductance tester can test a battery that is partly discharged, but its rating and type must be entered correctly."
+     ]
+    },
+    {
+     "title": "Charging, service and jump-starting",
+     "points": [
+      "Never charge or jump-start a frozen battery.",
+      "Charge AGM batteries only within their voltage limit. Use a lithium setting for lithium batteries.",
+      "Remove the negative cable first and connect it last.",
+      "When jump-starting, make the last connection to bare metal away from the discharged battery.",
+      "Reconnect vent tubes on batteries mounted in the cabin or trunk.",
+      "Use a memory saver when the manufacturer allows it, and carry out the relearn steps after a power loss."
+     ]
+    },
+    {
+     "title": "Starter circuit tests",
+     "points": [
+      "Disable starting before cranking tests, using the specified method.",
+      "Cranking voltage at the battery should normally stay above about 9.6 V.",
+      "Test voltage drop on the positive side and the ground side while cranking. About 0.5 V total or less per side is a common limit.",
+      "High draw and slow crank: dragging starter, shorted windings or a tight engine.",
+      "Low draw and slow crank: high resistance in cables, contacts or brushes.",
+      "Voltage at the S terminal but not at the motor terminal means the solenoid contacts have failed."
+     ]
+    },
+    {
+     "title": "Battery systems and controls",
+     "points": [
+      "Stop-start vehicles use AGM or enhanced flooded batteries, and some have a second battery or a capacitor.",
+      "Many vehicles need the new battery registered so that charging is correct.",
+      "The PCM may control the starter relay and will block cranking for a range sensor, brake, clutch or security input.",
+      "In a 48-volt mild hybrid, the 48-volt battery feeds the 12-volt system through a DC-DC converter. Follow the shutdown procedure before service."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Single loud click, no crank",
+     "cause": "Burned solenoid contacts, poor cable connection or seized engine; check voltage at the S and motor terminals."
+    },
+    {
+     "symptom": "Rapid clicking",
+     "cause": "Low battery voltage or a poor battery connection; test the battery and cable voltage drop."
+    },
+    {
+     "symptom": "Starter spins but the engine does not turn",
+     "cause": "Slipping starter drive clutch or missing flywheel teeth; inspect the drive and ring gear."
+    },
+    {
+     "symptom": "Slow crank with high current",
+     "cause": "Dragging starter or tight engine; turn the engine by hand to separate the two."
+    },
+    {
+     "symptom": "Slow crank with low current",
+     "cause": "High resistance in the starter circuit; measure voltage drop on both cables."
+    },
+    {
+     "symptom": "Grinding when cranking",
+     "cause": "Worn starter drive, damaged ring gear or loose starter; inspect the teeth and mounting."
+    }
+   ],
+   "traps": [
+    "A battery that fails a load test while discharged is not proven bad. Recharge it and test again.",
+    "High starter current does not mean a bad battery cable. Cable resistance lowers the current.",
+    "An engine that will not turn may have fluid in a cylinder. Check it by hand before replacing the starter."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers no-charge, low-charge and overcharge conditions, the drive belt and the generator control circuit. Compare what the system is told to do with what it does. On newer vehicles, output voltage that changes with load and temperature can be normal.",
+   "topics": [
+    {
+     "title": "Output tests",
+     "points": [
+      "A conventional system charges at about 13.5 to 14.8 V with a good battery.",
+      "Start with a fully charged, tested battery and a belt that does not slip.",
+      "For a current test, load the system at about 2,000 rpm and compare the output with the generator rating.",
+      "High AC ripple, above about 0.5 V AC, points to a bad diode or stator winding.",
+      "A shorted diode can also drain the battery with the engine off."
+     ]
+    },
+    {
+     "title": "Voltage drop tests",
+     "points": [
+      "Test with the engine running and a high electrical load.",
+      "From the generator output terminal to the battery positive post, about 0.2 to 0.5 V is a typical limit.",
+      "From the generator case to the battery negative post, about 0.2 V is a typical limit.",
+      "High generator voltage with low battery voltage means resistance in the output circuit.",
+      "An open fusible link in the output cable gives no charge with a good generator."
+     ]
+    },
+    {
+     "title": "Voltage control",
+     "points": [
+      "The regulator controls output by changing rotor field current.",
+      "Output is raised when the sensed voltage is low, so resistance in the sense wire causes overcharging.",
+      "Computer-controlled systems use battery current, temperature and load to set a target voltage.",
+      "Compare commanded voltage with actual voltage on the scan tool before condemning the generator.",
+      "No field current means no output, even if the generator is in good condition."
+     ]
+    },
+    {
+     "title": "Belts, pulleys and replacement",
+     "points": [
+      "Chirping usually means misalignment. Squealing usually means slipping.",
+      "Use a wear gauge on EPDM belts, because they can wear without cracking.",
+      "An overrunning pulley should turn freely in one direction and drive in the other.",
+      "Disconnect the battery negative cable before removing the generator, because the output cable is always live."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Battery warning lamp on, no output",
+     "cause": "Broken belt, open field circuit, open output link or failed generator; check the belt, then output and field control."
+    },
+    {
+     "symptom": "Overcharging",
+     "cause": "Resistance in the sense circuit, failed regulator or shorted field control; compare sensed voltage with battery voltage."
+    },
+    {
+     "symptom": "Low output only under high load",
+     "cause": "Slipping belt, bad diode or worn tensioner; check the belt drive, then AC ripple."
+    },
+    {
+     "symptom": "Battery drains overnight, generator is warm",
+     "cause": "Shorted diode; measure key-off current at the generator output cable."
+    },
+    {
+     "symptom": "Whine in the audio that changes with rpm",
+     "cause": "AC ripple or poor ground; measure ripple at the battery."
+    }
+   ],
+   "traps": [
+    "A reading of 12.9 V while driving is not always a fault. Check the commanded voltage on smart charging systems.",
+    "Never run the engine with the battery disconnected to test the generator. The voltage can rise and damage modules.",
+    "A new generator is not designed to charge a dead battery. Charge the battery first."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers exterior and interior lamps, their switches and modules, and trailer wiring. Bulb brightness tells you a lot: dim lamps mean lost voltage, lamps that light together mean a poor ground, and lamps that stay on mean a stuck input or a short to power.",
+   "topics": [
+    {
+     "title": "Headlamps",
+     "points": [
+      "HID bulbs need a ballast that makes thousands of volts to start the arc. Turn the system off before service.",
+      "Swap bulbs side to side to separate a bad HID bulb from a bad ballast.",
+      "Do not touch the glass of a halogen bulb, because skin oil shortens its life.",
+      "Before aiming, check tire pressure, ride height, load and fuel level, and use a level surface.",
+      "Adaptive headlamps may need a scan tool initialization after replacement."
+     ]
+    },
+    {
+     "title": "Stop, tail and turn lamps",
+     "points": [
+      "A poor ground at a lamp assembly makes current feed back through other filaments.",
+      "Fast flashing usually means low current from a burned-out bulb or an LED without the right load.",
+      "Both sides not flashing can be a flasher, switch, fuse or module fault.",
+      "Modules often drive lamps with pulse-width modulation, so a DMM may show less than battery voltage.",
+      "A stop lamp switch fault can also affect cruise control, shift interlock and ABS."
+     ]
+    },
+    {
+     "title": "Interior lighting",
+     "points": [
+      "Door latch switches, the dimmer and the key fob are all inputs for courtesy lamps.",
+      "Use scan data to see which door the BCM thinks is open.",
+      "Many BCMs turn off the interior lamps after a set time to save the battery.",
+      "Trunk, hood and glove box lamps are common causes of battery drain."
+     ]
+    },
+    {
+     "title": "Trailer wiring",
+     "points": [
+      "On a 7-way connector, white is ground and blue is electric brakes in the common RV wiring.",
+      "Poor trailer ground makes lamps dim or flash together.",
+      "Electric brake magnets are wired in parallel; compare total current with the number of magnets.",
+      "Many vehicles use a module that isolates trailer lamps from the vehicle circuits."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "One lamp is dim",
+     "cause": "Resistance in its feed or ground; measure voltage drop on both sides with the lamp on."
+    },
+    {
+     "symptom": "Tail lamp glows when the brake is pressed",
+     "cause": "Open ground at the lamp assembly; test ground voltage drop."
+    },
+    {
+     "symptom": "Turn signals flash fast on one side",
+     "cause": "Burned-out bulb or low-current LED; check the bulbs and current on that side."
+    },
+    {
+     "symptom": "Stop lamps stay on",
+     "cause": "Misadjusted or stuck switch, or short to power; unplug the switch and see if the lamps go out."
+    },
+    {
+     "symptom": "Courtesy lamps stay on",
+     "cause": "Door switch stuck or dimmer in the on position; check the BCM inputs."
+    },
+    {
+     "symptom": "Trailer lamps all flash together",
+     "cause": "Poor trailer ground; test the white wire under load."
+    }
+   ],
+   "traps": [
+    "All bulbs brighter than normal and failing often points to high charging voltage, not to bad bulbs.",
+    "A bulb that lights with a test feed does not prove its ground is good in the vehicle.",
+    "LED lamps can glow faintly from small leakage currents that would never light a filament bulb."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "This is the largest area. It covers instrument clusters, infotainment, windows, seats, locks, wipers, security, airbags and driver assistance. Compare what works with what does not, look at module inputs on the scan tool, then command the output to split the circuit in half.",
+   "topics": [
+    {
+     "title": "Splitting a module-controlled circuit",
+     "points": [
+      "Check the input first: does scan data change when the switch is pressed?",
+      "Then command the output. If the load works, its wiring and driver are good.",
+      "If one switch works and another does not, look at the part they do not share.",
+      "Full voltage across a connected motor that does not run means a bad motor.",
+      "Multiplexed switches use different resistances on one wire, so added resistance gives the wrong function."
+     ]
+    },
+    {
+     "title": "Power accessories",
+     "points": [
+      "A window motor with high current and low speed is working against a binding regulator or track.",
+      "One-touch windows and sunroofs often need a relearn after battery power is lost.",
+      "Reversing motors get power and ground through the switch or module, which swaps them to change direction.",
+      "Heated glass can be checked by moving a voltmeter along the grid to find the break.",
+      "Wipers that stop at once when switched off have a park switch or park circuit fault."
+     ]
+    },
+    {
+     "title": "Security and remote systems",
+     "points": [
+      "An immobilizer may allow a start and then stall the engine, or it may block cranking.",
+      "Try a second programmed key before replacing parts.",
+      "Remote start is blocked by an open hood signal, a door signal, gear position or an engine fault on many vehicles.",
+      "If both fobs fail but the door switch works, check the receiver, antenna and programming."
+     ]
+    },
+    {
+     "title": "Airbag system safety",
+     "points": [
+      "Turn the ignition off, disconnect the battery and wait the specified time before service.",
+      "Do not use an ohmmeter or test lamp on an airbag. Use the specified load tool.",
+      "Carry a live airbag with the trim side away from you, and set it down trim side up.",
+      "A faulty clockspring can affect the airbag, horn and wheel controls together.",
+      "Airbag wiring is usually marked with yellow connectors."
+     ]
+    },
+    {
+     "title": "Driver assistance and displays",
+     "points": [
+      "Cameras and radar sensors need calibration after replacement, windshield replacement and many alignment or body repairs.",
+      "Correct ride height, tire size and battery voltage are needed before calibration.",
+      "Dirt, ice, thick paint and accessories can affect ultrasonic and radar sensors.",
+      "A head-up display needs the correct windshield type.",
+      "For one phone that will not pair, check that phone first."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Window slow with high current",
+     "cause": "Binding regulator, track or seal; disconnect the glass and run the motor."
+    },
+    {
+     "symptom": "Only the master switch will not run a window",
+     "cause": "Fault in the master switch or its signal; the motor and other switch are good."
+    },
+    {
+     "symptom": "Horn, cruise and airbag faults together",
+     "cause": "Open clockspring; test with the specified load tool."
+    },
+    {
+     "symptom": "Engine starts and stalls, security lamp flashes",
+     "cause": "Key not recognized; try another programmed key and check scan data."
+    },
+    {
+     "symptom": "Wipers do not park",
+     "cause": "Failed park switch or park feed; test at the motor connector."
+    },
+    {
+     "symptom": "Gauge reads full or empty all the time",
+     "cause": "Sender or signal wire open or grounded; unplug the sender and ground the wire to test the gauge."
+    },
+    {
+     "symptom": "Forward camera warning after glass replacement",
+     "cause": "Calibration not done or camera misaligned; check the bracket and calibrate."
+    }
+   ],
+   "traps": [
+    "An accessory that works from one switch has a good motor, fuse and motor ground. Do not replace the motor.",
+    "No stored code does not mean that a camera or radar is calibrated.",
+    "Cooled seats may use a thermoelectric device or cabin air. Find out which before diagnosing them."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Flooded battery, 100% charged (at rest)",
+   "value": "About 12.6 V"
+  },
+  {
+   "item": "Flooded battery, 75% charged",
+   "value": "About 12.4 V"
+  },
+  {
+   "item": "Flooded battery, 50% charged",
+   "value": "About 12.2 V"
+  },
+  {
+   "item": "Battery load test",
+   "value": "Half the CCA rating for 15 seconds"
+  },
+  {
+   "item": "Minimum load test voltage at 70 F",
+   "value": "9.6 V"
+  },
+  {
+   "item": "Charging voltage, conventional system",
+   "value": "About 13.5 to 14.8 V (typical)"
+  },
+  {
+   "item": "AC ripple at the battery",
+   "value": "Under about 0.5 V AC (typical)"
+  },
+  {
+   "item": "Key-off current draw",
+   "value": "About 50 mA or less (typical)"
+  },
+  {
+   "item": "Voltage drop, ground or single connection",
+   "value": "About 0.1 V or less (typical)"
+  },
+  {
+   "item": "Voltage drop, starter circuit, each side",
+   "value": "About 0.5 V or less while cranking (typical)"
+  },
+  {
+   "item": "Voltage drop, charging output cable",
+   "value": "About 0.2 to 0.5 V maximum under load (typical)"
+  },
+  {
+   "item": "High-speed CAN resistance, battery disconnected",
+   "value": "About 60 ohms"
+  },
+  {
+   "item": "High-speed CAN at rest",
+   "value": "About 2.5 V on both wires"
+  },
+  {
+   "item": "High-speed CAN when sending",
+   "value": "CAN high about 3.5 V, CAN low about 1.5 V"
+  },
+  {
+   "item": "Data link connector, CAN pins",
+   "value": "6 (high) and 14 (low)"
+  },
+  {
+   "item": "Data link connector, power and ground pins",
+   "value": "16 (battery), 4 and 5 (grounds)"
+  },
+  {
+   "item": "1 amp in milliamps",
+   "value": "1,000 mA"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "What must be true for a voltage drop test to be valid?",
+   "back": "The circuit must be on, with current flowing through it."
+  },
+  {
+   "area": "A",
+   "front": "DMM reads source voltage across a closed switch. What does it mean?",
+   "back": "The switch is open inside."
+  },
+  {
+   "area": "A",
+   "front": "Current in a circuit when resistance goes up?",
+   "back": "It goes down."
+  },
+  {
+   "area": "A",
+   "front": "Formula for watts?",
+   "back": "Volts x amps."
+  },
+  {
+   "area": "A",
+   "front": "How do you find a fused circuit that is drawing current without pulling fuses?",
+   "back": "Measure the millivolt drop across each fuse. A reading means current is flowing."
+  },
+  {
+   "area": "A",
+   "front": "CAN resistance is 120 ohms instead of 60. Why?",
+   "back": "One terminating resistor is missing or open."
+  },
+  {
+   "area": "A",
+   "front": "CAN resistance is near 0 ohms. Why?",
+   "back": "CAN high and CAN low are shorted together."
+  },
+  {
+   "area": "A",
+   "front": "What does the diode across a relay coil do?",
+   "back": "It limits the voltage spike when the coil turns off."
+  },
+  {
+   "area": "A",
+   "front": "What does a low-side driver do?",
+   "back": "It turns a load on by connecting its control wire to ground."
+  },
+  {
+   "area": "B",
+   "front": "Load test value for a battery rated 700 CCA?",
+   "back": "350 amps for 15 seconds."
+  },
+  {
+   "area": "B",
+   "front": "Slow crank with high starter current?",
+   "back": "Dragging or shorted starter, or a tight engine."
+  },
+  {
+   "area": "B",
+   "front": "Slow crank with low starter current?",
+   "back": "High resistance in the cables, contacts or brushes."
+  },
+  {
+   "area": "B",
+   "front": "Which battery cable is removed first?",
+   "back": "The negative cable. It is connected last."
+  },
+  {
+   "area": "B",
+   "front": "What is done with a frozen battery?",
+   "back": "Do not charge or jump it. Thaw it and inspect it; it is usually replaced."
+  },
+  {
+   "area": "B",
+   "front": "S terminal has 12 V, motor terminal has 0 V, solenoid clicks. Fault?",
+   "back": "Burned solenoid contacts."
+  },
+  {
+   "area": "C",
+   "front": "What does the regulator control?",
+   "back": "Rotor field current."
+  },
+  {
+   "area": "C",
+   "front": "High resistance in the battery sense wire causes what?",
+   "back": "Overcharging."
+  },
+  {
+   "area": "C",
+   "front": "High AC voltage at the battery with the engine running?",
+   "back": "Failed diode or stator winding in the generator."
+  },
+  {
+   "area": "C",
+   "front": "Good generator voltage but low battery voltage?",
+   "back": "High resistance in the output cable or ground."
+  },
+  {
+   "area": "D",
+   "front": "Fast turn signal on one side?",
+   "back": "Low current on that side: burned-out bulb or an LED without the right load."
+  },
+  {
+   "area": "D",
+   "front": "Tail lamp glows when the brakes are applied?",
+   "back": "Poor ground at the lamp assembly."
+  },
+  {
+   "area": "D",
+   "front": "HID fault stays on the same side after the bulbs are swapped?",
+   "back": "Check the ballast, its power and its ground."
+  },
+  {
+   "area": "D",
+   "front": "What to check before aiming headlamps?",
+   "back": "Tire pressure, ride height, load, fuel level and a level floor."
+  },
+  {
+   "area": "E",
+   "front": "Airbag lamp on, horn and cruise switches dead?",
+   "back": "Open clockspring."
+  },
+  {
+   "area": "E",
+   "front": "How is a live airbag module set on a bench?",
+   "back": "Trim side up, with nothing on it."
+  },
+  {
+   "area": "E",
+   "front": "One-touch window does not work after a battery change?",
+   "back": "Relearn the window end positions."
+  },
+  {
+   "area": "E",
+   "front": "Wipers stop in the middle of the glass when turned off?",
+   "back": "Park switch or park circuit fault."
+  },
+  {
+   "area": "E",
+   "front": "Window motor slow with high current?",
+   "back": "Binding regulator, track or seals."
+  },
+  {
+   "area": "E",
+   "front": "Windshield with a camera was replaced. Next step?",
+   "back": "Calibrate the camera using the service procedure."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a6-001",
+   "area": "A",
+   "q": "A blower motor runs slowly on high speed. With the motor running, battery voltage is 12.4 V, the voltage across the motor terminals is 9.8 V, and the voltage drop from the battery positive post to the motor feed terminal is 0.2 V. Technician A says that there is excessive resistance on the ground side of the motor. Technician B says that the feed-side wiring to the motor needs to be repaired. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The drops must add up to source voltage: 12.4 - 9.8 - 0.2 leaves 2.4 V lost on the ground side. A 0.2 V drop on the feed side is acceptable."
+  },
+  {
+   "id": "a6-002",
+   "area": "A",
+   "q": "Two 60-watt lamps are wired in parallel on one 12-volt feed. With both lamps on and 12 volts at each lamp, how much current should the feed wire carry?",
+   "choices": [
+    "10 amps",
+    "2.5 amps",
+    "5 amps",
+    "20 amps"
+   ],
+   "answer": 0,
+   "why": "Watts divided by volts gives 5 amps per lamp, and parallel branch currents add, so the feed carries 10 amps. Five amps is the current in only one branch."
+  },
+  {
+   "id": "a6-003",
+   "area": "A",
+   "q": "A lamp controlled by a switch on its feed side does not light. With the switch turned on and all connectors attached, a DMM connected across the two switch terminals reads 12.6 V. Which of these is the cause?",
+   "choices": [
+    "The filament inside the lamp is open",
+    "The contacts inside the switch are open",
+    "The ground wire at the lamp is open",
+    "The fuse feeding the switch is open"
+   ],
+   "answer": 1,
+   "why": "Source voltage across a switch that should be closed means the open is between the meter leads, and the rest of the circuit is complete. If the fuse, lamp or ground were open, the reading would be near 0 V."
+  },
+  {
+   "id": "a6-004",
+   "area": "A",
+   "q": "A battery goes dead after two days of parking. A technician is preparing to measure key-off current draw with an ammeter in series with the battery. Technician A says that the reading should be judged only after the modules have had time to go to sleep. Technician B says that disconnecting the battery to install the meter may temporarily remove the fault that is causing the draw. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Modules can stay awake for many minutes, so early readings are falsely high. Opening the circuit can reset a module or relay that was stuck on, which is why a low-amp clamp or a bypass tool is preferred."
+  },
+  {
+   "id": "a6-005",
+   "area": "A",
+   "q": "A vehicle has a steady 400 mA key-off draw. Without removing any fuses, the technician measures across the test points on the top of each fuse with a DMM set to millivolts. What does a steady reading on one fuse indicate?",
+   "choices": [
+    "That fuse element has burned open",
+    "That fuse has too low an amp rating",
+    "Current is flowing through that fuse",
+    "The load on that fuse is disconnected"
+   ],
+   "answer": 2,
+   "why": "A fuse has a small resistance, so current through it produces a small voltage drop. This finds the circuit carrying the draw without waking modules by pulling fuses."
+  },
+  {
+   "id": "a6-006",
+   "area": "A",
+   "q": "A 15-amp fuse blows the instant the ignition is turned on. Technician A says that a 30-amp fuse can be installed temporarily so the circuit stays powered while the short is located. Technician B says that a headlamp bulb can be connected in place of the fuse, and it will dim or go out when the shorted section is disconnected. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The bulb limits current while the short is isolated. An oversized fuse lets the wiring overheat and can start a fire."
+  },
+  {
+   "id": "a6-007",
+   "area": "A",
+   "q": "With the battery disconnected, resistance between the high-speed CAN high and CAN low pins at the data link connector measures 120 ohms. The bus has a 120-ohm terminating resistor at each end. What does the reading indicate?",
+   "choices": [
+    "Both terminating resistors are working correctly",
+    "The CAN high and CAN low wires are touching",
+    "Both of the terminating resistors are open",
+    "One terminating resistor is not in the circuit"
+   ],
+   "answer": 3,
+   "why": "Two 120-ohm resistors in parallel measure about 60 ohms, so 120 ohms means only one is being measured. Wires shorted together would read near 0 ohms."
+  },
+  {
+   "id": "a6-008",
+   "area": "A",
+   "q": "Several modules on a high-speed CAN bus have stored communication codes. With the ignition on, a DMM shows an average of 2.6 V on CAN high and 2.4 V on CAN low, measured to ground. Technician A says that the readings show that CAN high is shorted to battery voltage. Technician B says that the readings prove that every module on the bus is communicating. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Both wires rest near 2.5 V, and traffic pulls the averages slightly apart, so these values are typical. A short to battery would drive the voltage far higher, but normal averages do not prove that each module is online."
+  },
+  {
+   "id": "a6-009",
+   "area": "A",
+   "q": "A scan tool communicates with every module except the body control module (BCM). The other modules have stored \"lost communication with BCM\" codes. What should be done first?",
+   "choices": [
+    "Check the power feeds and grounds at the BCM",
+    "Replace the BCM and program the new one",
+    "Replace both of the bus terminating resistors",
+    "Clear the codes in all modules and road test"
+   ],
+   "answer": 0,
+   "why": "One silent module on a working bus points to that module's power, ground or bus connection, so verify those first. A terminating resistor fault would tend to affect the whole network."
+  },
+  {
+   "id": "a6-010",
+   "area": "A",
+   "q": "A body control module is being replaced and programmed. Technician A says that a used module from the same model can be installed without any setup. Technician B says that a stable power supply should be connected to the battery during programming. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "System voltage that falls or fluctuates during programming can ruin the module. Used modules may hold another vehicle's VIN, options and security data, and many cannot be reused at all."
+  },
+  {
+   "id": "a6-011",
+   "area": "A",
+   "q": "A relay has a clamping diode connected in parallel with its coil. The diode fails open. What is the MOST likely result?",
+   "choices": [
+    "No relay operation when the coil is powered",
+    "Voltage spikes when the relay is turned off",
+    "A blown fuse each time the relay is turned on",
+    "Relay contacts that stay closed all of the time"
+   ],
+   "answer": 1,
+   "why": "The diode gives the collapsing coil field a safe path, so without it a high-voltage spike can damage the control module driver. A shorted diode, not an open one, would blow the fuse."
+  },
+  {
+   "id": "a6-012",
+   "area": "A",
+   "q": "A wiring diagram shows that the left power mirror, the left courtesy lamp and the horn share one fuse. The mirror and courtesy lamp also share a ground splice, while the horn has its own ground. The mirror and lamp do not work, but the horn does. Technician A says that an open between the splice and ground could be the cause. Technician B says that an open fuse could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Look for what the failed items share and the working item does not, which is the ground splice. The horn works, so the shared fuse is good."
+  },
+  {
+   "id": "a6-013",
+   "area": "A",
+   "q": "A module operates a solenoid by switching its ground side. A scope on the control wire shows 12 V when the driver is off and 3 V when it is on. The specification is less than 0.5 V when on. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open in the winding of the solenoid coil",
+    "An open in the power feed to the solenoid",
+    "High resistance in the module ground circuit",
+    "A control wire that is shorted to ground"
+   ],
+   "answer": 2,
+   "why": "A low-side driver should pull the wire close to 0 V, and the remaining 3 V is dropped across the driver or its ground path. The other three faults would remove the 12 V seen when the driver is off."
+  },
+  {
+   "id": "a6-014",
+   "area": "A",
+   "q": "A wiring harness passes a continuity test, but the circuit does not work under load. Technician A says that a wire with only a few unbroken strands can read close to 0 ohms. Technician B says that a voltage drop test with the circuit operating is a better test of the wire. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "An ohmmeter uses a very small current, so a nearly broken wire can look good. A loaded voltage drop test shows whether the wire can carry working current."
+  },
+  {
+   "id": "a6-015",
+   "area": "A",
+   "q": "A vehicle has an intermittent loss of several accessories, and the concern is not present in the shop. All of the following are proper early steps EXCEPT:",
+   "choices": [
+    "checking for service bulletins on the concern",
+    "moving the harness while monitoring the circuit",
+    "asking when and how often the failure happens",
+    "replacing the module that fails most often"
+   ],
+   "answer": 3,
+   "why": "Parts should not be replaced before the fault is found. Bulletins, customer information and wiggle testing all help to duplicate or locate an intermittent fault."
+  },
+  {
+   "id": "a6-016",
+   "area": "A",
+   "q": "A DC motor turns slowly and draws less current than specified. Which of these is the MOST likely cause?",
+   "choices": [
+    "High resistance in the motor circuit",
+    "Shorted windings in the motor armature",
+    "Binding in the parts the motor drives",
+    "Low resistance in the motor circuit"
+   ],
+   "answer": 0,
+   "why": "Added series resistance reduces both current and motor speed. Shorted windings or mechanical binding make the current rise."
+  },
+  {
+   "id": "a6-017",
+   "area": "B",
+   "q": "A flooded 12-volt battery has been sitting for several hours and has an open-circuit voltage of 12.2 V at 70 degrees F. Technician A says that the battery is about half charged. Technician B says that the battery is ready for a carbon-pile load test. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "About 12.6 V is full charge and 12.2 V is roughly 50 percent. The battery must be recharged before a load test, or a good battery may fail."
+  },
+  {
+   "id": "a6-018",
+   "area": "B",
+   "q": "A battery rated at 600 CCA has an open-circuit voltage of 12.6 V at 70 degrees F. With a 300-amp load applied for 15 seconds, voltage falls to 8.7 V. What should the technician do?",
+   "choices": [
+    "Recharge the battery and retest it",
+    "Replace the battery",
+    "Repeat the test with a 600-amp load",
+    "Return the battery to service"
+   ],
+   "answer": 1,
+   "why": "A charged battery should stay at or above 9.6 V at 70 degrees F when loaded at half its CCA rating. It was already fully charged, so recharging will not help."
+  },
+  {
+   "id": "a6-019",
+   "area": "B",
+   "q": "An engine cranks slowly. While cranking, a DMM reads 1.1 V between the battery negative post and the engine block. What does this indicate?",
+   "choices": [
+    "Burned contacts in the starter solenoid",
+    "High resistance in the positive battery cable",
+    "High resistance in the negative battery cable",
+    "A shorted field winding in the starter motor"
+   ],
+   "answer": 2,
+   "why": "This test measures only the ground path from the block to the battery post, where more than about 0.2 to 0.5 V is excessive. Solenoid contacts and the positive cable are on the other side of the starter."
+  },
+  {
+   "id": "a6-020",
+   "area": "B",
+   "q": "An engine cranks slowly. Starter draw is 340 amps with a specification of 150 to 200 amps, and the battery tests good. Technician A says that a corroded battery cable connection could be the cause. Technician B says that a starter armature dragging on the field poles could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Mechanical drag slows the starter and raises its current. Corrosion adds resistance, which gives slow cranking with lower than normal current."
+  },
+  {
+   "id": "a6-021",
+   "area": "B",
+   "q": "An engine does not crank, but the starter solenoid clicks once. With the key held in START, the solenoid S terminal has 12.0 V, the battery terminal has 12.4 V and the motor terminal has 0 V. Which of these is the cause?",
+   "choices": [
+    "An open park/neutral position switch",
+    "An open winding in the starter relay",
+    "An open ignition switch start contact",
+    "Burned main contacts in the solenoid"
+   ],
+   "answer": 3,
+   "why": "The solenoid is getting its control signal and battery power, but the main contacts are not passing power to the motor. The other faults would remove voltage from the S terminal."
+  },
+  {
+   "id": "a6-022",
+   "area": "B",
+   "q": "The battery is being replaced in a vehicle with an engine stop-start system, a battery sensor and an original AGM battery. Technician A says that the new battery may have to be registered with a scan tool. Technician B says that a standard flooded battery is a correct replacement if its CCA rating is the same. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Battery management systems track battery age and type, so many need to be told a new one is fitted. A standard flooded battery does not have the cycling ability that stop-start operation needs."
+  },
+  {
+   "id": "a6-023",
+   "area": "B",
+   "q": "A vehicle with its battery under the hood is being jump-started with cables from another vehicle. Where should the last cable connection be made?",
+   "choices": [
+    "To bare metal on the disabled engine, away from the battery",
+    "To the negative post of the discharged battery in the vehicle",
+    "To the positive post of the discharged battery in the vehicle",
+    "To the positive post of the booster battery in the other vehicle"
+   ],
+   "answer": 0,
+   "why": "The last connection may spark, so it is made away from the battery where hydrogen gas may be present. Always follow the vehicle maker's jump-start points when they are given."
+  },
+  {
+   "id": "a6-024",
+   "area": "B",
+   "q": "A discharged battery is found to be frozen after a very cold night. Technician A says that the battery should be charged at 5 amps until it thaws. Technician B says that the vehicle can be jump-started and the battery left to recharge from the generator. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A frozen battery can burst or explode if it is charged or jump-started. It must be thawed and inspected for damage before anything else is done, and it usually needs replacement."
+  },
+  {
+   "id": "a6-025",
+   "area": "B",
+   "q": "When the key is turned to START, the starter motor spins at high speed but the engine does not turn. Which of these could be the cause?",
+   "choices": [
+    "High resistance in the starter solenoid contacts",
+    "A slipping one-way clutch in the starter drive",
+    "A seized main bearing on the engine crankshaft",
+    "An open in the hold-in winding of the solenoid"
+   ],
+   "answer": 1,
+   "why": "A spinning motor proves that the electrical side is delivering power, so the drive is not passing torque to the flywheel. A seized engine would stall the starter."
+  },
+  {
+   "id": "a6-026",
+   "area": "B",
+   "q": "An engine does not crank. The PCM controls the starter relay, and scan data shows that the PCM is not commanding the relay on when START is requested. Technician A says that a transmission range sensor that does not report PARK could be the cause. Technician B says that an immobilizer that does not recognize the key could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The PCM checks its inputs before it turns on the relay, and either a missing PARK/NEUTRAL signal or a security fault can block the command. Check the inputs before replacing the relay."
+  },
+  {
+   "id": "a6-027",
+   "area": "B",
+   "q": "A vehicle has a 12-volt lithium iron phosphate starting battery that is discharged. Which of these is the correct way to recharge it?",
+   "choices": [
+    "Use a standard charger on its equalize setting",
+    "Add distilled water and then charge it slowly",
+    "Use a charger with the specified lithium setting",
+    "Use a wheel charger on its engine-start setting"
+   ],
+   "answer": 2,
+   "why": "Lithium batteries need controlled charging limits set by the manufacturer. Equalize and boost settings can exceed those limits, and the battery has no water to service."
+  },
+  {
+   "id": "a6-028",
+   "area": "C",
+   "q": "A generator uses a remote sense wire from the battery to its voltage regulator. With the engine running, the battery measures 15.7 V, but the sense terminal at the regulator measures 13.9 V. Which of these is the cause?",
+   "choices": [
+    "High resistance in the generator output cable",
+    "A generator drive belt slipping under load",
+    "An open diode in the generator rectifier",
+    "High resistance in the voltage sense circuit"
+   ],
+   "answer": 3,
+   "why": "The regulator controls to the voltage it sees, so a low sense reading makes it raise the output and overcharge the battery. A slipping belt or an open diode would reduce output."
+  },
+  {
+   "id": "a6-029",
+   "area": "C",
+   "q": "A vehicle has a low-charge condition. With a 100-amp charging load, the voltage drop between the generator output terminal and the battery positive post is 1.6 V. Technician A says that the generator should be replaced. Technician B says that the generator output cable and its connections should be inspected and repaired. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A drop of 1.6 V is far more than the few tenths of a volt normally allowed, so the fault is in the cable, fusible link or connections. The generator is not shown to be at fault."
+  },
+  {
+   "id": "a6-030",
+   "area": "C",
+   "q": "With the engine running and the headlamps on, a DMM set to AC volts reads 1.3 V AC across the battery. Which of these is the MOST likely cause?",
+   "choices": [
+    "A failed diode in the generator",
+    "Worn brushes in the generator",
+    "A worn generator drive belt",
+    "A low regulator voltage setting"
+   ],
+   "answer": 0,
+   "why": "Good rectifiers leave only a small AC ripple, often under 0.5 V AC. High ripple points to a failed diode or stator winding, while worn brushes mainly reduce output."
+  },
+  {
+   "id": "a6-031",
+   "area": "C",
+   "q": "A vehicle with a PCM-controlled generator and a battery current sensor shows 12.9 V at the battery during light-load cruising. Scan data shows that the commanded voltage is also 12.9 V. There are no codes, and the battery is fully charged. Technician A says that the generator has failed and should be replaced. Technician B says that there is an open in the generator command circuit. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Smart charging systems lower the target voltage to save fuel when the battery is charged and the load is light. Output matches the command, so the system is doing what it was told."
+  },
+  {
+   "id": "a6-032",
+   "area": "C",
+   "q": "A generator has an overrunning decoupler pulley. With the belt removed, the technician holds the generator rotor still and finds that the pulley turns freely in both directions. What should be done?",
+   "choices": [
+    "Reinstall the belt and retest",
+    "Replace the decoupler pulley",
+    "Lubricate the decoupler pulley",
+    "Replace the generator rotor"
+   ],
+   "answer": 1,
+   "why": "An overrunning decoupler should turn freely one way and drive the rotor the other way. Free movement in both directions means it cannot drive the generator."
+  },
+  {
+   "id": "a6-033",
+   "area": "C",
+   "q": "A vehicle has a chirping noise from the serpentine belt area and low generator output at high electrical load. Technician A says that a misaligned accessory pulley could cause the chirp. Technician B says that a weak automatic belt tensioner could cause the low output. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Misalignment makes a ribbed belt chirp as the ribs enter the pulley. A weak tensioner lets the belt slip when the generator load is high."
+  },
+  {
+   "id": "a6-034",
+   "area": "D",
+   "q": "A left HID low-beam headlamp comes on and then goes out after a few seconds. The technician swaps the left and right bulbs, and the problem stays on the left side. Technician A says that a faulty left ballast could be the cause. Technician B says that a faulty bulb could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The fault did not follow the bulb, so the bulb is good. The ballast, its feed or its ground on the left side should be tested next."
+  },
+  {
+   "id": "a6-035",
+   "area": "D",
+   "q": "After LED bulbs are installed in place of incandescent turn signal bulbs, the turn signals flash at about twice the normal rate. What is the MOST likely cause?",
+   "choices": [
+    "The LED bulbs draw too much current",
+    "The LED bulbs are wired in series",
+    "The LED bulbs draw too little current",
+    "The hazard switch contacts are worn"
+   ],
+   "answer": 2,
+   "why": "Many flasher circuits or modules read low current as a burned-out bulb and flash quickly to warn the driver. An approved LED kit, flasher or load resistor is needed."
+  },
+  {
+   "id": "a6-036",
+   "area": "D",
+   "q": "When the brake pedal is pressed with the lights off, the left stop lamp is dim and the left tail lamp filament also glows. The right stop lamp has normal brightness. Which of these is the MOST likely cause?",
+   "choices": [
+    "A stop lamp switch that is out of adjustment",
+    "An open in the left stop lamp feed wire",
+    "A blown fuse in the tail lamp circuit",
+    "An open ground at the left lamp assembly"
+   ],
+   "answer": 3,
+   "why": "With its ground lost, stop lamp current finds another path to ground through the tail lamp filament and other bulbs. An open feed wire would give no left stop lamp at all."
+  },
+  {
+   "id": "a6-037",
+   "area": "D",
+   "q": "The interior courtesy lamps stay on after all of the doors are closed. Technician A says that a door latch switch that still reports an open door could be the cause. Technician B says that an instrument panel dimmer turned to its dome-on position could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Either input tells the BCM or lamp circuit to keep the lamps on. Scan data for each door switch and the dimmer quickly shows which one is active."
+  },
+  {
+   "id": "a6-038",
+   "area": "D",
+   "q": "A trailer has four electric brake magnets that should each draw 3 amps at full application. Total current at full manual application is 6 amps. During that application the brake output pin at the trailer connector has a steady 12.4 V, and the trailer ground tests good. Which of these could be the cause?",
+   "choices": [
+    "Two brake magnets have open circuits",
+    "Two brake magnets have shorted coils",
+    "The brake controller gain is set too low",
+    "The brake controller output wire is open"
+   ],
+   "answer": 0,
+   "why": "The magnets are in parallel, so each open magnet removes 3 amps from the 12-amp total. Full voltage at the connector rules out the controller, and shorted coils would raise the current."
+  },
+  {
+   "id": "a6-039",
+   "area": "D",
+   "q": "A headlamp assembly with adaptive (swiveling) front lighting has been replaced. Technician A says that tire pressure, ride height and cargo load should be checked before the lamps are aimed. Technician B says that a scan tool may be needed to initialize the system before the lamps are aimed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Vehicle attitude changes the aim, so it must be correct first. Adaptive lamps often need a zero-position or initialization step so that they are aimed from the correct starting point."
+  },
+  {
+   "id": "a6-040",
+   "area": "D",
+   "q": "The stop lamps stay on all the time. They remain on after the connector at the stop lamp switch is unplugged. The switch feeds the lamps directly. Which of these is the cause?",
+   "choices": [
+    "A short to ground between the switch and lamps",
+    "A short to power between the switch and lamps",
+    "A stop lamp switch that is stuck closed",
+    "A stop lamp switch that is out of adjustment"
+   ],
+   "answer": 1,
+   "why": "The lamps still have power with the switch out of the circuit, so voltage is entering the wire after the switch. A short to ground would blow the fuse when the switch closed."
+  },
+  {
+   "id": "a6-041",
+   "area": "E",
+   "q": "A fuel gauge always reads empty. On this vehicle, low sender resistance makes the gauge read full. When the sender connector is unplugged and its signal wire is connected to a good ground, the gauge moves to full. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open signal wire to the cluster",
+    "A failed fuel gauge in the cluster",
+    "An open fuel level sender in the tank",
+    "A signal wire shorted to ground"
+   ],
+   "answer": 2,
+   "why": "Grounding the wire made the gauge respond, so the gauge and signal wire are good and the fault is at the sender. A signal wire shorted to ground would make the gauge read full."
+  },
+  {
+   "id": "a6-042",
+   "area": "E",
+   "q": "One customer's phone will not pair with the infotainment system, but two other phones pair and work normally. Technician A says that the infotainment module should be replaced. Technician B says that the phone's compatibility and software version should be checked. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The system works with other phones, so its Bluetooth hardware is working. Check the phone's compatibility and updates, then delete the old pairing records on both devices and pair again."
+  },
+  {
+   "id": "a6-043",
+   "area": "E",
+   "q": "A power window moves slowly in both directions, and motor current is well above the specification. Which of these is the MOST likely cause?",
+   "choices": [
+    "A corroded motor ground connection",
+    "Worn contacts in the window switch",
+    "A weak connection at the relay",
+    "A window regulator that is binding"
+   ],
+   "answer": 3,
+   "why": "Binding loads the motor, so speed falls and current rises. The other faults add resistance, which lowers current."
+  },
+  {
+   "id": "a6-044",
+   "area": "E",
+   "q": "After a battery is replaced, the driver's window works manually, but its one-touch up feature does not. Technician A says that the window motor should be replaced. Technician B says that the window position should be relearned using the service procedure. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Loss of power can erase the learned end stops, and the module turns off one-touch up because anti-pinch protection is not ready. The motor runs normally, so it is not the problem."
+  },
+  {
+   "id": "a6-045",
+   "area": "E",
+   "q": "A power seat moves forward and backward but will not recline. With the recline switch held, a DMM connected across the two terminals of the attached recline motor connector reads 12.4 V, and the motor does not run. Which of these is the cause?",
+   "choices": [
+    "An open circuit in the recline motor",
+    "An open circuit breaker for the seat",
+    "A failed contact in the recline switch",
+    "A poor ground in the seat harness"
+   ],
+   "answer": 0,
+   "why": "Full voltage across the connected motor proves that the feed, switch and ground are good, so the motor is at fault. The other choices would lower or remove the voltage across the motor."
+  },
+  {
+   "id": "a6-046",
+   "area": "E",
+   "q": "The power door locks work from the switch on the door, but they do not respond to either key fob. Technician A says that failed door lock actuators could be the cause. Technician B says that an open ground at the door lock actuators could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The locks work from the switch, so the actuators and their grounds are good. The fault is in the remote entry path, such as the receiver, antenna, fob batteries or programming."
+  },
+  {
+   "id": "a6-047",
+   "area": "E",
+   "q": "One line of a rear window defogger does not clear. With the defogger on, the technician moves a DMM positive probe along that line from the feed side, with the negative lead on ground. The reading stays at 12 V to the middle of the line and then drops to 0 V. What does this indicate?",
+   "choices": [
+    "A poor feed connection at the bus bar",
+    "A break in the line where the reading drops",
+    "A poor ground connection at the bus bar",
+    "A normal voltage drop along the grid line"
+   ],
+   "answer": 1,
+   "why": "On a good line the voltage falls evenly from the feed side to the ground side. A sudden change from 12 V to 0 V marks the break, which can be repaired with conductive grid paint."
+  },
+  {
+   "id": "a6-048",
+   "area": "E",
+   "q": "A heated seat will not heat. After the car has sat overnight at 60 degrees F, scan data shows the seat temperature at the highest value the module can display. The seat uses an NTC sensor on a 5-volt signal circuit. Technician A says that a signal wire shorted to ground could be the cause. Technician B says that an open sensor could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "With an NTC sensor, low signal voltage is read as hot, so a short to ground makes the module keep the heater off. An open sensor gives high voltage, which is read as very cold."
+  },
+  {
+   "id": "a6-049",
+   "area": "E",
+   "q": "An airbag warning lamp is on with a code for high resistance in the driver airbag circuit. The horn and the steering wheel cruise switches do not work either. Which of these is the MOST likely cause?",
+   "choices": [
+    "A failed front impact sensor",
+    "A failed driver airbag module",
+    "An open clockspring",
+    "A poor airbag control module ground"
+   ],
+   "answer": 2,
+   "why": "The airbag, horn and wheel switches all connect through the clockspring, so one failure there explains all three symptoms. A failed airbag would not affect the horn or cruise control."
+  },
+  {
+   "id": "a6-050",
+   "area": "E",
+   "q": "A driver airbag module that has not deployed is being removed and checked. Technician A says that the resistance of the inflator should be measured with a standard ohmmeter. Technician B says that the module should be carried with its trim cover facing away from the body. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Meter current could fire the inflator, so the manufacturer's load tool is used for testing. Carrying the trim side away from the body reduces injury if the airbag deploys."
+  },
+  {
+   "id": "a6-051",
+   "area": "E",
+   "q": "Windshield wipers run normally at all speeds. When they are switched off, they stop right away wherever they are on the glass. Which of these could be the cause?",
+   "choices": [
+    "A worn low-speed brush in the motor",
+    "A binding pivot in the wiper linkage",
+    "An open in the high-speed feed circuit",
+    "A failed park switch in the wiper motor"
+   ],
+   "answer": 3,
+   "why": "The park switch keeps power on the motor until the blades reach the bottom of the glass. All speeds work, so the brushes, linkage and speed feeds are good."
+  },
+  {
+   "id": "a6-052",
+   "area": "E",
+   "q": "A horn sounds constantly but stops when its relay is removed. The horn switch grounds the relay coil. With the relay removed and the clockspring unplugged, the relay coil control terminal in the fuse box still has continuity to ground. Which of these is the cause?",
+   "choices": [
+    "A grounded wire from the relay to the clockspring",
+    "A horn switch that is stuck closed in the wheel",
+    "A set of relay contacts that are stuck closed",
+    "A horn assembly with an internal short to ground"
+   ],
+   "answer": 0,
+   "why": "The ground is still there with the clockspring and horn switch disconnected, so the wire in between is grounded. Stuck relay contacts would not put a ground on the control wire."
+  },
+  {
+   "id": "a6-053",
+   "area": "E",
+   "q": "A windshield with a forward-facing camera mounted to it has been replaced. Technician A says that camera calibration can be skipped if no codes are stored. Technician B says that ride height and tire size do not matter when the camera is calibrated. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A small aiming error can exist without a code, so calibrate whenever the manufacturer calls for it. Ride height and tire size change the camera's view of the road and must be correct first."
+  },
+  {
+   "id": "a6-054",
+   "area": "E",
+   "q": "A rear ultrasonic park assist system gives a constant warning in REVERSE when nothing is behind the vehicle. Any of these could be the cause EXCEPT:",
+   "choices": [
+    "ice packed over one of the sensors",
+    "an open wire to the warning speaker",
+    "a bicycle rack mounted on the hitch",
+    "a sensor pushed out of position"
+   ],
+   "answer": 1,
+   "why": "An open speaker wire would make the system silent. Ice, an accessory in the sensing area or a misaligned sensor can all be detected as an object."
+  },
+  {
+   "id": "a6-055",
+   "area": "E",
+   "q": "An engine starts and then stalls after about two seconds. The security lamp flashes, and scan data shows \"key not recognized\". A second programmed key works normally. What should be done?",
+   "choices": [
+    "Replace the immobilizer control module",
+    "Replace the fuel pump and its relay",
+    "Replace or reprogram the first key",
+    "Replace the key reader antenna ring"
+   ],
+   "answer": 2,
+   "why": "The second key proves that the antenna, module and fuel system work. The transponder in the first key is damaged or is not programmed."
+  },
+  {
+   "id": "a6-056",
+   "area": "E",
+   "q": "A factory remote start system does not work, but the engine starts normally with the key. Technician A says that a hood switch that reports an open hood could be the cause. Technician B says that an illuminated malfunction indicator lamp could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Factory systems block remote start when the hood is reported open, and many also block it when an engine fault has turned on the MIL. Scan data often lists the reason for the last disable."
+  },
+  {
+   "id": "a6-057",
+   "area": "E",
+   "q": "Cruise control will not set. With the pedal released at 50 mph, scan data shows vehicle speed 50 mph, cruise main switch ON, SET switch responding and brake switch APPLIED. What should be checked next?",
+   "choices": [
+    "The vehicle speed sensor and its circuit",
+    "The clockspring and cruise switch circuit",
+    "The throttle actuator and its linkage",
+    "The brake switch adjustment and circuit"
+   ],
+   "answer": 3,
+   "why": "The brake signal is wrong with the pedal released, and it cancels cruise for safety. The speed and switch data are correct, so those circuits are working."
+  },
+  {
+   "id": "a6-058",
+   "area": "E",
+   "q": "A seat with a thermoelectric device and its own fan blows air, but the air is neither heated nor cooled. The cabin heater and A/C work normally. Technician A says that a low A/C refrigerant charge could be the cause. Technician B says that a restricted heater core could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "This seat heats and cools the air with its own electric thermoelectric device, not with refrigerant or coolant. Test the power, ground and control of that device."
+  },
+  {
+   "id": "a6-059",
+   "area": "E",
+   "q": "Steering wheel audio switches each place a different resistance on one signal wire. Pressing VOLUME UP now causes the radio to SEEK, and other buttons also give wrong functions. Which of these is the MOST likely cause?",
+   "choices": [
+    "Added resistance in the switch signal circuit",
+    "An open in the wire for the switch signal",
+    "An open in the radio speaker output circuit",
+    "A blown fuse in the radio memory circuit"
+   ],
+   "answer": 0,
+   "why": "The radio reads each button by its voltage, so extra resistance shifts one button's signal into another button's range. An open signal wire would make every button stop working."
+  },
+  {
+   "id": "a6-060",
+   "area": "E",
+   "q": "After a windshield is replaced, the driver sees a double image from the head-up display. The display was normal before. What is the MOST likely cause?",
+   "choices": [
+    "The display brightness has been set too high",
+    "The windshield is not the head-up display type",
+    "The display unit has lost its vehicle speed data",
+    "The display height has been set for a tall driver"
+   ],
+   "answer": 1,
+   "why": "Head-up display windshields use a special wedge-shaped inner layer that lines up the reflections from both glass surfaces. Standard glass gives two separate images."
+  }
+ ]
+}

@@ -1,0 +1,1335 @@
+{
+ "id": "a3",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area tests clutch noise, slip, chatter, drag and release problems, plus hydraulic and flywheel service. Ask two things: does the fault happen with the pedal up, moving or down, and is the clutch failing to hold or failing to let go?",
+   "topics": [
+    {
+     "title": "Noise by pedal position",
+     "points": [
+      "Pedal up in neutral: the input shaft turns, so noise points to the input shaft or countershaft bearings.",
+      "Light pedal pressure: the release bearing takes load, so noise starting here points to it.",
+      "Pedal fully down, in gear and stopped: the crankshaft turns around a stationary input shaft, so the pilot bearing can be heard.",
+      "The release bearing is loaded with the pedal down too. Use the point where the noise starts to tell them apart."
+     ]
+    },
+    {
+     "title": "Slip, drag and chatter",
+     "points": [
+      "Slip: rpm rises without road speed. Causes are oil, worn lining, weak clamp load or no free play.",
+      "Drag: gears clash and reverse is hard to select. Causes are air in the hydraulics, a bent disc, a seized pilot bearing or too much free play.",
+      "Chatter: jerky engagement. Causes are oil or grease on the lining, flywheel hot spots, a poor surface finish or worn mounts.",
+      "Pulsation felt in the pedal: uneven finger height, a bent cover or flywheel runout.",
+      "To tell drag from a synchronizer fault, press the pedal and wait, then select reverse. Clash after several seconds means drag."
+     ]
+    },
+    {
+     "title": "Hydraulic release systems",
+     "points": [
+      "Use the fluid that the maker specifies, usually brake fluid. Mineral oil ruins seals made for brake fluid, and brake fluid ruins seals made for mineral oil.",
+      "A pedal that sinks with no outside leak means an internal master cylinder leak.",
+      "Air makes the pedal spongy and shortens slave cylinder travel.",
+      "Measure slave or release travel before taking the transmission out.",
+      "Replace a concentric slave cylinder along with the clutch, since the transmission must come out to reach it."
+     ]
+    },
+    {
+     "title": "Flywheel and installation",
+     "points": [
+      "Check the flywheel for heat cracks, hot spots, runout and ring gear wear.",
+      "Check crankshaft end play before measuring runout, and hold the crankshaft in one direction while turning it.",
+      "A dual-mass flywheel is checked for rotational free play, rocking and grease leaks against the specification.",
+      "Center the disc with an alignment tool, with the marked side to the flywheel.",
+      "Tighten pressure plate bolts a little at a time in a cross pattern.",
+      "Fix oil leaks first: rear crankshaft seal, core plugs, input shaft seal and slave cylinder."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Engine speeds up under load, road speed does not",
+     "cause": "Slipping clutch. Check free play, oil on the disc and clamp load."
+    },
+    {
+     "symptom": "Clash going into reverse",
+     "cause": "Clutch drag. Measure release travel, bleed the system, then check the disc and pilot bearing."
+    },
+    {
+     "symptom": "Jerky take-off after a new clutch",
+     "cause": "Grease on the lining or a poor flywheel finish. Also check mounts."
+    },
+    {
+     "symptom": "Pedal sinks while held, fluid level steady",
+     "cause": "Internal leak in the master cylinder."
+    },
+    {
+     "symptom": "Pedal pulses quickly with light pressure",
+     "cause": "Uneven finger height or a bent cover. Measure finger height."
+    },
+    {
+     "symptom": "Rattle at idle that changes with the pedal",
+     "cause": "Worn dual-mass flywheel, broken disc damper springs or normal gear rattle. Check free play against the specification."
+    }
+   ],
+   "traps": [
+    "Mixing up slip and drag. No free play causes slip; too much free play causes drag.",
+    "Blaming the pilot bearing for a noise that starts at light pedal pressure. That is the release bearing.",
+    "Fitting a new clutch without fixing the oil leak that ruined the old one."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers rear-wheel drive manual transmissions: noise, hard shifting, gear clash, jumping out of gear, leaks, synchronizers, bearings and end play. Use the power flow. A noise in one gear points to that gear; a noise in every gear except direct points to the countershaft.",
+   "topics": [
+    {
+     "title": "Noise and power flow",
+     "points": [
+      "Neutral with the pedal up: input shaft, countershaft and gears in constant mesh all turn.",
+      "In direct drive, power goes straight through, so the countershaft turns without load.",
+      "Noise in one gear only: look at that gear pair and its bearing.",
+      "A clicking sound in step with speed often means a chipped tooth.",
+      "Bearing growl that is present in all gears and changes with road speed points to the output shaft side."
+     ]
+    },
+    {
+     "title": "Shifting faults",
+     "points": [
+      "Clash in one gear: worn blocking ring for that gear. Clash in all gears: clutch drag.",
+      "Jumping out of gear: worn fork, worn sleeve or clutching teeth, weak detent, too much end play or a housing that is out of line.",
+      "Two gears at once or a locked shifter: interlock fault.",
+      "Hard shifting only when cold: thick or wrong fluid.",
+      "Hard shifting in all gears: linkage, bushings, clutch drag or wrong fluid."
+     ]
+    },
+    {
+     "title": "Synchronizers",
+     "points": [
+      "The blocking ring matches the gear speed before the sleeve can move over the clutching teeth.",
+      "Measure the gap between the ring and the gear clutching teeth with the ring pressed on the cone.",
+      "A small gap means a worn ring.",
+      "Mark the hub and sleeve before taking them apart, and place the insert springs as the manual shows.",
+      "Brass-colored particles in the fluid usually come from the blocking rings."
+     ]
+    },
+    {
+     "title": "Assembly, end play and leaks",
+     "points": [
+      "A thicker shim reduces end play or raises preload. Change the shim by the difference needed.",
+      "Use new snap rings of the correct selective thickness.",
+      "Inspect the case for cracks, worn bores and damaged dowels.",
+      "A plugged vent pushes fluid out past good seals.",
+      "Fill to the bottom of the fill hole with the vehicle level, unless the manual says otherwise.",
+      "Never let the transmission hang on the input shaft. It bends the clutch disc."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Growl in neutral that stops with the pedal down",
+     "cause": "Input shaft or countershaft bearing. Check the fluid for metal."
+    },
+    {
+     "symptom": "Clash in one gear only",
+     "cause": "Worn blocking ring for that gear. Measure ring clearance."
+    },
+    {
+     "symptom": "Jumps out of gear on deceleration",
+     "cause": "Worn fork, sleeve or detent, or too much end play. Check the linkage for full travel first."
+    },
+    {
+     "symptom": "Noise in all gears except direct",
+     "cause": "Countershaft gear or bearings. They carry load in all the other gears."
+    },
+    {
+     "symptom": "Gear oil in the bell housing",
+     "cause": "Front bearing retainer seal or gasket. Compare with engine oil by smell and color."
+    },
+    {
+     "symptom": "Locked in two gears",
+     "cause": "Interlock missing, worn or fitted wrong. Remove the shift cover and check the forks and pins."
+    }
+   ],
+   "traps": [
+    "Blaming synchronizers when every gear clashes. Check clutch release first.",
+    "Thinking GL-5 is always better than GL-4. Some GL-5 oils attack brass and change synchronizer friction.",
+    "Blaming a blocking ring for jumping out of gear. It causes clash, not jump-out."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area is like the transmission area but for front-wheel drive units, with the final drive and differential in the same case. Expect questions on shift cables, subframe and mount alignment, half-shaft seals, differential noise and bearing preload.",
+   "topics": [
+    {
+     "title": "Shifting and external controls",
+     "points": [
+      "Disconnect the cables and move the transaxle levers by hand. If the gears engage easily, the fault is outside the unit.",
+      "Adjust the cables with the shifter and transaxle locked in the position given in the manual.",
+      "Worn shifter bushings or a sagging mount can move the cable geometry.",
+      "Clash in one direction of a shift points to the ring of the gear being selected."
+     ]
+    },
+    {
+     "title": "Removal and installation",
+     "points": [
+      "Support the engine from above before removing the mounts or the subframe.",
+      "Mark the subframe position. Refit it with alignment pins and check wheel alignment.",
+      "Plug the side gear bores on units where the side gears can move out of place.",
+      "Pull half-shafts by the inner joint housing, not by the shaft, so the joint does not come apart.",
+      "Replace half-shaft circlips and seals, and protect the seal lip from the splines.",
+      "Tighten mounts with the powertrain settled."
+     ]
+    },
+    {
+     "title": "Differential and bearings",
+     "points": [
+      "Spider gears turn on their shaft only when the wheels turn at different speeds. Noise only in turns points to them.",
+      "A clunk when changing between drive and coast can come from a worn pinion shaft, side gears or thrust washers.",
+      "Final drive noise follows road speed in every gear.",
+      "Check tapered bearing preload by turning torque. A thicker shim raises it.",
+      "Helical final drive gears need no depth or pattern setting, unlike hypoid gears."
+     ]
+    },
+    {
+     "title": "Sensors, fluid and leaks",
+     "points": [
+      "Hall-effect speed sensors need power, ground and a moving target to make a signal.",
+      "Fluid may be ATF, light gear oil or a special fluid. Check the specification.",
+      "Level is usually checked at a plug on a level vehicle.",
+      "A seal that fails again and again often has a worn bearing, bushing or shaft journal behind it.",
+      "Backup lamps always on or never on: check the switch and its adjustment."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Hard to select one shift gate",
+     "cause": "Shift cable adjustment or bushing. Test at the transaxle levers by hand."
+    },
+    {
+     "symptom": "Noise only in turns",
+     "cause": "Differential spider gears or side gears. Rule out the outer CV joints and wheel bearings."
+    },
+    {
+     "symptom": "Noise only in reverse",
+     "cause": "Reverse idler gear or bushing. Straight-cut reverse gears have some normal whine."
+    },
+    {
+     "symptom": "Steering wheel off center after transaxle work",
+     "cause": "Subframe out of position. Check the alignment marks."
+    },
+    {
+     "symptom": "Half-shaft seal leaks again",
+     "cause": "Worn support bearing or bushing, scored shaft or plugged vent. Check the shaft for radial play."
+    },
+    {
+     "symptom": "Clash only on one upshift",
+     "cause": "Blocking ring of the gear being selected."
+    }
+   ],
+   "traps": [
+    "Taking a transaxle apart for a shift complaint before checking the cables.",
+    "Thinking that spider gears turn all the time. On a straight road they turn with the case as one unit.",
+    "Choosing a thicker shim when turning torque is already too high."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers vibration, clunks and clicks from driveshafts, half-shafts, joints, center supports and wheel bearings. Note when the symptom happens: on launch, in turns, under load or at a steady road speed.",
+   "topics": [
+    {
+     "title": "CV joints and half-shafts",
+     "points": [
+      "Clicking in tight turns: worn outer joint.",
+      "Shudder under straight-ahead acceleration: worn inner (plunge) joint.",
+      "A torn boot with a quiet joint can often be cleaned, greased and fitted with a new boot if the grease is not contaminated.",
+      "Tighten the axle nut to specification before the vehicle weight is put on the hub, where the manual says so.",
+      "Clunk when changing between drive and coast can come from inner joint wear."
+     ]
+    },
+    {
+     "title": "U-joints and phasing",
+     "points": [
+      "A squeak that rises with road speed, or a clunk when changing from drive to reverse, suggests a dry or worn U-joint.",
+      "A U-joint at an angle changes speed twice per shaft turn. The second joint cancels this only if phased correctly with equal angles.",
+      "Mark the yokes and flanges before removal.",
+      "U-joints need a small working angle, at least about 0.5 degree, so the needles roll.",
+      "Brinelled (grooved) trunnions mean that the joint must be replaced."
+     ]
+    },
+    {
+     "title": "Angles, runout and balance",
+     "points": [
+      "Working angle is the difference between the slopes of the two connected parts.",
+      "Front and rear working angles should normally be within about 1 degree and under about 3 degrees.",
+      "Measure runout with a dial indicator near the front, center and rear of the tube.",
+      "Vibration once per shaft turn suggests imbalance or runout. Twice per turn suggests angles, phasing or a bad U-joint.",
+      "Check for missing weights, dents and undercoating before balancing."
+     ]
+    },
+    {
+     "title": "Wheel bearings and center supports",
+     "points": [
+      "A growl that gets louder when steering left usually comes from the right side, and the reverse.",
+      "Never use an impact wrench to seat a hub bearing, and never let the vehicle roll on an untightened hub.",
+      "A torn center support mount causes shudder on take-off.",
+      "A sealed hub assembly is replaced as a unit. Some include a wheel speed sensor or encoder ring."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Click in tight turns",
+     "cause": "Outer CV joint. Look for a torn boot and test in circles both ways."
+    },
+    {
+     "symptom": "Shudder on acceleration, front-wheel drive",
+     "cause": "Inner CV joint. Check for play and worn roller tracks."
+    },
+    {
+     "symptom": "Shudder on take-off, two-piece shaft",
+     "cause": "Center support bearing mount or wrong working angles."
+    },
+    {
+     "symptom": "Vibration at 55 to 65 mph, same in neutral",
+     "cause": "Driveshaft balance or runout, or tires. Measure runout and look for a missing weight."
+    },
+    {
+     "symptom": "Clunk from drive to reverse",
+     "cause": "U-joint, slip splines or differential lash. Check each with the wheels held."
+    },
+    {
+     "symptom": "Growl that changes in curves",
+     "cause": "Wheel bearing on the loaded side. Confirm on a lift with a listening device."
+    }
+   ],
+   "traps": [
+    "Mixing up inner and outer CV joint symptoms.",
+    "Choosing the bearing on the side you steer toward. Weight moves to the outside of the turn.",
+    "Calling a vibration driveline balance before checking tires and wheels."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "This area covers ring and pinion setup, differential cases, limited slip units, axle shafts, bearings and seals. Know the setup order: pinion depth, pinion preload, backlash with side bearing preload, then the contact pattern.",
+   "topics": [
+    {
+     "title": "Ring and pinion noise",
+     "points": [
+      "Drive noise, coast noise or float noise that changes with the throttle points to the gears or pinion bearings.",
+      "Pinion bearings turn several times faster than the axle shafts, so their noise is higher in pitch.",
+      "Noise that changes in curves points to axle or wheel bearings.",
+      "Test on different road surfaces to rule out tire noise.",
+      "Noise only in turns points to the spider gears, side gears or limited slip clutches."
+     ]
+    },
+    {
+     "title": "Setup order and adjustments",
+     "points": [
+      "Set pinion depth first with a shim. Then set pinion bearing preload by turning torque.",
+      "A crush sleeve cannot be reused if it has been over-crushed. Fit a new one.",
+      "Backlash is changed by moving the ring gear. Toward the pinion reduces it, away increases it.",
+      "Move shims or threaded adjusters by equal amounts on both sides to keep side bearing preload.",
+      "Check backlash at several places around the gear. Uneven readings mean runout.",
+      "Ring and pinion gears are replaced as a matched set."
+     ]
+    },
+    {
+     "title": "Contact patterns",
+     "points": [
+      "Heel is the outer, larger end of the tooth. Toe is the inner, smaller end.",
+      "Contact at the root on both sides: the pinion is too deep. Move it away from the ring gear.",
+      "Contact at the top (face) on both sides: the pinion is too shallow. Move it toward the ring gear.",
+      "Pinion depth moves the pattern mainly between root and top. Backlash moves it mainly between toe and heel.",
+      "Always recheck backlash after a depth change."
+     ]
+    },
+    {
+     "title": "Limited slip, axles and seals",
+     "points": [
+      "Chatter in slow turns: wrong oil or missing friction modifier. Change the oil before taking the unit apart.",
+      "Do not run the engine in gear with one wheel off the ground on a limited slip axle.",
+      "C-clip axle shafts are held at the differential. Take out the pinion shaft to reach the clips.",
+      "Other axle shafts are held by a retainer plate at the housing end.",
+      "A plugged vent causes leaks at all seals. A worn bearing causes a repeated leak at one seal.",
+      "Mark the pinion nut and measure turning torque before replacing a pinion seal."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Howl that changes with throttle",
+     "cause": "Ring and pinion wear or wrong setup. Check backlash and pattern."
+    },
+    {
+     "symptom": "Chatter in slow turns",
+     "cause": "Limited slip clutches with the wrong oil. Refill with the specified oil and modifier."
+    },
+    {
+     "symptom": "Clunk with normal backlash",
+     "cause": "Worn spider gears, side gears or pinion shaft. Inspect the case."
+    },
+    {
+     "symptom": "Backlash changes around the ring gear",
+     "cause": "Ring gear or case runout. Clean the mounting faces and measure the case flange."
+    },
+    {
+     "symptom": "Gear oil on one rear brake",
+     "cause": "Axle seal, often with a worn bearing or scored shaft. Check the vent and the oil level."
+    },
+    {
+     "symptom": "Pinion seal leaks again",
+     "cause": "Grooved flange, loose pinion bearings or plugged vent. Check the flange surface and play."
+    }
+   ],
+   "traps": [
+    "Backing off a pinion nut to lower preload on a crush sleeve axle. A new sleeve is needed.",
+    "Changing backlash to fix a root or top pattern. Correct the pinion depth first.",
+    "Taking a limited slip unit apart for chatter before trying the correct oil."
+   ]
+  },
+  {
+   "area": "F",
+   "summary": "This area tests part-time, full-time and on-demand systems: transfer cases, couplings, axle disconnects, electronic controls and tire matching. First decide whether the behavior is normal for that system. Then find out whether torque stops at the transfer case, the driveshaft, the disconnect or the axle.",
+   "topics": [
+    {
+     "title": "System types",
+     "points": [
+      "Part-time: front and rear shafts are locked together in 4H. For loose or slippery surfaces only.",
+      "Full-time: a center differential or coupling allows a speed difference, so it can be used on dry roads.",
+      "On-demand: an electronic clutch or coupling sends torque when slip is detected or predicted.",
+      "Binding in tight turns on dry roads is normal for part-time 4H and a fault for full-time systems.",
+      "A seized viscous coupling causes binding. One that has lost its fluid stops sending torque."
+     ]
+    },
+    {
+     "title": "Transfer case service",
+     "points": [
+      "A stretched chain snaps or jumps under load in four-wheel drive.",
+      "Use the specified fluid. Transfer cases may use ATF, gear oil or a special clutch fluid.",
+      "Fluid that moves from the transmission into the transfer case means a leaking seal between them.",
+      "Check the vent, or its hose, for plugs and water entry.",
+      "Mark the driveshafts and support the case with a jack when removing it.",
+      "Some on-demand units need the fluid life or clutch wear value reset after service."
+     ]
+    },
+    {
+     "title": "Engagement and controls",
+     "points": [
+      "Electronic shift into 4LO normally needs the vehicle stopped or almost stopped, with the transmission in Neutral.",
+      "The encoder tells the module where the shift motor is. A wrong signal can stop the shift.",
+      "Set the motor and shift shaft to the same position, then do the relearn if one is specified.",
+      "Vacuum disconnects and hubs need good vacuum. Check the lines, check valve and diaphragm.",
+      "If the front driveshaft turns but the wheels do not drive, the fault is after the transfer case.",
+      "Compare commanded duty, coil current and actual torque transfer to tell electrical from mechanical faults."
+     ]
+    },
+    {
+     "title": "Tires, axles and steering",
+     "points": [
+      "All tires should match in size, type, pressure and tread depth. Circumference is what counts.",
+      "Mismatched tires load the center unit and overheat it. They can also set speed-related DTCs.",
+      "A dry front axle U-joint can make the steering bind or return poorly.",
+      "A vibration only in 4WD points to the front driveshaft, its joints or the front axle.",
+      "Set towing and lift procedures by the manual, since some systems are damaged when only two wheels turn."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Binds in turns on dry pavement, part-time, 4H",
+     "cause": "Normal. Explain use to the customer and shift to 2H."
+    },
+    {
+     "symptom": "Binds in turns, full-time AWD",
+     "cause": "Mismatched tires, a seized coupling or a clutch stuck on. Measure tire circumference first."
+    },
+    {
+     "symptom": "Snap or ratchet noise in 4WD under load",
+     "cause": "Stretched transfer case chain. Check chain slack."
+    },
+    {
+     "symptom": "4WD lamp on but no front drive",
+     "cause": "Axle disconnect or hubs not engaged. See whether the front driveshaft turns."
+    },
+    {
+     "symptom": "Transmission low, transfer case overfull",
+     "cause": "Leaking seal between the two units."
+    },
+    {
+     "symptom": "Vibration only in 4WD",
+     "cause": "Front driveshaft U-joint, CV joint, phasing or balance."
+    },
+    {
+     "symptom": "Will not shift to 4LO, no DTCs",
+     "cause": "Conditions not met. Check speed, Neutral and brake or clutch signals on the scan tool."
+    }
+   ],
+   "traps": [
+    "Calling normal part-time binding a transfer case failure.",
+    "Checking only the size printed on the tire. Wear and brand change circumference as well.",
+    "Taking the transfer case apart when its output turns correctly. Look at the disconnect and hubs."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Flywheel face runout",
+   "value": "Typical maximum: about 0.005 to 0.010 in.; follow the maker"
+  },
+  {
+   "item": "Crankshaft end play",
+   "value": "Typical: 0.002 to 0.010 in."
+  },
+  {
+   "item": "Mechanical clutch pedal free play",
+   "value": "Typical: 1/2 to 1 in."
+  },
+  {
+   "item": "Blocking ring to gear clearance",
+   "value": "Typical minimum: about 0.020 in.; varies by maker"
+  },
+  {
+   "item": "Driveshaft runout",
+   "value": "Typical maximum: 0.010 in. at the ends and 0.015 to 0.030 in. at the center"
+  },
+  {
+   "item": "U-joint working angle",
+   "value": "Typical: at least 0.5 degree and no more than about 3 degrees"
+  },
+  {
+   "item": "Difference between front and rear working angles",
+   "value": "Typical maximum: 1 degree"
+  },
+  {
+   "item": "Ring and pinion backlash",
+   "value": "Typical: 0.005 to 0.010 in."
+  },
+  {
+   "item": "Ring gear backface runout",
+   "value": "Typical maximum: 0.002 to 0.004 in."
+  },
+  {
+   "item": "Pinion turning torque, new bearings",
+   "value": "Typical: 15 to 30 lb-in; used bearings are set lower"
+  },
+  {
+   "item": "Pinion turning torque, used bearings",
+   "value": "Typical: 8 to 15 lb-in"
+  },
+  {
+   "item": "Rear axle flange runout",
+   "value": "Typical maximum: 0.002 to 0.008 in.; follow the maker"
+  },
+  {
+   "item": "AWD tire tread depth difference",
+   "value": "Typical maximum: 2/32 to 3/32 in.; follow the maker"
+  },
+  {
+   "item": "Gear ratio",
+   "value": "Driven gear teeth divided by drive gear teeth"
+  },
+  {
+   "item": "Final drive ratio example",
+   "value": "41-tooth ring and 11-tooth pinion = 3.73 to 1"
+  },
+  {
+   "item": "Standard fill level",
+   "value": "Even with, or just below, the bottom of the fill hole on a level vehicle"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Noise starts with light clutch pedal pressure?",
+   "back": "Release bearing."
+  },
+  {
+   "area": "A",
+   "front": "What does lack of clutch free play cause?",
+   "back": "A slipping clutch and early release bearing wear."
+  },
+  {
+   "area": "A",
+   "front": "Pedal sinks with no outside leak?",
+   "back": "Internal leak in the clutch master cylinder."
+  },
+  {
+   "area": "A",
+   "front": "How do you tighten pressure plate bolts?",
+   "back": "A little at a time in a cross pattern, then to specification."
+  },
+  {
+   "area": "A",
+   "front": "What do you check on a dual-mass flywheel?",
+   "back": "Rotational free play, rocking, grease leaks and surface cracks, against the maker's limits."
+  },
+  {
+   "area": "B",
+   "front": "Growl in neutral that stops when the pedal is pressed?",
+   "back": "Input shaft or countershaft bearing."
+  },
+  {
+   "area": "B",
+   "front": "Clash in all gears compared with clash in one gear?",
+   "back": "All gears: clutch drag. One gear: worn blocking ring for that gear."
+  },
+  {
+   "area": "B",
+   "front": "What stops two gears from engaging at once?",
+   "back": "The interlock."
+  },
+  {
+   "area": "B",
+   "front": "What holds a shift rail in its selected position?",
+   "back": "The detent ball and spring."
+  },
+  {
+   "area": "B",
+   "front": "Small blocking ring clearance means what?",
+   "back": "The ring is worn and must be replaced."
+  },
+  {
+   "area": "C",
+   "front": "First check for a hard-shifting transaxle with cables?",
+   "back": "Disconnect the cables and move the levers on the transaxle by hand."
+  },
+  {
+   "area": "C",
+   "front": "When do spider gears turn on their shaft?",
+   "back": "Only when the two drive wheels turn at different speeds."
+  },
+  {
+   "area": "C",
+   "front": "Clash on the 3-4 upshift only?",
+   "back": "Worn 4th gear blocking ring."
+  },
+  {
+   "area": "C",
+   "front": "Turning torque of tapered bearings too high. What do you change?",
+   "back": "Fit a thinner preload shim."
+  },
+  {
+   "area": "D",
+   "front": "Click in turns compared with shudder on acceleration?",
+   "back": "Click: outer CV joint. Shudder: inner CV joint."
+  },
+  {
+   "area": "D",
+   "front": "Growl louder when steering left?",
+   "back": "Right wheel bearing, since it carries more load."
+  },
+  {
+   "area": "D",
+   "front": "What is a U-joint working angle?",
+   "back": "The difference in slope between the two parts that the joint connects."
+  },
+  {
+   "area": "D",
+   "front": "Why must driveshaft yokes be in phase?",
+   "back": "So that the speed changes of one U-joint cancel those of the other."
+  },
+  {
+   "area": "E",
+   "front": "Pattern at the root on both sides of the teeth?",
+   "back": "Pinion too deep. Move it away from the ring gear centerline."
+  },
+  {
+   "area": "E",
+   "front": "How do you reduce ring and pinion backlash?",
+   "back": "Move the ring gear toward the pinion and keep side bearing preload the same."
+  },
+  {
+   "area": "E",
+   "front": "Crush sleeve over-tightened. What now?",
+   "back": "Fit a new crush sleeve and start again."
+  },
+  {
+   "area": "E",
+   "front": "Limited slip chatter after an oil change?",
+   "back": "Missing friction modifier or wrong oil."
+  },
+  {
+   "area": "E",
+   "front": "What do you record before removing a pinion nut to change the seal?",
+   "back": "Nut and flange position, and pinion turning torque."
+  },
+  {
+   "area": "F",
+   "front": "Why does part-time 4H bind on dry pavement?",
+   "back": "There is no center differential, so the front and rear shafts cannot turn at different speeds."
+  },
+  {
+   "area": "F",
+   "front": "Seized viscous coupling compared with one that lost its fluid?",
+   "back": "Seized: binds in turns. No fluid: no torque to the other axle."
+  },
+  {
+   "area": "F",
+   "front": "Front driveshaft turns in 4H but the front wheels do not drive?",
+   "back": "Check the front axle disconnect or locking hubs."
+  },
+  {
+   "area": "F",
+   "front": "Why match tire circumference on AWD?",
+   "back": "A mismatch makes the center unit slip all the time and overheat."
+  },
+  {
+   "area": "F",
+   "front": "What is usually needed for an electronic shift into 4LO?",
+   "back": "Vehicle stopped or nearly stopped, with the transmission in Neutral."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a3-001",
+   "area": "A",
+   "q": "Engine rpm rises but road speed does not when a vehicle with a mechanical clutch linkage is accelerated hard in top gear. Technician A says that engine oil on the clutch disc could be the cause. Technician B says that no free play at the clutch pedal could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Oil on the lining lowers friction. With no free play the release bearing stays pressed on the diaphragm fingers and takes away clamp load. Both make the clutch slip."
+  },
+  {
+   "id": "a3-002",
+   "area": "A",
+   "q": "A chirping noise starts when the clutch pedal is pressed lightly, just enough to take up the free play. It stops when the pedal is released. The transmission is in neutral with the engine running. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn release bearing",
+    "A worn pilot bearing",
+    "A worn input shaft bearing",
+    "A worn countershaft bearing"
+   ],
+   "answer": 0,
+   "why": "Light pedal pressure loads the release bearing against the turning fingers, so the noise starts there. The pilot bearing has no speed difference until the clutch releases, and input shaft bearing noise is heard with the pedal up."
+  },
+  {
+   "id": "a3-003",
+   "area": "A",
+   "q": "A hydraulic clutch pedal slowly sinks to the floor while it is held down, and the gears then begin to clash. The fluid level does not drop and there are no outside leaks. Which of these is the MOST likely cause?",
+   "choices": [
+    "A slave cylinder with a fluid leak at its boot",
+    "A clutch disc with lining worn near the rivets",
+    "A master cylinder that leaks past its inner seal",
+    "A pressure plate with weak diaphragm springs"
+   ],
+   "answer": 2,
+   "why": "Fluid that bypasses the master cylinder piston seal returns to the reservoir, so the pedal sinks with no loss of fluid. A slave cylinder leak would lower the fluid level and leave fluid outside."
+  },
+  {
+   "id": "a3-004",
+   "area": "A",
+   "q": "A vehicle with a dual-mass flywheel needs a new clutch. Technician A says that the flywheel should be checked for grease leaks and for rotational free play beyond the specification. Technician B says that the flywheel should be taken apart and both masses resurfaced each time the clutch is replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A dual-mass flywheel has internal springs and grease. Excess free play, rocking or lost grease means replacement. It is not a part that is taken apart and machined as routine; follow the maker on whether the face may be touched at all."
+  },
+  {
+   "id": "a3-005",
+   "area": "A",
+   "q": "A new clutch disc and pressure plate are being installed. Technician A says that the side of the disc marked FLYWHEEL SIDE should face the transmission. Technician B says that each pressure plate bolt should be tightened fully before moving on to the next. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The marked side faces the flywheel; a reversed disc can hit the flywheel bolts and fail to release. Pressure plate bolts are tightened a little at a time in a cross pattern so the cover does not bend."
+  },
+  {
+   "id": "a3-006",
+   "area": "A",
+   "q": "A clutch pedal pulsates quickly under light foot pressure with the engine running and the transmission in neutral. Which of these is the MOST likely cause?",
+   "choices": [
+    "Oil on the clutch disc lining",
+    "Uneven diaphragm finger height",
+    "Air in the hydraulic system",
+    "A worn pilot bearing bore"
+   ],
+   "answer": 1,
+   "why": "As the release bearing rides on fingers of uneven height it moves back and forth once or more per turn, and the pedal feels it. Oil causes chatter or slipping, and air causes a spongy pedal."
+  },
+  {
+   "id": "a3-007",
+   "area": "A",
+   "q": "After a clutch replacement, the gears clash going into reverse and 1st gear is hard to select at a stop. Slave cylinder pushrod travel is 0.35 in. The specification is 0.50 in. minimum. Which of these is the MOST likely cause?",
+   "choices": [
+    "Oil on the new clutch disc lining",
+    "A weak pressure plate diaphragm spring",
+    "Synchronizer rings worn past the limit",
+    "Air trapped in the hydraulic system"
+   ],
+   "answer": 3,
+   "why": "Air compresses, so some pedal travel is lost and the slave does not move far enough to release the clutch. The low travel reading rules out a transmission fault as the first suspect. Oil or a weak spring causes slip, not poor release."
+  },
+  {
+   "id": "a3-008",
+   "area": "B",
+   "q": "A transmission jumps out of 3rd gear when the driver lifts off the throttle. Technician A says that a worn 3rd gear blocking ring could be the cause. Technician B says that a bent or worn 3-4 shift fork could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A worn or bent fork does not push the sleeve fully over the gear clutching teeth, so the sleeve walks off when the load reverses. A worn blocking ring causes clash during the shift but does not hold the gear in."
+  },
+  {
+   "id": "a3-009",
+   "area": "B",
+   "q": "A transmission became hard to shift when cold right after a fluid change. The manufacturer specifies a light manual transmission fluid, but SAE 80W-90 GL-5 gear oil was used. Technician A says that the thicker oil could be the cause. Technician B says that GL-5 gear oil is the best choice for any transmission with brass synchronizer rings. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Thick cold oil keeps the blocking rings from wiping through to the gear cone, so shifts are slow and stiff. Some GL-5 additives also attack brass and alter friction, so use only the specified fluid."
+  },
+  {
+   "id": "a3-010",
+   "area": "B",
+   "q": "The clearance between a blocking ring and the clutching teeth of its gear is less than the minimum specification, with the ring pressed onto the cone. Technician A says that the gears could clash when this gear is selected. Technician B says that the blocking ring should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Clearance shrinks as the inside of the ring wears and it sits farther down the cone. The ring can bottom out before it grips, so the gear speed is not matched and the gears clash. The repair is a new ring."
+  },
+  {
+   "id": "a3-011",
+   "area": "B",
+   "q": "A three-rail transmission has locked up with two gears engaged at the same time. Technician A says that a worn blocking ring could be the cause. Technician B says that a worn pilot bearing could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The interlock pins or plates stop two shift rails from moving at once, so a missing or worn interlock is the cause. Blocking rings affect speed matching, and the pilot bearing only supports the input shaft."
+  },
+  {
+   "id": "a3-012",
+   "area": "B",
+   "q": "A rear-wheel drive transmission growls with the engine idling in neutral and the clutch pedal up. The noise stops when the pedal is pressed. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn input shaft bearing",
+    "A worn clutch release bearing",
+    "A worn clutch pilot bearing",
+    "A worn extension housing bushing"
+   ],
+   "answer": 0,
+   "why": "With the pedal up in neutral the input shaft turns; pressing the pedal stops it, and the noise stops with it. The release bearing would make noise when loaded by the pedal, not when unloaded."
+  },
+  {
+   "id": "a3-013",
+   "area": "B",
+   "q": "Countershaft end play is 0.012 in. with a 0.060 in. shim fitted. The specification is 0.002 to 0.006 in. Which shim should be fitted?",
+   "choices": [
+    "0.052 in.",
+    "0.064 in.",
+    "0.068 in.",
+    "0.072 in."
+   ],
+   "answer": 2,
+   "why": "A thicker shim reduces end play by the amount added. 0.068 adds 0.008 and leaves 0.004 in. A 0.064 shim leaves 0.008 in. (too loose), and 0.072 leaves no end play."
+  },
+  {
+   "id": "a3-014",
+   "area": "B",
+   "q": "The front and rear seals of a transmission both leak a short time after being replaced. The fluid type and level are correct, and the shafts and bushings are in good condition. What should be checked NEXT?",
+   "choices": [
+    "The shift rail detents",
+    "The transmission vent",
+    "The countershaft end play",
+    "The backup lamp switch"
+   ],
+   "answer": 1,
+   "why": "Fluid heats and expands in use. If the vent is plugged, pressure builds up and pushes fluid past good seals. The other items do not affect case pressure."
+  },
+  {
+   "id": "a3-015",
+   "area": "B",
+   "q": "Gear oil is found in the bottom of the bell housing of a rear-wheel drive vehicle. The engine oil level is steady and the clutch uses a cable. Which of these is the MOST likely cause?",
+   "choices": [
+    "A leaking rear crankshaft seal",
+    "A leaking extension housing seal",
+    "A leaking rear valve cover gasket",
+    "A leaking front bearing retainer seal"
+   ],
+   "answer": 3,
+   "why": "The input shaft seal in the front bearing retainer keeps transmission oil out of the bell housing. The crankshaft seal and valve cover would leak engine oil, and the extension housing is at the other end."
+  },
+  {
+   "id": "a3-016",
+   "area": "B",
+   "q": "During installation, a technician let a transmission hang by its input shaft in the clutch disc while looking for a bolt. Which of these problems is MOST likely to follow?",
+   "choices": [
+    "A clutch that does not fully release",
+    "A whine only in direct drive",
+    "A transmission that jumps out of 2nd",
+    "A clutch pedal with extra free play"
+   ],
+   "answer": 0,
+   "why": "The weight of the transmission bends the disc at the hub. A bent disc keeps touching the flywheel or pressure plate with the pedal down, so the clutch drags. Support the unit with a jack and use guide studs."
+  },
+  {
+   "id": "a3-017",
+   "area": "C",
+   "q": "A front-wheel drive car with a cable-shifted manual transaxle is hard to get into 1st and 2nd. The gears engage easily when the levers on the transaxle are moved by hand. Technician A says that a shift cable that is out of adjustment could be the cause. Technician B says that worn 1-2 synchronizer rings could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Easy engagement at the transaxle levers shows that the inside of the unit is working, so the fault is in the cables, bushings or shifter. Worn rings would still be felt at the transaxle and mainly cause clash."
+  },
+  {
+   "id": "a3-018",
+   "area": "C",
+   "q": "A manual transaxle makes a clunking, grinding noise in turns. It is quiet when driven straight ahead. Technician A says that a chipped 3rd speed gear could be the cause. Technician B says that worn differential pinion (spider) gears could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Spider gears turn on their shaft only when the two wheels run at different speeds, as in a turn. A chipped 3rd gear makes noise in 3rd, whether straight or turning."
+  },
+  {
+   "id": "a3-019",
+   "area": "C",
+   "q": "Tapered roller bearing preload is being set on the differential of a transaxle. The preload shim sits behind one bearing cup. Technician A says that preload can be checked by measuring the torque needed to keep the differential turning. Technician B says that a thinner shim should be used if the turning torque is above specification. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Turning torque is a direct check of bearing preload. Too much torque means too much preload, and a thinner shim moves the cup away from the bearing to reduce it."
+  },
+  {
+   "id": "a3-020",
+   "area": "C",
+   "q": "Both half-shafts are removed from a transaxle for a clutch job. The service manual says to insert plugs in the differential side gears. What is the main reason?",
+   "choices": [
+    "The final drive gear backlash could change its setting",
+    "The differential bearings could lose their shim preload",
+    "The side gears could move out of line with the bores",
+    "The synchronizer sleeves could slide off their hubs"
+   ],
+   "answer": 2,
+   "why": "In some transaxles only the half-shafts hold the side gears in place. If they roll out of line, the shafts cannot be refitted without taking the unit apart. Plugs also keep fluid in, but do not affect preload or backlash."
+  },
+  {
+   "id": "a3-021",
+   "area": "C",
+   "q": "A car pulls to one side and its steering wheel is off center after a transaxle replacement. Neither was present before. The front subframe was lowered during the job. Which of these is the MOST likely cause?",
+   "choices": [
+    "A differential that was overfilled with fluid",
+    "A subframe that was not aligned when refitted",
+    "A shift cable that was fitted in the wrong clip",
+    "An input shaft that was fitted without grease"
+   ],
+   "answer": 1,
+   "why": "The subframe locates the lower control arms and often the steering gear. Refitting it out of position changes wheel alignment. Mark its position before removal, use the alignment pins or holes, then check alignment."
+  },
+  {
+   "id": "a3-022",
+   "area": "C",
+   "q": "A 3-wire Hall-effect vehicle speed sensor on a transaxle gives no speed reading. At the plugged-in sensor, supply voltage and ground are good. The signal wire is fed 5 volts by the module, and it stays at 5 volts while the drive wheels are turned by hand. Which of these is the MOST likely cause?",
+   "choices": [
+    "A break in the signal wire at the module",
+    "A signal wire that is shorted to ground",
+    "A blown fuse in the sensor supply circuit",
+    "A sensor that does not switch the signal"
+   ],
+   "answer": 3,
+   "why": "The module feeds 5 volts through a complete wire, and the sensor should pull it low as each tooth passes. Power and ground are good, so the sensor is not switching; also check its gap and target wheel. A break or a grounded wire would remove the 5 volts."
+  },
+  {
+   "id": "a3-023",
+   "area": "C",
+   "q": "A transaxle clashes only on the 3-4 upshift. The 4-3 downshift and all other shifts are smooth, and the clutch releases fully. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn 4th gear blocking ring",
+    "A worn 3rd gear blocking ring",
+    "A worn 3-4 shift fork groove",
+    "A worn input shaft end bearing"
+   ],
+   "answer": 0,
+   "why": "The ring for the gear being selected does the speed matching, so a clash going into 4th points to the 4th gear ring. A worn 3rd gear ring would clash going into 3rd."
+  },
+  {
+   "id": "a3-024",
+   "area": "C",
+   "q": "A manual transaxle makes a loud growl in reverse only. It is quiet in neutral and in all forward gears. Reverse uses a sliding idler gear. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn output shaft end bearing",
+    "A worn differential side bearing",
+    "A worn reverse idler gear bushing",
+    "A chipped final drive ring gear"
+   ],
+   "answer": 2,
+   "why": "The reverse idler carries load only in reverse. The output shaft bearing, differential bearing and ring gear are loaded in the forward gears too, so they would be heard there."
+  },
+  {
+   "id": "a3-025",
+   "area": "C",
+   "q": "The right half-shaft seal of a transaxle has been replaced twice and still leaks. The shaft seal surface is smooth and the vent is open. With the shaft installed, its inner end can be moved up and down much more than the left one. Which of these is the MOST likely cause?",
+   "choices": [
+    "Wear in the right outer constant velocity joint",
+    "Wear in the right differential support bearing",
+    "Too little end play in the transaxle input shaft",
+    "Too little gear oil in the differential housing"
+   ],
+   "answer": 1,
+   "why": "Excess radial movement at the inner end means that the differential side is not being supported by its bearing or bushing. The seal lip cannot follow the moving shaft. The outer joint is at the wheel and does not locate the inner end."
+  },
+  {
+   "id": "a3-026",
+   "area": "D",
+   "q": "A front-wheel drive car clicks from the left front on tight turns and shudders on straight-ahead acceleration. Technician A says that the clicking on turns is typical of a worn inner CV joint. Technician B says that the shudder on acceleration is typical of a worn outer CV joint. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "They have the joints reversed. Outer joints run at large angles when steered and click in tight turns. Worn inner (plunge) joints shudder under acceleration."
+  },
+  {
+   "id": "a3-027",
+   "area": "D",
+   "q": "A rear-wheel drive pickup has a vibration at 60 mph that stays when the transmission is shifted to neutral at that speed. The tires are balanced. Technician A says that a lost balance weight on the driveshaft could be the cause. Technician B says that undercoating sprayed on the driveshaft could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The vibration follows road speed rather than engine speed or load, which suits driveshaft imbalance. A lost weight or added material such as undercoating both upset balance."
+  },
+  {
+   "id": "a3-028",
+   "area": "D",
+   "q": "The slip joint of a one-piece driveshaft was pulled apart to change a U-joint. The vehicle now vibrates at most road speeds. The shaft is straight and the new joint moves freely. Which of these is the MOST likely cause?",
+   "choices": [
+    "A slip joint with too much grease",
+    "A worn rear axle shaft bearing",
+    "A pinion seal that was not replaced",
+    "Yokes that are out of phase"
+   ],
+   "answer": 3,
+   "why": "A U-joint at an angle speeds up and slows down twice per turn. The two joints cancel only when their yokes are in line as designed. Mark slip joints before separating them."
+  },
+  {
+   "id": "a3-029",
+   "area": "D",
+   "q": "Driveline slopes are measured on a one-piece driveshaft. All slope down toward the rear: transmission 4.0 degrees, driveshaft 6.5 degrees, axle pinion 1.0 degree. What change will make the two U-joint working angles equal?",
+   "choices": [
+    "Tilt the front of the pinion up 3 degrees",
+    "Tilt the front of the pinion down 3 degrees",
+    "Lower the rear of the transmission 3 degrees",
+    "Tilt the front of the pinion up 1 degree"
+   ],
+   "answer": 0,
+   "why": "The front joint angle is 6.5 - 4.0 = 2.5 degrees and the rear is 6.5 - 1.0 = 5.5 degrees. Raising the pinion nose 3 degrees makes its slope 4.0, parallel to the transmission, so both joints work at 2.5 degrees."
+  },
+  {
+   "id": "a3-030",
+   "area": "D",
+   "q": "A front-wheel drive car has a growl that follows road speed. It gets louder when the car is steered left and fades when it is steered right. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn left front wheel bearing",
+    "A worn right outer CV joint",
+    "A worn right front wheel bearing",
+    "A worn left inner CV joint"
+   ],
+   "answer": 2,
+   "why": "Steering left moves weight onto the right side and loads the right wheel bearing. CV joints click or shudder rather than growl with road speed."
+  },
+  {
+   "id": "a3-031",
+   "area": "D",
+   "q": "A van with a two-piece driveshaft shudders for a moment when pulling away from a stop with a load. It is smooth at all road speeds. The clutch is in good condition. Which of these is the MOST likely cause?",
+   "choices": [
+    "A driveshaft that has lost a weight",
+    "A torn center support bearing mount",
+    "A bent rear axle shaft flange",
+    "A rear axle bearing that is pitted"
+   ],
+   "answer": 1,
+   "why": "When the rubber in the center support is torn, launch torque moves the shaft and changes the joint angles, causing takeoff shudder. Lost weights, a bent flange or a pitted bearing get worse with road speed."
+  },
+  {
+   "id": "a3-032",
+   "area": "E",
+   "q": "While a drive pinion with a collapsible spacer (crush sleeve) is being set up, the technician tightens the nut too far, and the turning torque is now above specification. Technician A says that a new collapsible spacer must be installed. Technician B says that the nut should be backed off until the turning torque is within specification. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Once crushed, the spacer does not spring back. Backing off the nut leaves the bearings and spacer without proper clamp load, and the nut can loosen. Start again with a new spacer."
+  },
+  {
+   "id": "a3-033",
+   "area": "E",
+   "q": "Ring gear backlash is 0.014 in. on an axle with threaded side bearing adjusters. The specification is 0.006 to 0.010 in. Technician A says that the ring gear should be moved away from the pinion. Technician B says that one adjuster should be loosened and the other tightened by the same amount so that the bearing preload stays the same. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Backlash is too large, so the ring gear must move toward the pinion. Turning the two adjusters by equal amounts moves the differential sideways without changing side bearing preload."
+  },
+  {
+   "id": "a3-034",
+   "area": "E",
+   "q": "A clutch-type limited slip differential chatters in slow, tight turns. The chatter began right after an axle oil change. Technician A says that the drive pinion bearing preload should be adjusted first. Technician B says that the ring and pinion gears should be replaced first. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The likely cause is oil without the needed friction modifier. Refill with the specified oil and additive, then drive in slow circles to work it into the plates. Gear setup does not cause chatter in turns."
+  },
+  {
+   "id": "a3-035",
+   "area": "E",
+   "q": "Runout on the back face of a ring gear is 0.008 in. The specification is 0.003 in. maximum. Technician A says that dirt between the ring gear and the differential case could be the cause. Technician B says that a distorted differential case flange could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Either will hold the ring gear out of true. Remove the gear, clean both faces and measure the case flange runout to tell which is at fault."
+  },
+  {
+   "id": "a3-036",
+   "area": "E",
+   "q": "A rear axle contact pattern shows heavy contact low on the teeth, near the root, on both the drive and coast sides. Backlash is correct. The pinion depth shim sits between the pinion head and the rear bearing. What should be done?",
+   "choices": [
+    "Fit a thicker pinion depth shim",
+    "Fit a thicker pinion preload spacer",
+    "Fit new side bearings and reset preload",
+    "Fit a thinner pinion depth shim"
+   ],
+   "answer": 3,
+   "why": "Contact at the root (flank) on both sides means the pinion is too deep in the ring gear. With this shim position a thinner shim moves the pinion away from the ring gear centerline. Reset backlash and check the pattern again."
+  },
+  {
+   "id": "a3-037",
+   "area": "E",
+   "q": "A rear axle howls at 45 to 55 mph. The tone changes between acceleration, cruise and coast, but does not change in turns or on different road surfaces. Which of these is the MOST likely cause?",
+   "choices": [
+    "Worn ring and pinion gears",
+    "A worn rear axle shaft bearing",
+    "Unevenly worn rear tires",
+    "Worn differential side gears"
+   ],
+   "answer": 0,
+   "why": "Gear noise changes with torque load because contact moves between the drive and coast sides of the teeth. Axle bearing noise changes when cornering, tire noise changes with the road surface, and side gears are heard in turns."
+  },
+  {
+   "id": "a3-038",
+   "area": "E",
+   "q": "A pinion seal is to be replaced on an axle that uses a collapsible spacer. The axle is otherwise in good condition. What should be done BEFORE the pinion nut is removed?",
+   "choices": [
+    "Drain the oil and remove the ring gear",
+    "Loosen both side bearing cap bolts",
+    "Mark the nut and measure the turning torque",
+    "Set the ring gear backlash to zero"
+   ],
+   "answer": 2,
+   "why": "The marks and the turning torque reading let the technician restore the original preload after the seal is fitted, without crushing the spacer further. Ring gear and side bearing settings are not disturbed in this job."
+  },
+  {
+   "id": "a3-039",
+   "area": "E",
+   "q": "An electric locking rear differential does not lock. With the locker commanded on, the axle connector is plugged in and shows 12.4 volts at the feed and a good ground. Current in the circuit is 0 amps. Which of these is the MOST likely cause?",
+   "choices": [
+    "A failed locker dash switch",
+    "An open locker coil winding",
+    "A blown locker circuit fuse",
+    "Locker coil wires shorted together"
+   ],
+   "answer": 1,
+   "why": "Voltage and ground are present at the coil and no current flows, so the coil circuit is open in the axle. A bad switch or a blown fuse would remove the voltage, and a short would give very high current."
+  },
+  {
+   "id": "a3-040",
+   "area": "E",
+   "q": "A rear-wheel drive truck clunks when shifted from drive to reverse. The companion flange can be turned a long way before the rear wheels start to move. Ring gear backlash is 0.007 in., which is within specification, and the U-joints are tight. Which of these is the MOST likely cause?",
+   "choices": [
+    "A drive pinion bearing with too much preload",
+    "A ring gear with runout slightly above its limit",
+    "An axle shaft bearing with slight surface pitting",
+    "A worn differential pinion shaft and spider gears"
+   ],
+   "answer": 3,
+   "why": "With backlash and U-joints proven good, the extra free movement is inside the differential: side gears, spider gears, thrust washers or pinion shaft. Excess preload would reduce free movement."
+  },
+  {
+   "id": "a3-041",
+   "area": "F",
+   "q": "One tire on a full-time all-wheel drive vehicle is damaged. The other three have about half of their tread left. Technician A says that fitting one new full-tread tire could damage the center coupling or differential. Technician B says that one new tire is fine as long as the size on the sidewall matches the other three. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Tread depth changes rolling circumference. A mismatch makes the center coupling or differential work all the time, which overheats it. Keep circumference within the limit given by the manufacturer; shave the tire or replace the set."
+  },
+  {
+   "id": "a3-042",
+   "area": "F",
+   "q": "A truck with a part-time transfer case binds and hops in tight turns on dry pavement, but only in 4H. It drives normally in 2H. Technician A says that this shows that the transfer case has failed internally. Technician B says that this is normal because a part-time transfer case has no center differential. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "In 4H a part-time case locks the front and rear driveshafts together. The front wheels travel farther in a turn, and on dry pavement the tires cannot slip to make up the difference. Use 4H only on loose or slippery surfaces."
+  },
+  {
+   "id": "a3-043",
+   "area": "F",
+   "q": "A chain-drive transfer case makes a loud snapping or ratcheting noise under hard acceleration in 4H and 4L. It is quiet in 2H. Technician A says that a worn rear output shaft bearing could be the cause. Technician B says that a stretched drive chain could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A stretched chain jumps teeth on the sprockets under load, and it carries load only in four-wheel drive. The rear output bearing carries load in 2H too, and it growls rather than snaps."
+  },
+  {
+   "id": "a3-044",
+   "area": "F",
+   "q": "An electric shift (encoder) motor is being replaced on a transfer case. Technician A says that the motor and the shift shaft do not need to be in matching positions when they are assembled. Technician B says that the relearn procedure in the service information can be skipped if the motor bolts line up. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The motor and the shift shaft must be in the same range position, or the module will have the wrong position and the shift can be incomplete. Where the manufacturer specifies a calibration or relearn, it must be done."
+  },
+  {
+   "id": "a3-045",
+   "area": "F",
+   "q": "A truck has a vacuum-operated center axle disconnect in the front axle. In 4H the front driveshaft turns under power, but neither front wheel drives. The hubs are permanently engaged. Which of these is the MOST likely cause?",
+   "choices": [
+    "No vacuum at the axle disconnect actuator",
+    "A stretched chain in the transfer case",
+    "A worn range fork in the transfer case",
+    "A seized front driveshaft slip joint"
+   ],
+   "answer": 0,
+   "why": "The front driveshaft turns, so the transfer case is working. Without vacuum the disconnect collar does not join the axle shaft, and the differential lets the free side spin, so no torque gets to either wheel."
+  },
+  {
+   "id": "a3-046",
+   "area": "F",
+   "q": "An all-wheel drive car uses a viscous coupling between the front and rear axles. It binds and feels as if the brakes are on during tight, low-speed turns on dry pavement. The tires match. Which of these is the MOST likely cause?",
+   "choices": [
+    "A viscous coupling that has lost its fluid",
+    "A rear differential with too much backlash",
+    "A viscous coupling that has seized",
+    "A rear driveshaft that is out of balance"
+   ],
+   "answer": 2,
+   "why": "A seized coupling ties the axles together and does not allow for the speed difference in a turn. If it had lost its fluid it would send no torque to the other axle and would not bind."
+  },
+  {
+   "id": "a3-047",
+   "area": "F",
+   "q": "The ATF level in an automatic transmission drops repeatedly with no outside leak. The attached transfer case also uses ATF and is found overfilled. Which of these is the MOST likely cause?",
+   "choices": [
+    "A leaking transfer case rear output seal",
+    "A leaking transfer case input shaft seal",
+    "A plugged drain hole in the bell housing",
+    "A worn pump bushing in the transfer case"
+   ],
+   "answer": 1,
+   "why": "The seal between the transmission output and the transfer case input keeps the two fluids apart. When it leaks, ATF moves from the transmission into the transfer case. An output seal would leak to the outside."
+  },
+  {
+   "id": "a3-048",
+   "area": "F",
+   "q": "The rear axle of a front-based all-wheel drive vehicle is driven through an electromagnetic clutch coupling. When the front wheels spin, the scan tool shows full command. Coil resistance and current are within specification. The driveshaft turns but no torque reaches the rear wheels. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open coil winding in the coupling",
+    "A wheel speed sensor with no signal",
+    "A failed driver in the control module",
+    "Worn clutch plates in the coupling"
+   ],
+   "answer": 3,
+   "why": "The command, the coil and the current are all good, so the electrical side is working and the fault is mechanical. An open coil or a failed driver would show no current, and a lost wheel speed signal would prevent full command."
+  },
+  {
+   "id": "a3-049",
+   "area": "F",
+   "q": "The steering of a solid-front-axle 4WD truck binds and does not return to center in 2H. With the tie rod disconnected, the left knuckle catches at one point as it is swung by hand. The ball joints are free. Which of these is the MOST likely cause?",
+   "choices": [
+    "A binding U-joint in the left front axle shaft",
+    "A stretched drive chain inside the transfer case",
+    "Front driveshaft yokes that are out of phase",
+    "Too much backlash in the front ring and pinion"
+   ],
+   "answer": 0,
+   "why": "The axle shaft U-joint must bend as the knuckle swings, so a rusted joint makes the steering catch. The other faults are not at the knuckle and would not be felt when swinging it by hand."
+  },
+  {
+   "id": "a3-050",
+   "area": "F",
+   "q": "A driver says an electronic-shift transfer case will not go into 4LO. The shift from 2H to 4H works. No DTCs are set. The driver was moving at 20 mph in Drive when 4LO was selected. Which of these is the MOST likely cause?",
+   "choices": [
+    "The transfer case shift motor has an open winding",
+    "The front axle disconnect is stuck in the 4WD position",
+    "The conditions for a 4LO shift were not met",
+    "The transfer case drive chain has stretched and jumped"
+   ],
+   "answer": 2,
+   "why": "Most electronic transfer cases allow 4LO only when the vehicle is stopped or almost stopped with the transmission in Neutral. The motor works, because 4H engages. Confirm the correct procedure before any repair."
+  }
+ ]
+}

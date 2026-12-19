@@ -1,0 +1,1187 @@
+{
+ "id": "t3",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area covers diagnosis, adjustment and replacement of mechanical, hydraulic and automated clutches, plus the flywheel, pilot bearing and housing. First decide whether the clutch is slipping, dragging, chattering or noisy. Then use measurements (bearing position, yoke clearance, brake squeeze, runout) before condemning parts.",
+   "topics": [
+    {
+     "title": "Pull-type clutch setup",
+     "points": [
+      "Set release bearing-to-clutch brake clearance first; heavy-duty pull-type clutches typically need about 1/2 to 9/16 inch.",
+      "Then set yoke-to-bearing free travel with the linkage, typically 1/8 inch.",
+      "Then check clutch brake squeeze: a 0.010 inch feeler gauge should clamp with the pedal down and come free within about 1 inch of the floor.",
+      "Adjust bearing position inside the clutch, never with the linkage.",
+      "Remove the shipping bolts after the clutch is bolted to the flywheel; a self-adjusting clutch then needs several full pedal strokes to position itself.",
+      "Use the specified high-temperature lithium complex grease on the release bearing and yoke contact points."
+     ]
+    },
+    {
+     "title": "Slip, drag, chatter and noise",
+     "points": [
+      "Slip: engine speed rises without road speed. Check for zero yoke clearance, oil on facings, worn facings and a weak pressure plate.",
+      "Drag: gears clash from a stop. Check for too much free travel, air in hydraulics, a warped or wrong-way disc, or a hung intermediate plate.",
+      "Chatter: oil film, warped or hot-spotted surfaces, or loose engine or transmission mounts.",
+      "Noise with light pedal pressure points to the release bearing.",
+      "Noise only when fully released in gear, with the input shaft stopped, points to the pilot bearing."
+     ]
+    },
+    {
+     "title": "Two-plate clutches and flywheels",
+     "points": [
+      "Pot-type flywheel drive pins must be square to the friction face and have clearance in the intermediate plate slots.",
+      "Anti-rattle springs must be installed in the direction the maker shows.",
+      "Discs are marked for flywheel side and pressure plate side; a reversed disc can stop release.",
+      "Measure flywheel face runout, pilot bore runout, housing bore runout and housing face runout with a dial indicator.",
+      "Mount the indicator base rigidly and keep crankshaft end play taken up in one direction during face readings.",
+      "Match the clutch torque rating to engine torque and vehicle use."
+     ]
+    },
+    {
+     "title": "Hydraulic and automated actuation",
+     "points": [
+      "A spongy pedal that improves with pumping means air in the system.",
+      "A pedal that slowly sinks or drops the fluid level points to a master or slave cylinder leak.",
+      "On air-assisted systems, loss of assist makes a heavy pedal, but the clutch still releases.",
+      "Use only the specified fluid; petroleum fluid swells seals in glycol-fluid systems.",
+      "After clutch or actuator service on an automated transmission, run the calibration or relearn procedure."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Gears clash going into first from a stop",
+     "cause": "Worn or unsqueezed clutch brake, or a dragging clutch. Check bearing position and brake squeeze with the pedal at the floor."
+    },
+    {
+     "symptom": "Clutch slips in a high gear under load",
+     "cause": "No yoke clearance, oily or worn facings, or a weak pressure plate. Check free travel first."
+    },
+    {
+     "symptom": "Clutch chatters on takeoff",
+     "cause": "Oil on facings, heat-spotted flywheel, loose mounts. Inspect mounts, then look for oil in the bell housing."
+    },
+    {
+     "symptom": "Squeal only with the pedal down in gear",
+     "cause": "Pilot bearing. Confirm that the noise starts when the input shaft stops."
+    },
+    {
+     "symptom": "Hub or disc splines wear out early",
+     "cause": "Flywheel housing misalignment. Measure bore and face runout."
+    },
+    {
+     "symptom": "Clutch pedal very hard but releases",
+     "cause": "Loss of air assist or binding linkage. Check air supply to the servo."
+    }
+   ],
+   "traps": [
+    "Pedal free play in the cab is not the same as release bearing position. Each is set separately and in order.",
+    "The clutch brake is used only at a stop. Pushing the pedal to the floor while shifting on the move destroys it.",
+    "Oil in the bell housing is not always from the transmission; check the engine rear main seal too."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This is the largest area. It covers manual, automated manual and automatic transmissions, transfer cases and PTOs. Think in terms of which parts turn and carry load in each condition, and for air-shifted units follow the air from regulator to control valve to cylinder.",
+   "topics": [
+    {
+     "title": "Air-shift range and splitter systems",
+     "points": [
+      "Regulated pressure is typically about 58 to 63 psi; check it before looking at valves.",
+      "Range shifts are preselected and take place as the lever passes through neutral.",
+      "A steady leak from a slave valve exhaust often comes from a range cylinder piston seal, not only from the valve.",
+      "A leak past the range shift bar O-ring pressurizes the case and blows lube from the breather.",
+      "Moisture and oil in the filter bowl point to problems in the truck air supply.",
+      "Slow range shifts cause clashing and range synchronizer damage."
+     ]
+    },
+    {
+     "title": "Twin-countershaft gearing",
+     "points": [
+      "Each countershaft carries half of the torque, so both must be in time with the mating gear.",
+      "Mark the timing teeth before disassembly and recheck them by turning the shafts after assembly.",
+      "Main box mainshaft gears float between the countershafts; sliding clutches lock them to the shaft.",
+      "Tapered or rounded clutching teeth cause jump-out under load.",
+      "Check bearings for flaking, brinelling and contamination marks to find the cause of failure."
+     ]
+    },
+    {
+     "title": "Lubrication and temperature",
+     "points": [
+      "Lube must be level with the bottom of the fill hole on level ground; touching it with a finger is not enough.",
+      "Overfilling aerates lube and causes heat and leaks.",
+      "High operating angles, low lube, and cooler restrictions raise temperature.",
+      "Verify a high gauge reading with another thermometer before doing repairs.",
+      "Keep the breather clear; a plugged breather causes seal leaks.",
+      "Do not mix lubricant types; use the type named by the maker."
+     ]
+    },
+    {
+     "title": "Electronic controls and data links",
+     "points": [
+      "Read and record codes, separate active from inactive codes, then check supply voltage and grounds.",
+      "J1939 resistance with power off should be about 60 ohms between CAN high and CAN low.",
+      "A reading of 120 ohms means one terminator is missing; near 0 ohms means the lines are shorted together.",
+      "Magnetic speed sensors are checked for resistance and AC output; check the gap and tone wheel as well.",
+      "Low battery voltage under crank load can cause automated shift faults."
+     ]
+    },
+    {
+     "title": "Shift mechanism, PTO and transfer case",
+     "points": [
+      "Detents hold a rail in position; the interlock prevents two rails from moving at once.",
+      "A bent or worn shift fork gives partial engagement and gear jump-out.",
+      "PTO backlash is set with gaskets or shims: too tight whines, too loose rattles.",
+      "An all-wheel-drive truck driven engaged on dry pavement will wind up, making disengagement difficult.",
+      "A reverse switch is quickly tested by bridging its connector."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Jumps out of gear under load",
+     "cause": "Tapered clutch teeth, worn fork, weak detent or housing misalignment. Check linkage travel before teardown."
+    },
+    {
+     "symptom": "Growl in neutral that stops with the clutch pressed",
+     "cause": "Input shaft or countershaft bearings. Check drained lube for metal."
+    },
+    {
+     "symptom": "No range shift, steady slave valve exhaust leak",
+     "cause": "Range cylinder piston seal. Check regulator and port pressures."
+    },
+    {
+     "symptom": "Breather blows air and lube",
+     "cause": "Range cylinder shift bar O-ring. Shut off transmission air and see whether it stops."
+    },
+    {
+     "symptom": "Clash into one synchronized gear only",
+     "cause": "Worn blocking ring or synchronizer for that gear."
+    },
+    {
+     "symptom": "Overheating",
+     "cause": "Wrong lube level, steep angle or restricted cooler. Confirm temperature, then check level."
+    },
+    {
+     "symptom": "Lost communication codes",
+     "cause": "Open or shorted J1939 wiring or missing terminator. Measure resistance with power off."
+    }
+   ],
+   "traps": [
+    "An air leak heard at a valve's exhaust does not prove that the valve is bad; air may be coming back from a cylinder.",
+    "More lube is not better. Overfilling causes heat just as underfilling does.",
+    "A parked truck's output shaft does not turn in neutral, so its bearing cannot make the noise."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "Expect vibration diagnosis, joint angle calculations, phasing and correct U-joint service. The first question is when the vibration happens: at takeoff, with load, or with speed. Vibration frequency compared to driveshaft speed separates balance faults from angle faults.",
+   "topics": [
+    {
+     "title": "Operating angles",
+     "points": [
+      "The joint operating angle is the difference between the slopes of the two connected parts if both slope the same way, and the sum if they slope opposite ways.",
+      "A typical target is 3 degrees or less, with the angles at the ends of one shaft within 1 degree.",
+      "A joint needs at least about 1/2 degree so that its needles roll.",
+      "Set ride height before measuring angles; check loaded and unloaded if the complaint depends on load.",
+      "Measure with a digital protractor on clean machined surfaces."
+     ]
+    },
+    {
+     "title": "Phasing, runout and balance",
+     "points": [
+      "End yokes of a two-joint shaft must be in line unless the maker states otherwise.",
+      "Mark the slip yoke and tube before taking them apart.",
+      "Out-of-phase or unequal angles cause vibration at twice driveshaft speed.",
+      "Imbalance or runout causes vibration at once per driveshaft revolution.",
+      "Check for dents, missing weights and built-up material before sending the shaft out."
+     ]
+    },
+    {
+     "title": "U-joint and slip joint service",
+     "points": [
+      "Grease until fresh lube purges at all four caps.",
+      "If one cap will not purge, move the shaft or loosen that cap, then regrease and retighten.",
+      "Brinelling shows overload; spalling shows fatigue or contamination; burned trunnion ends show lack of lube.",
+      "Replace strap bolts and torque to spec; do not hammer caps into yokes.",
+      "Check yoke bores with an alignment gauge and check slip splines for looseness."
+     ]
+    },
+    {
+     "title": "Center support bearings",
+     "points": [
+      "A worn rubber insulator causes shudder on takeoff.",
+      "Support brackets must be positioned so that the bearing is not preloaded forward or backward.",
+      "Center bearings usually are sealed and are replaced, not regreased.",
+      "Check the angles of every joint on a multi-piece shaft, not just the rear one."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Shudder on takeoff that disappears at speed",
+     "cause": "Center bearing insulator, worn joint or excess angle. Check ride height and angles."
+    },
+    {
+     "symptom": "Vibration grows with road speed",
+     "cause": "Imbalance, bent tube or runout. Measure runout and inspect for lost weights."
+    },
+    {
+     "symptom": "Vibration at twice driveshaft speed",
+     "cause": "Bad angles or out-of-phase yokes. Measure angles and check phasing marks."
+    },
+    {
+     "symptom": "Clunk when changing from drive to coast",
+     "cause": "Worn U-joint, slip splines or loose yoke. Check each for movement by hand."
+    },
+    {
+     "symptom": "Squeak at low speed",
+     "cause": "Dry U-joint. Purge all four caps; replace the joint if one is rough."
+    }
+   ],
+   "traps": [
+    "Balancing will not correct wrong angles or phasing.",
+    "A zero-degree angle is not ideal; the needles must roll a little to avoid wear.",
+    "Grease at one cap does not mean that the whole joint was greased."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers the carrier, power divider, axle shafts, wheel bearings, seals and sensors. Use the condition that makes the noise (drive, coast or turn) to find the parts involved. Know how backlash, pinion depth and bearing preload affect one another.",
+   "topics": [
+    {
+     "title": "Gear setup and contact pattern",
+     "points": [
+      "Typical order: pinion bearing preload, pinion depth, side bearing preload, runout, backlash, pattern.",
+      "High pattern: pinion too far out; move it toward the ring gear. Low pattern: pinion too deep; move it away.",
+      "Less backlash moves the pattern toward the toe; more backlash moves it toward the heel.",
+      "Move both adjusters the same amount in opposite directions to change backlash and keep preload.",
+      "With a spacer between pinion bearings, thicker lowers preload and thinner raises it.",
+      "For a used gear set, reset the backlash recorded before disassembly."
+     ]
+    },
+    {
+     "title": "Inter-axle differential and lockouts",
+     "points": [
+      "The power divider splits torque between tandem axles and lets them turn at different speeds.",
+      "Lock it before wheels spin or at low speed with no spin, and unlock it when traction returns.",
+      "Spinning one axle with it unlocked (spinout) can destroy the inter-axle differential from lack of lube.",
+      "If the truck moves only with the lock engaged, look for a broken axle shaft or carrier fault.",
+      "Check lockout air supply, diaphragm or piston seal, fork and indicator switch."
+     ]
+    },
+    {
+     "title": "Lubrication and leaks",
+     "points": [
+      "Fill level is even with the bottom of the specified fill hole; measure with the axle level.",
+      "After hub service, tilt the axle to fill the hubs, then recheck the level.",
+      "A plugged breather forces lube past wheel and pinion seals.",
+      "Small paste on a magnetic plug is normal; chips or chunks mean teardown.",
+      "On units with a pump, service the filter and screen at the specified interval."
+     ]
+    },
+    {
+     "title": "Wheel bearings, seals and sensors",
+     "points": [
+      "Replace a cup and cone as a set, never just one.",
+      "Conventional bearings are typically set for 0.001 to 0.005 inch end play, checked with a dial indicator while the hub is pushed and pulled.",
+      "Turn the hub while tightening the inner nut so the rollers seat.",
+      "Unitized hubs are preset; tighten the nut to the stated torque and replace the hub if play is too great.",
+      "Push a wheel speed sensor in until it touches the tone ring; hub rotation sets its gap."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Noise only in turns",
+     "cause": "Differential side gears, spider pinions or cross shaft. Drain and look for metal."
+    },
+    {
+     "symptom": "Noise when pulling, quieter on coast",
+     "cause": "Ring and pinion wear or wrong setup. Check backlash and pattern."
+    },
+    {
+     "symptom": "Truck moves only with the inter-axle lock on",
+     "cause": "Broken axle shaft or gear in one axle. Pull the shafts and inspect."
+    },
+    {
+     "symptom": "Repeat wheel seal leaks",
+     "cause": "Plugged breather, loose bearing or worn seal surface. Check the breather and end play."
+    },
+    {
+     "symptom": "Hub runs hotter than the others",
+     "cause": "Tight bearing, low lube or dragging brake. Compare hub temperatures and check end play."
+    },
+    {
+     "symptom": "Inter-axle lock will not engage",
+     "cause": "No air, ruptured diaphragm, or worn fork. Check pressure at the shift chamber."
+    }
+   ],
+   "traps": [
+    "Pinion cage shims set pinion depth; the spacer between the bearings sets preload. They are not interchangeable fixes.",
+    "Wheel bearing end play out of spec will not correct itself with heat.",
+    "A lock that works does not prove that the inter-axle differential itself is good."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Release bearing to clutch brake clearance (manual-adjust pull type)",
+   "value": "0.500-0.560 in, typical"
+  },
+  {
+   "item": "Release bearing to clutch brake clearance (self-adjusting)",
+   "value": "0.490-0.560 in, typical"
+  },
+  {
+   "item": "Release yoke to bearing pad clearance",
+   "value": "1/8 in, typical"
+  },
+  {
+   "item": "Clutch brake squeeze point",
+   "value": "Pedal about 1 in or less from the floor, typical (0.010 in feeler gauge)"
+  },
+  {
+   "item": "Flywheel housing bore and face runout limit",
+   "value": "0.008 in, typical"
+  },
+  {
+   "item": "Pilot bearing bore runout limit",
+   "value": "0.005 in, typical"
+  },
+  {
+   "item": "Range-shift air regulator setting",
+   "value": "About 58-63 psi, typical"
+  },
+  {
+   "item": "J1939 backbone resistance (power off)",
+   "value": "About 60 ohms; 120 ohms means one terminator is missing"
+  },
+  {
+   "item": "Transmission operating angle that can cause lube problems",
+   "value": "Over about 12 degrees, typical"
+  },
+  {
+   "item": "U-joint operating angle target",
+   "value": "3 degrees or less, typical; at least about 1/2 degree"
+  },
+  {
+   "item": "Difference between angles at each end of a driveshaft",
+   "value": "Within 1 degree, typical"
+  },
+  {
+   "item": "Driveshaft imbalance frequency",
+   "value": "Shaft rpm / 60 = Hz (1 per revolution)"
+  },
+  {
+   "item": "Driveshaft angle fault frequency",
+   "value": "2 per revolution"
+  },
+  {
+   "item": "Ring gear runout limit",
+   "value": "0.008 in, typical"
+  },
+  {
+   "item": "Wheel bearing end play (conventional adjust)",
+   "value": "0.001-0.005 in, typical"
+  },
+  {
+   "item": "Manual transmission and axle lube level",
+   "value": "Level with the bottom of the fill hole"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "What are the three checks, in order, for setting up a pull-type clutch?",
+   "back": "Release bearing position, yoke free travel, then clutch brake squeeze."
+  },
+  {
+   "area": "A",
+   "front": "What does the clutch brake do?",
+   "back": "It stops the input shaft with the truck at rest so first or reverse can be engaged without clash."
+  },
+  {
+   "area": "A",
+   "front": "Pilot bearing noise: when is it heard?",
+   "back": "When the clutch is released and the input shaft is stopped while the engine turns."
+  },
+  {
+   "area": "A",
+   "front": "Spongy clutch pedal that improves when pumped?",
+   "back": "Air in the hydraulic system; find the leak and bleed it."
+  },
+  {
+   "area": "A",
+   "front": "What happens if a pull-type clutch has no yoke clearance?",
+   "back": "The release bearing stays loaded and wears, and the clutch may slip."
+  },
+  {
+   "area": "A",
+   "front": "What does too much flywheel housing runout damage?",
+   "back": "Disc hubs, input splines, pilot and input bearings; it can also cause gear jump-out."
+  },
+  {
+   "area": "A",
+   "front": "What is needed after clutch replacement on an automated manual transmission?",
+   "back": "The clutch calibration or relearn procedure with the scan tool or specified method."
+  },
+  {
+   "area": "B",
+   "front": "What do 120 ohms between CAN high and CAN low mean?",
+   "back": "One of the two J1939 terminating resistors is missing or open."
+  },
+  {
+   "area": "B",
+   "front": "Why must twin countershafts be timed?",
+   "back": "So both gears mesh evenly with the mainshaft gear and share torque without binding."
+  },
+  {
+   "area": "B",
+   "front": "Detent versus interlock?",
+   "back": "A detent holds a rail in position; an interlock stops two rails from moving together."
+  },
+  {
+   "area": "B",
+   "front": "Air blowing from a range transmission's breather: likely cause?",
+   "back": "The range cylinder shift bar O-ring is leaking air into the case."
+  },
+  {
+   "area": "B",
+   "front": "Steady air leak at the slave valve exhaust: what else besides the valve?",
+   "back": "A leaking range cylinder piston seal sending air back through the valve."
+  },
+  {
+   "area": "B",
+   "front": "PTO whines right after installation?",
+   "back": "Backlash is too tight; add the correct gasket or shim."
+  },
+  {
+   "area": "B",
+   "front": "Correct level when checking a side fill plug?",
+   "back": "Lube even with the bottom edge of the hole, with the truck level."
+  },
+  {
+   "area": "B",
+   "front": "Main causes of jump-out under load?",
+   "back": "Tapered clutch teeth, worn forks, weak detents or misalignment."
+  },
+  {
+   "area": "C",
+   "front": "How do you find an operating angle when both parts slope the same way?",
+   "back": "Subtract one slope from the other."
+  },
+  {
+   "area": "C",
+   "front": "How do you find an operating angle when the parts slope opposite ways?",
+   "back": "Add the two slopes."
+  },
+  {
+   "area": "C",
+   "front": "Two vibrations per driveshaft revolution point to what?",
+   "back": "Unequal or excessive U-joint angles, or out-of-phase yokes."
+  },
+  {
+   "area": "C",
+   "front": "One vibration per driveshaft revolution points to what?",
+   "back": "Imbalance or runout."
+  },
+  {
+   "area": "C",
+   "front": "What does brinelling on a U-joint trunnion show?",
+   "back": "Torque overload pushed the needles into the trunnion."
+  },
+  {
+   "area": "C",
+   "front": "Why check ride height before driveline angles?",
+   "back": "The axle moves with the suspension, so wrong height gives wrong angles."
+  },
+  {
+   "area": "D",
+   "front": "A high contact pattern needs what correction?",
+   "back": "Move the pinion deeper, toward the ring gear."
+  },
+  {
+   "area": "D",
+   "front": "Reducing backlash moves the pattern which way?",
+   "back": "Toward the toe of the ring gear teeth."
+  },
+  {
+   "area": "D",
+   "front": "Axle noise only in turns?",
+   "back": "Look at differential side gears, spider pinions and thrust washers."
+  },
+  {
+   "area": "D",
+   "front": "What does a thicker spacer between pinion bearings do?",
+   "back": "It reduces pinion bearing preload."
+  },
+  {
+   "area": "D",
+   "front": "When may the inter-axle lock be engaged?",
+   "back": "Stopped or at low speed, with no wheels spinning, for low-traction use."
+  },
+  {
+   "area": "D",
+   "front": "Wheel seals leak again after correct installation. What should be checked?",
+   "back": "The axle housing breather, seal surface and bearing end play."
+  },
+  {
+   "area": "D",
+   "front": "How are drive hubs filled with oil after bearing service?",
+   "back": "Tilt the axle to each side so lube runs to the hubs, then level it and top up."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t3-001",
+   "area": "A",
+   "q": "A truck with a manually adjusted pull-type clutch clashes going into first gear from a stop. Pedal linkage is in good condition, but the gap between the release bearing and the clutch brake measures 0.720 inch. The spec is 0.500-0.560 inch. Technician A says the bearing may not travel far enough to squeeze the clutch brake. Technician B says the gap should be corrected at the clutch's internal adjustment rather than at the pedal linkage. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The large gap can keep the bearing from reaching the clutch brake, so the input shaft keeps spinning. Bearing position is set by the clutch's internal adjustment; the linkage sets yoke free travel and brake squeeze."
+  },
+  {
+   "id": "t3-002",
+   "area": "A",
+   "q": "The pedal of a hydraulic clutch feels spongy. Pumping it quickly improves clutch release for a moment. Technician A says air trapped in the hydraulic system could be the cause. Technician B says worn friction facings on the clutch disc could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Air compresses and gives a spongy pedal that improves with pumping. Worn facings lead to slipping and changes in bearing position, not sponginess."
+  },
+  {
+   "id": "t3-003",
+   "area": "A",
+   "q": "A clutch chatters each time the truck starts off, and then holds well under full load. Engine and transmission mounts are tight. Which of these is the MOST likely cause?",
+   "choices": [
+    "Too much pedal free play",
+    "Oil film on the disc facings",
+    "A worn-out clutch brake",
+    "Low transmission lube level"
+   ],
+   "answer": 1,
+   "why": "Oil or grease on the facings makes them grab and release during engagement. Excess free play and a worn clutch brake affect release, not smooth engagement."
+  },
+  {
+   "id": "t3-004",
+   "area": "A",
+   "q": "Engine speed flares without a matching gain in road speed when a loaded truck pulls a grade in a high gear. Technician A says a worn clutch brake should be replaced to correct the problem. Technician B says the release yoke clearance should be checked before the clutch is removed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The clutch is slipping. Lack of clearance can hold the clutch partly released, so it is a quick first check. The clutch brake only slows the input shaft with the pedal at the floor."
+  },
+  {
+   "id": "t3-005",
+   "area": "A",
+   "q": "A truck is stationary with the engine running and the transmission in gear. There is no noise as the release bearing is first loaded, but a squeal begins once the clutch fully releases and the input shaft stops. Which part is MOST likely at fault?",
+   "choices": [
+    "Pilot bearing",
+    "Input shaft bearing",
+    "Front countershaft bearing",
+    "Clutch disc damper springs"
+   ],
+   "answer": 0,
+   "why": "The pilot bearing has relative motion only when the crankshaft turns and the input shaft does not. The input and countershaft bearings stop turning when the clutch is released with the transmission in gear."
+  },
+  {
+   "id": "t3-006",
+   "area": "A",
+   "q": "A 14-inch two-plate clutch with a pot-type flywheel does not release cleanly. The intermediate plate is driven by pins in the flywheel. Technician A says drive pins that are not square to the friction surface can make the intermediate plate bind. Technician B says deep wear in the intermediate plate's drive slots can keep the plate from moving freely. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The intermediate plate must slide on its drive pins to separate from both discs. Crooked pins or notched slots will hang the plate up and cause drag."
+  },
+  {
+   "id": "t3-007",
+   "area": "A",
+   "q": "All of the following are correct practices when installing a self-adjusting heavy-duty pull-type clutch EXCEPT:",
+   "choices": [
+    "checking that the wear indicator is at the new position",
+    "removing the shipping bolts once the clutch is bolted up",
+    "confirming clutch brake squeeze near the end of pedal travel",
+    "setting pedal free play by changing the bearing-to-brake gap"
+   ],
+   "answer": 3,
+   "why": "Free play is set with the linkage or pedal stop. The release bearing-to-clutch brake gap has its own spec and must not be altered to get free play."
+  },
+  {
+   "id": "t3-008",
+   "area": "A",
+   "q": "Dial indicator readings show 0.018 inch of flywheel housing bore runout; the limit is 0.008 inch. If the transmission is installed without correcting this, which problem is MOST likely?",
+   "choices": [
+    "Rapid wear of the release yoke fingers",
+    "Loss of clutch pedal free play over time",
+    "Worn clutch disc hub and input shaft splines",
+    "A clutch brake that is always squeezed"
+   ],
+   "answer": 2,
+   "why": "The housing bore locates the transmission on the crankshaft centerline. Misalignment flexes the disc hub on every turn, wearing hub and input splines, and may also cause gear jump-out."
+  },
+  {
+   "id": "t3-009",
+   "area": "A",
+   "q": "With the clutch removed, crankshaft end play measures 0.022 inch. The engine maker's limit is 0.012 inch. Technician A says a new flywheel will bring the end play within limits. Technician B says the crankshaft thrust bearings and thrust surfaces should be inspected. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "End play is controlled at the thrust bearing. The flywheel bolts to the crankshaft and moves with it, so replacing it cannot change the reading."
+  },
+  {
+   "id": "t3-010",
+   "area": "A",
+   "q": "Oil is found in the bell housing and on the friction facings of a slipping clutch. Technician A says the oil has to be coming from the transmission, because a rear main seal leak cannot reach the clutch. Technician B says the facings can be washed with solvent and put back in service once the leak is repaired. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Either the engine rear main seal or the front of the transmission can put oil in the bell housing, so the source must be traced. Oil-soaked facings must be replaced."
+  },
+  {
+   "id": "t3-011",
+   "area": "A",
+   "q": "A new clutch is installed in a truck with an automated manual transmission and an electric clutch actuator. The truck now launches harshly, and there are no mechanical faults. What should be done next?",
+   "choices": [
+    "Install stiffer damper springs in the new clutch disc",
+    "Run the clutch calibration routine with the scan tool",
+    "Shorten the pedal linkage to remove the free travel",
+    "Replace the transmission output shaft speed sensor"
+   ],
+   "answer": 1,
+   "why": "The controller must learn the new clutch's touch point. With an automated actuator there is no driver linkage to adjust, and an output speed sensor fault would normally set a code."
+  },
+  {
+   "id": "t3-012",
+   "area": "A",
+   "q": "During clutch replacement, the clutch brake is found with both tangs sheared off. The input shaft and bearing retainer are in good condition. Which of these is the MOST likely cause?",
+   "choices": [
+    "Pressing the pedal to the floor while the truck is moving",
+    "Riding the pedal lightly while driving on the highway",
+    "Starting off from a stop in too high a transmission gear",
+    "Holding the truck on a grade by slipping the clutch"
+   ],
+   "answer": 0,
+   "why": "The clutch brake is for stopped use only. Squeezing it while the truck is rolling makes it try to stop the whole driveline, which shears the tangs. The other habits damage facings or the release bearing."
+  },
+  {
+   "id": "t3-013",
+   "area": "A",
+   "q": "The clutch pedal on a truck with a hydraulic clutch and an air-assist servo has become very hard to press. The clutch still releases completely. Technician A says low air supply pressure at the servo could be the cause. Technician B says a slipping clutch disc could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "With no air assist, the driver's leg supplies all of the release force, so the pedal gets heavy but release still occurs. A slipping disc does not increase pedal effort."
+  },
+  {
+   "id": "t3-014",
+   "area": "A",
+   "q": "A truck with a manual transmission cranks with the clutch pedal fully up. The truck uses a clutch switch that must close to allow cranking. Which of these could be the cause?",
+   "choices": [
+    "The clutch switch connector is unplugged",
+    "The clutch switch feed wire is broken",
+    "The starter relay coil winding is open",
+    "The clutch switch is stuck closed"
+   ],
+   "answer": 3,
+   "why": "A switch stuck closed tells the crank circuit that the pedal is always down. Each of the other faults opens the circuit and would prevent cranking."
+  },
+  {
+   "id": "t3-015",
+   "area": "B",
+   "q": "A range-type transmission will not shift from low to high range. Regulated pressure is 60 psi (spec 58-63). Air reaches the high-range port of the range cylinder, and air rushes out of the slave valve exhaust the whole time high is selected. What is the MOST likely cause?",
+   "choices": [
+    "Plugged air filter and regulator",
+    "Pinched line to the control valve",
+    "Leaking range cylinder piston seal",
+    "Weak shift rail detent springs"
+   ],
+   "answer": 2,
+   "why": "Air entering the high side is passing the piston to the low side and out through the slave valve exhaust. The supply and control signal are working, because air reaches the high port."
+  },
+  {
+   "id": "t3-016",
+   "area": "B",
+   "q": "Air and oil mist blow steadily from the breather of a range-type transmission when the truck's air system is charged. Technician A says air leaking past the range cylinder shift bar O-ring could be the cause. Technician B says a worn rear output shaft seal could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Air that passes the range shift bar O-ring enters the case and leaves through the breather. An output seal leak lets lube out but cannot supply air pressure."
+  },
+  {
+   "id": "t3-017",
+   "area": "B",
+   "q": "A transmission jumps out of direct gear when pulling hard. Technician A says sliding clutch teeth worn to a taper could be the cause. Technician B says misalignment between the transmission and the engine could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Tapered clutching teeth push apart under torque. Misalignment makes the input gear and mainshaft run at an angle, which walks the clutch out of engagement, particularly in direct."
+  },
+  {
+   "id": "t3-018",
+   "area": "B",
+   "q": "A twin-countershaft auxiliary section has just been assembled. The mainshaft turns part way and then binds solid at the same point each time. All bearings and snap rings are correctly installed. What is the MOST likely cause?",
+   "choices": [
+    "The lube level was set too low",
+    "One countershaft is out of time",
+    "The detent springs are too stiff",
+    "The breather has been left out"
+   ],
+   "answer": 1,
+   "why": "Both countershafts must carry the load together, so their timing marks must line up with those on the mating gear. One tooth out makes the gears bind when turned."
+  },
+  {
+   "id": "t3-019",
+   "area": "B",
+   "q": "A technician is servicing a manual transmission that has a fill plug on the side of the case. Technician A says filling well above the fill hole helps the transmission run cooler. Technician B says the level is correct if the lube can be touched with a fingertip through the hole. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Overfilling churns and aerates the lube and raises its temperature. The lube must be level with the bottom edge of the hole; reaching it with a finger means it may still be low."
+  },
+  {
+   "id": "t3-020",
+   "area": "B",
+   "q": "A heavy-duty manual transmission overheats. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "weak shift rail detent springs",
+    "a lubricant level that is too low",
+    "a lubricant level that is too high",
+    "an overly steep operating angle"
+   ],
+   "answer": 0,
+   "why": "Detent springs hold the rails in position and have no effect on lube temperature. Low lube, overfilling and excessive operating angle (typically over 12 degrees) all raise the temperature."
+  },
+  {
+   "id": "t3-021",
+   "area": "B",
+   "q": "An automated manual transmission has an active code for its output speed sensor. The unplugged magnetic pickup sensor reads OL on an ohmmeter; the spec is 2,000-4,500 ohms. What does this reading show?",
+   "choices": [
+    "The sensor air gap is too wide",
+    "The sensor winding is shorted",
+    "The tone wheel teeth are damaged",
+    "The sensor winding is open"
+   ],
+   "answer": 3,
+   "why": "OL means no continuity through the coil, so the sensor has failed open. Gap and tone wheel faults affect the signal, not the coil resistance."
+  },
+  {
+   "id": "t3-022",
+   "area": "B",
+   "q": "An automated transmission sets intermittent codes for lost communication with the engine controller. With the batteries disconnected, resistance between J1939 CAN high and CAN low measures 120 ohms. Technician A says this is the normal reading for a complete J1939 backbone. Technician B says one terminating resistor may be missing or open. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Two 120-ohm terminating resistors in parallel should measure about 60 ohms. A reading of 120 ohms means only one is connected to the circuit."
+  },
+  {
+   "id": "t3-023",
+   "area": "B",
+   "q": "After a shift bar housing is overhauled, the transmission can be put into two gears at once and the mainshaft locks. Which of these is the MOST likely cause?",
+   "choices": [
+    "The detent springs are too weak",
+    "The reverse light switch was left out",
+    "An interlock ball or pin was left out",
+    "The shift lever bushing is worn"
+   ],
+   "answer": 2,
+   "why": "The interlock blocks the other rails when one rail is moved. Weak detents let a rail slip out of gear but do not allow two rails to be selected together."
+  },
+  {
+   "id": "t3-024",
+   "area": "B",
+   "q": "With the truck parked, the transmission in neutral and the clutch engaged, a growl is heard. It fades away when the clutch pedal is pressed. Technician A says a worn output shaft rear bearing could be the cause. Technician B says a worn input shaft bearing could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "In neutral with the clutch engaged, the input shaft and countershafts turn; they stop when the clutch is released. The output shaft is stationary when the truck is parked."
+  },
+  {
+   "id": "t3-025",
+   "area": "B",
+   "q": "A medium-duty synchronized transmission clashes only on the upshift into fourth. All other shifts are quiet and the clutch releases fully. What is the MOST likely cause?",
+   "choices": [
+    "A dragging input shaft pilot bearing",
+    "A worn fourth gear blocking ring",
+    "Too much clutch pedal free play",
+    "A worn countershaft front bearing"
+   ],
+   "answer": 1,
+   "why": "A blocking ring that can no longer grip its cone lets the sleeve engage before speeds match, and it affects only that gear. Clutch drag would affect shifts into other gears too."
+  },
+  {
+   "id": "t3-026",
+   "area": "B",
+   "q": "A transmission whines whenever the engine runs after a new power take-off is mounted on it. The noise was not there before. Technician A says too little backlash between the PTO gear and the transmission gear could be the cause. Technician B says adding mounting gasket thickness may correct the noise. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A tight PTO mesh whines. Extra gasket or shim thickness moves the PTO away from the transmission gear and increases backlash. Too much backlash causes a rattle instead."
+  },
+  {
+   "id": "t3-027",
+   "area": "B",
+   "q": "The reverse lamps and backup alarm both fail to work. With the key on, bridging the two terminals in the reverse switch connector turns on both. What is the MOST likely cause?",
+   "choices": [
+    "The reverse switch does not close",
+    "The circuit fuse has blown",
+    "The lamp and alarm ground is open",
+    "The alarm has an internal short"
+   ],
+   "answer": 0,
+   "why": "Bypassing the switch proves that the feed, loads and grounds are good. The switch, or the ball or pin that operates it, is not closing the circuit."
+  },
+  {
+   "id": "t3-028",
+   "area": "B",
+   "q": "A transmission temperature gauge reads 275 F right after a cold start. An infrared thermometer shows the sump at 70 F. Technician A says the transmission oil cooler should be replaced. Technician B says the transmission should be removed and its bearings inspected. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The transmission is not hot; the gauge reading is false. The sending unit, its wiring and the gauge should be tested before any mechanical work."
+  },
+  {
+   "id": "t3-029",
+   "area": "B",
+   "q": "A work truck with an air-shifted transfer case is driven on dry pavement with the front axle engaged. The control is then moved to disengage, but the front axle stays engaged until the truck is backed up a short distance. What is the MOST likely cause?",
+   "choices": [
+    "Low transfer case lube",
+    "A slipping master clutch",
+    "A plugged case breather",
+    "Driveline torque windup"
+   ],
+   "answer": 3,
+   "why": "On dry pavement the front and rear axles travel different distances and load the sliding clutch teeth. Backing up unloads the teeth so the clutch can slide out."
+  },
+  {
+   "id": "t3-030",
+   "area": "B",
+   "q": "The output shaft seal of a transmission has been replaced twice and leaks again within a few weeks. Which of these is LEAST likely to be the cause?",
+   "choices": [
+    "A plugged case breather",
+    "A grooved output yoke hub",
+    "Worn input shaft splines",
+    "A loose output shaft bearing"
+   ],
+   "answer": 2,
+   "why": "Input splines have no effect on the rear seal. A plugged breather builds case pressure, a grooved yoke ruins the sealing surface, and shaft movement overloads the seal lip."
+  },
+  {
+   "id": "t3-031",
+   "area": "C",
+   "q": "A truck has a steady driveline vibration after the driveshaft slip yoke was taken apart and reassembled. The yokes at the two ends of the shaft are found one spline out of line. Technician A says the shaft should be put back in phase. Technician B says balancing the shaft in its present position will cure the vibration. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "With the yokes out of phase, the speed changes of one joint do not cancel those of the other. Balancing cannot remove that twice-per-revolution vibration."
+  },
+  {
+   "id": "t3-032",
+   "area": "C",
+   "q": "On a single-axle truck, the transmission output slopes down 3.0 degrees, the driveshaft slopes down 5.5 degrees and the axle pinion slopes down 3.5 degrees, all toward the rear. The spec calls for joint operating angles of 3 degrees or less that are within 1 degree of each other. Which statement is correct?",
+   "choices": [
+    "The rear joint angle is too large",
+    "Both joint angles meet the spec",
+    "The front joint angle is too large",
+    "The two angles differ by too much"
+   ],
+   "answer": 1,
+   "why": "Subtract adjoining slopes when both run the same direction: the front joint works at 2.5 degrees and the rear at 2.0 degrees. Both are under 3 degrees and they differ by only 0.5 degree."
+  },
+  {
+   "id": "t3-033",
+   "area": "C",
+   "q": "A technician is greasing a driveshaft universal joint. Technician A says the job is complete as soon as fresh grease appears at one bearing cap seal. Technician B says fresh grease should be seen purging from all four bearing cap seals. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Grease at one seal shows only that one trunnion is lubricated. If a cap does not purge, the shaft is moved or the cap loosened to relieve pressure so grease will pass."
+  },
+  {
+   "id": "t3-034",
+   "area": "C",
+   "q": "A removed universal joint cross has evenly spaced needle-shaped grooves pressed into the loaded sides of its trunnions. The grease is clean and plentiful. Which of these is the MOST likely cause?",
+   "choices": [
+    "Repeated torque overloads",
+    "Too-frequent lubrication",
+    "A missing balance weight",
+    "A worn slip yoke seal"
+   ],
+   "answer": 0,
+   "why": "These marks are brinelling, where the needles are pushed into the trunnion by excessive load. A lost weight causes vibration, and a bad slip seal damages the splines."
+  },
+  {
+   "id": "t3-035",
+   "area": "C",
+   "q": "An air-suspended tractor has a shudder when starting off. The technician plans to measure the driveline angles. Technician A says suspension ride height should be checked and corrected first. Technician B says ride height has no effect on driveline operating angles. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "As ride height changes, the suspension moves the axle relative to the frame and changes the joint angles. Angles measured at the wrong height are meaningless."
+  },
+  {
+   "id": "t3-036",
+   "area": "C",
+   "q": "A medium-duty truck with a two-piece driveshaft shudders as it starts from a stop, then runs smoothly at road speed. Joint angles and phasing are within spec. Which part is the MOST likely cause?",
+   "choices": [
+    "Dented rear driveshaft tube",
+    "Missing driveshaft balance weight",
+    "Bent axle pinion flange",
+    "Torn center bearing insulator"
+   ],
+   "answer": 3,
+   "why": "A torn rubber insulator lets the shafts lift and change angle under starting torque. A dent, missing weight or bent flange produces a vibration that rises with road speed."
+  },
+  {
+   "id": "t3-037",
+   "area": "C",
+   "q": "A technician is replacing universal joints that are held by bearing straps and bolts. Technician A says the old strap bolts may be reused if their threads are clean. Technician B says a tight bearing cap should be driven into the yoke with a steel hammer. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Strap bolts are normally replaced because they stretch and their locking patch is used up. Hammering can damage the cap and dislodge the needles; the cause of the tight fit should be found."
+  },
+  {
+   "id": "t3-038",
+   "area": "C",
+   "q": "A vibration increases with road speed and is felt with the truck empty or loaded. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "a driveshaft tube bent by a jack",
+    "a balance weight missing from the tube",
+    "a worn inter-axle lockout shift fork",
+    "dried concrete stuck to the driveshaft"
+   ],
+   "answer": 2,
+   "why": "The lockout fork only moves the inter-axle clutch. A bent tube, lost weight or built-up material each make the spinning shaft unbalanced or run out."
+  },
+  {
+   "id": "t3-039",
+   "area": "C",
+   "q": "A vibration analyzer shows a strong peak at 30 Hz when the driveshaft turns 1,800 rpm. The peak follows driveshaft speed. Which of these is the MOST likely cause?",
+   "choices": [
+    "Unequal U-joint angles",
+    "Driveshaft imbalance",
+    "Out-of-phase shaft yokes",
+    "Excess front joint angle"
+   ],
+   "answer": 1,
+   "why": "1,800 rpm divided by 60 is 30 revolutions per second, so this is a once-per-revolution vibration. U-joint angle and phasing errors show up at twice shaft speed, or 60 Hz here."
+  },
+  {
+   "id": "t3-040",
+   "area": "D",
+   "q": "The drive-side contact pattern on a ring gear is too close to the top of the teeth. Technician A says the drive pinion is not installed deep enough. Technician B says moving the drive pinion toward the ring gear will lower the pattern. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A high pattern means the pinion is too far from the ring gear. Pinion depth moves the pattern between the top and root; backlash mainly moves it between toe and heel."
+  },
+  {
+   "id": "t3-041",
+   "area": "D",
+   "q": "Ring gear backlash measures 0.024 inch; the spec is 0.008-0.018 inch. Differential bearing preload is correct. How should the backlash be corrected?",
+   "choices": [
+    "Move the ring gear toward the pinion",
+    "Move the ring gear away from the pinion",
+    "Tighten both bearing adjusters equally",
+    "Fit a thinner pinion bearing spacer"
+   ],
+   "answer": 0,
+   "why": "Moving the ring gear closer to the pinion reduces backlash. One adjuster is loosened and the other tightened by the same amount so that preload stays the same."
+  },
+  {
+   "id": "t3-042",
+   "area": "D",
+   "q": "A driver asks about using the inter-axle differential lock on a tandem tractor. Technician A says it should be engaged while the wheels are spinning. Technician B says it should be left engaged for highway driving on dry pavement. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Engaging it with wheels spinning shocks the clutch teeth. Leaving it locked on dry pavement winds up the driveline and overloads the axles. It is for low-traction use, engaged without wheelspin."
+  },
+  {
+   "id": "t3-043",
+   "area": "D",
+   "q": "A tandem-axle tractor will not move on dry pavement although its front driveshaft turns. When the inter-axle differential is locked, the tractor pulls away. Which of these is the MOST likely cause?",
+   "choices": [
+    "A broken inter-axle lockout fork",
+    "A sheared transmission output shaft",
+    "A seized inter-axle differential",
+    "A broken rear-rear axle shaft"
+   ],
+   "answer": 3,
+   "why": "With an axle shaft broken, the unlocked inter-axle differential sends its motion to the axle with no resistance. Locking it drives the good axle directly. The lock works, so its fork is not broken."
+  },
+  {
+   "id": "t3-044",
+   "area": "D",
+   "q": "A single drive axle is quiet when driving straight ahead but growls in turns. Technician A says worn differential side gears and spider pinions could be the cause. Technician B says a worn ring gear and drive pinion set could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The spider and side gears turn relative to each other mainly in turns. Ring and pinion noise is heard in straight driving and changes with drive and coast."
+  },
+  {
+   "id": "t3-045",
+   "area": "D",
+   "q": "Ring gear runout measures 0.014 inch; the limit is 0.008 inch. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "dirt between the ring gear and its flange",
+    "a bent differential case mounting flange",
+    "a pinion bearing spacer that is too thick",
+    "loose differential side bearing adjusters"
+   ],
+   "answer": 2,
+   "why": "The pinion spacer sets pinion bearing preload and does not locate the ring gear. Dirt, a bent flange or loose side bearings will each let the ring gear wobble."
+  },
+  {
+   "id": "t3-046",
+   "area": "D",
+   "q": "After adjustment, a conventional drive axle wheel bearing has 0.009 inch of end play. The spec is 0.001-0.005 inch. Technician A says this is acceptable because the end play will close up as the hub warms. Technician B says the bearing should be readjusted before the truck is released. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "End play is above the spec and must be corrected. Too much end play shortens seal and bearing life and upsets wheel speed sensor gap."
+  },
+  {
+   "id": "t3-047",
+   "area": "D",
+   "q": "New wheel seals on a drive axle leak again within days. The seals, wear rings and bearing adjustment are all correct, and the axle housing hisses as its fill plug is loosened. What is the MOST likely cause?",
+   "choices": [
+    "A worn inter-axle differential",
+    "A plugged axle housing breather",
+    "A low lubricant level in the housing",
+    "Too much ring gear backlash"
+   ],
+   "answer": 1,
+   "why": "Heat builds pressure in a housing that cannot vent, and lube is forced past the seals. The hiss at the fill plug confirms trapped pressure."
+  },
+  {
+   "id": "t3-048",
+   "area": "D",
+   "q": "Drive axle wheel hubs that share lubricant with the axle housing were reassembled dry. After the housing is filled to the fill hole, what should be done next?",
+   "choices": [
+    "Tilt the axle to each side, then recheck the level",
+    "Drive the truck at highway speed to fill the hubs",
+    "Overfill the housing by about two quarts of lube",
+    "Pump wheel bearing grease in through the breather"
+   ],
+   "answer": 0,
+   "why": "Raising each side lets lube run into the opposite hub, after which the axle is leveled and topped up. Driving with dry hubs can destroy the bearings before lube reaches them."
+  },
+  {
+   "id": "t3-049",
+   "area": "D",
+   "q": "Drive pinion bearing preload on a carrier with a spacer between the pinion bearings is 45 lb-in. The spec is 5-25 lb-in. Technician A says a thicker bearing spacer will reduce the preload. Technician B says removing shims from under the pinion cage will reduce the preload. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A thicker spacer holds the bearing cones farther apart and lowers preload. Shims under the pinion cage change pinion depth, not bearing preload."
+  },
+  {
+   "id": "t3-050",
+   "area": "D",
+   "q": "An air-operated inter-axle lockout uses a diaphragm chamber. It will not engage. Full air pressure is supplied to the chamber inlet, and air is heard escaping from the chamber's vent hole. What is the MOST likely cause?",
+   "choices": [
+    "Plugged control valve exhaust",
+    "Broken clutch return spring",
+    "Kinked chamber supply line",
+    "Ruptured chamber diaphragm"
+   ],
+   "answer": 3,
+   "why": "Air at the vent side means it is passing through the diaphragm, so the push rod gets little force. A kinked line would give low inlet pressure, and a plugged exhaust would prevent release."
+  }
+ ]
+}

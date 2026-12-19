@@ -1,0 +1,1246 @@
+{
+ "id": "a4",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area covers everything from the steering wheel to the tie rod ends, with hydraulic and electric assist. Sort each complaint first: free play, heavy effort, noise, poor return or a leak. Then decide whether the fault is mechanical, hydraulic or electrical before choosing a part.",
+   "topics": [
+    {
+     "title": "Steering column and airbag safety",
+     "points": [
+      "Before airbag work, turn the ignition off, disconnect the battery and wait the time the maker specifies (often 2 minutes or more) for the backup capacitors to discharge.",
+      "Carry a live airbag module with the trim cover facing away from your body, and set it down with the trim cover up.",
+      "Never use an ordinary ohmmeter on an airbag igniter.",
+      "Lock the steering wheel before separating the shaft. A wheel that spins freely ruins the clockspring.",
+      "Center a new clockspring with the road wheels straight ahead before installing it.",
+      "A binding intermediate shaft U-joint makes effort rise and fall twice per steering wheel revolution.",
+      "Replace an energy-absorbing column that has collapsed or has broken shear pins, even if it still steers."
+     ]
+    },
+    {
+     "title": "Steering gears",
+     "points": [
+      "Recirculating-ball gear: set worm bearing preload first, then set sector lash with the gear centered.",
+      "Too much sector lash gives free play near center; too little makes the gear bind at center and return poorly.",
+      "Rack and pinion: a loose rack support yoke causes play and rattle over bumps; an overtight one causes binding and poor return.",
+      "Power steering fluid inside a rack boot means an internal rack end seal is leaking.",
+      "A torn boot lets in water and dirt, so inspect the inner socket and rack teeth before fitting a new boot.",
+      "Worn rack mounting bushings let the whole rack move, causing wander, clunks and loose steering."
+     ]
+    },
+    {
+     "title": "Hydraulic assist: pump, fluid and pressure tests",
+     "points": [
+      "Use only the fluid the maker specifies. ATF, power steering fluid and special synthetic fluids are not interchangeable on every vehicle.",
+      "Foamy fluid and a groan with no external leak point to air drawn in at the supply hose or its O-ring.",
+      "With the tester valve closed, a low reading points to the pump or belt. Never hold the valve closed for more than about 5 seconds.",
+      "If the pump makes full pressure with the valve closed but is low at the steering stops, the steering gear is leaking internally.",
+      "High pressure with the wheels straight and the valve open points to a restriction in the return side or the gear.",
+      "Bleed air by turning slowly from side to side with the front wheels raised, checking the level often. Do not hold the wheel at the stops.",
+      "Press a pump pulley on with the proper tool to the specified depth, or the belt will run out of line."
+     ]
+    },
+    {
+     "title": "Electric power steering (EPS)",
+     "points": [
+      "The torque sensor tells the module how hard the driver is turning. The module then commands motor current using torque and vehicle speed.",
+      "Self-steer or uneven assist after a part replacement often means the torque sensor zero point was not calibrated.",
+      "Assist that fades in long parking maneuvers and returns after cooling is normal thermal protection on many systems.",
+      "The motor draws high current, so test battery condition, power feed and ground by voltage drop under load.",
+      "A lost vehicle speed signal can change assist, so check the data network and other modules for codes.",
+      "Many racks and columns need programming, end-stop learning or a steering angle relearn after replacement."
+     ]
+    },
+    {
+     "title": "Steering linkage",
+     "points": [
+      "Check for looseness with an unloaded dry-park test: weight on the wheels, an assistant rocking the steering wheel, while you feel each joint.",
+      "The center link must be level. An idler arm mounted at the wrong height causes bump steer.",
+      "Use a puller on a pitman arm and mark its position. Hammering can damage the gear.",
+      "Tie rod sleeve clamps must be positioned so they do not hit other parts, and tightened after toe is set.",
+      "Never back off a castle nut to line up the cotter pin hole; tighten it to the next slot.",
+      "A steering damper hides shimmy but does not cure it. Find the worn part or imbalance first."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Heavy steering effort in both directions at idle only",
+     "cause": "Low fluid, slipping belt or weak pump. Check the belt and fluid, then run a pressure and flow test."
+    },
+    {
+     "symptom": "Effort rises and falls twice per wheel revolution",
+     "cause": "Binding intermediate shaft U-joint. Disconnect the shaft and move the joint by hand."
+    },
+    {
+     "symptom": "Groan and foamy fluid with no leak",
+     "cause": "Air entering the low-pressure supply side. Inspect the supply hose, clamps and pump O-ring."
+    },
+    {
+     "symptom": "Loose steering with a clunk on rough roads",
+     "cause": "Worn inner or outer tie rod, loose rack mounts or loose yoke. Do a dry-park test and watch each joint."
+    },
+    {
+     "symptom": "Steering does not return to center",
+     "cause": "Binding joint, strut bearing or tight gear, or low caster. Unload the wheels and separate parts to find the bind."
+    },
+    {
+     "symptom": "EPS warning light with no assist",
+     "cause": "Low supply voltage, open motor circuit, sensor or network fault. Scan for DTCs, then load-test power and ground."
+    },
+    {
+     "symptom": "Airbag light on and horn dead after steering work",
+     "cause": "Damaged clockspring. Check for codes and test the circuit as the service information directs."
+    }
+   ],
+   "traps": [
+    "Trap: low pressure at the stops means a bad pump. Compare it with the reading with the valve closed; if that is normal, the gear is at fault.",
+    "Trap: fluid in a rack boot is fixed with a new boot. The leak is at the rack seal behind it.",
+    "Trap: setting sector lash anywhere but center. The gear is tightest at center, so it must be set there.",
+    "Trap: replacing a new EPS assembly that pulls. Calibrate the torque sensor first."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers front and rear suspension parts, wheel bearings and electronic ride control. Remember what each part does: springs hold the vehicle up, shocks control motion, stabilizer bars resist roll, and arms, links and track bars position the wheels. Match the symptom to the job that is not being done.",
+   "topics": [
+    {
+     "title": "Springs, height and bumpers",
+     "points": [
+      "Measure ride height first, with correct tire pressure, normal fuel and no extra load.",
+      "Coil springs, leaf springs, torsion bars or air springs set ride height. Conventional shocks and stabilizer bars do not.",
+      "Replace coil springs in pairs, with the insulators in place and the coil ends seated as specified.",
+      "Torsion bars are marked left and right and must not be swapped. Height is set at the adjuster.",
+      "Shiny or broken jounce bumpers show that the suspension has been bottoming out.",
+      "A sheared leaf spring center bolt lets the axle shift, which changes the thrust line."
+     ]
+    },
+    {
+     "title": "Ball joints, arms and bushings",
+     "points": [
+      "The load-carrying ball joint is in the control arm that the spring acts on; the other one is the follower.",
+      "To unload the joint when the spring sits on the lower arm, support the lower arm as far out as possible.",
+      "When the spring acts on the upper arm, lift by the frame with the upper arm blocked as specified.",
+      "Read built-in wear indicators with the vehicle's weight on the wheels.",
+      "Tighten bonded rubber bushings at normal ride height so they are not twisted at rest.",
+      "A worn strut rod or control arm bushing can cause a brake pull, a clunk and a caster change."
+     ]
+    },
+    {
+     "title": "Struts, shocks and stabilizer bars",
+     "points": [
+      "Compress the coil spring until it is free of its seats before loosening the strut rod nut. Do not use an impact wrench on the rod or compressor unless the maker allows it.",
+      "A light oil film near a shock seal can be normal; fluid running down the body means replacement.",
+      "A seized upper strut bearing causes spring twang, poor steering return and memory steer.",
+      "A broken stabilizer link causes a clunk on one-wheel bumps and extra body roll, but not a height change.",
+      "Check for bent strut rods and housings after a curb strike. Camber that is out with normal SAI is a clue."
+     ]
+    },
+    {
+     "title": "Wheel bearings, subframes and axles",
+     "points": [
+      "A worn bearing growls with road speed and usually gets louder when weight is shifted onto it by turning the other way.",
+      "Tighten axle nuts to specification with a torque wrench before the wheel carries weight. Replace one-time-use nuts.",
+      "Press on the outer race when installing a bearing in the knuckle, and on the inner race when installing the hub.",
+      "Bearings with a magnetic encoder must be installed with the encoder toward the speed sensor.",
+      "Mark the subframe before lowering it, and realign it with the gauge holes when installing it. Use new bolts if specified.",
+      "A track bar holds a solid axle centered side to side. Lifting the body moves the axle unless the bar or its mount is corrected."
+     ]
+    },
+    {
+     "title": "Electronic suspension",
+     "points": [
+      "Turn air suspension off or set service mode before lifting, jacking or towing.",
+      "Release air pressure before disconnecting lines or removing an air spring.",
+      "One corner that sinks overnight and then recovers has a leak there. Confirm with soapy water.",
+      "A compressor that runs for a long time may have worn out because of a leak, so fix the leak as well.",
+      "Height sensors tell the module where the body is. After replacing or moving one, calibrate ride height.",
+      "Fitting ordinary shocks in place of electronic dampers will normally set a code and turn on a warning light."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Clunk over small bumps at one wheel",
+     "cause": "Worn stabilizer link, ball joint or strut mount. Load and unload each joint with a pry bar."
+    },
+    {
+     "symptom": "Vehicle keeps bouncing after a dip",
+     "cause": "Weak shocks or struts. Do a bounce test and check for fluid running down the body."
+    },
+    {
+     "symptom": "One corner sits low",
+     "cause": "Sagged or broken spring, wrong insulator, or air spring leak. Measure height from the specified points."
+    },
+    {
+     "symptom": "Twang when turning while parked",
+     "cause": "Seized strut bearing. Feel the spring while an assistant turns the wheel."
+    },
+    {
+     "symptom": "Growl that changes in curves",
+     "cause": "Worn wheel bearing on the loaded side. Spin the hub by hand and check for roughness and play."
+    },
+    {
+     "symptom": "Excess body roll with normal height",
+     "cause": "Broken stabilizer bar, links or bushings. Inspect with the suspension at equal height on both sides."
+    },
+    {
+     "symptom": "Vehicle goes down the road at an angle",
+     "cause": "Shifted axle from a center bolt, U-bolt or control arm problem. Compare wheelbase on both sides."
+    },
+    {
+     "symptom": "Clunk when accelerating and braking",
+     "cause": "Loose subframe bolts or torn arm bushings. Watch the parts while an assistant loads the drivetrain."
+    }
+   ],
+   "traps": [
+    "Trap: new shocks will raise a sagging vehicle. Conventional shocks do not carry its weight.",
+    "Trap: checking a load-carrying ball joint with it still loaded. Unload it first, unless it has a wear indicator.",
+    "Trap: tightening rubber bushings while the suspension hangs. This twists them at ride height and ruins them early."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "Alignment questions give readings and ask what they mean. Work in order: pre-check tires, height and looseness; then rear camber and toe, front caster, front camber and front toe. Use SAI and included angle to tell bent parts from shifted ones.",
+   "topics": [
+    {
+     "title": "Camber, caster and toe basics",
+     "points": [
+      "Camber is the inward or outward tilt of the wheel seen from the front. Positive means the top leans out.",
+      "A vehicle pulls toward the side with more positive camber.",
+      "Caster is the forward or rearward tilt of the steering axis seen from the side. Positive means the top leans rearward.",
+      "A vehicle pulls toward the side with less positive caster. Caster has little direct effect on tire wear.",
+      "Low caster causes wander and poor return; high caster increases effort and can add shimmy.",
+      "Toe is the greatest cause of tire wear. Set it last on each axle."
+     ]
+    },
+    {
+     "title": "Alignment procedure",
+     "points": [
+      "Check tire size and pressure, ride height and loose parts before mounting the alignment heads.",
+      "Order: rear camber, rear toe, front caster, front camber, then front toe with the steering wheel centered and held.",
+      "Raising the rear of a vehicle reduces front positive caster; lowering the rear increases it.",
+      "Center the steering wheel by turning both tie rods so the two wheels steer the same way by equal amounts. Total toe stays the same.",
+      "Run the engine while centering the wheel if the power steering needs it.",
+      "Afterwards, reset the steering angle sensor and calibrate driver-assist sensors when the maker requires it."
+     ]
+    },
+    {
+     "title": "SAI, included angle and toe-out on turns",
+     "points": [
+      "Included angle equals SAI plus camber. Subtract when camber is negative.",
+      "Wrong SAI and camber with a correct included angle means the tower, cradle or arm mounting has moved.",
+      "Correct SAI with a wrong camber and included angle points to a bent spindle, knuckle or strut.",
+      "Wrong toe-out on turns with correct toe points to a bent steering arm.",
+      "SAI and toe-out on turns are not adjustable. Replace or reposition the damaged parts."
+     ]
+    },
+    {
+     "title": "Thrust angle, setback and rear alignment",
+     "points": [
+      "Thrust angle is the direction the rear wheels point compared with the centerline: half of left rear toe minus right rear toe.",
+      "A thrust angle makes the driver hold the steering wheel off center to go straight.",
+      "Correct rear toe before setting front toe.",
+      "Setback means one wheel on an axle is behind the other, usually from collision damage or a shifted cradle.",
+      "Opposite camber errors, one side negative and the other positive, suggest the cradle has moved sideways."
+     ]
+    },
+    {
+     "title": "Pull and handling diagnosis",
+     "points": [
+      "Rule out the tires first: swap the front tires side to side and see if the pull changes.",
+      "Memory steer pulls toward the last turn and comes from a binding joint, bearing or gear.",
+      "Bump steer is toe change with suspension travel, caused by linkage or rack height or bent arms.",
+      "Torque steer happens under power in front-drive vehicles. Check mounts, ride height and halfshaft angles.",
+      "Many vehicles use slightly different left and right settings to offset road crown."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Steering wheel off center while driving straight",
+     "cause": "Unequal front toe or a rear thrust angle. Check rear toe first, then center and set the front."
+    },
+    {
+     "symptom": "Wander at highway speed",
+     "cause": "Low caster, loose steering parts or rear toe-out. Check for looseness, then measure."
+    },
+    {
+     "symptom": "Steady pull on a flat road",
+     "cause": "Cross-camber, cross-caster, tire conicity or brake drag. Swap front tires and feel for a hot wheel."
+    },
+    {
+     "symptom": "Pull changes with the last turn",
+     "cause": "Binding tie rod, ball joint, strut bearing or steering gear. Unload and check each joint."
+    },
+    {
+     "symptom": "Darts on bumps",
+     "cause": "Bump steer. Watch toe while moving the suspension through its travel."
+    },
+    {
+     "symptom": "Tire squeal in turns with correct toe",
+     "cause": "Bent steering arm. Measure toe-out on turns in both directions."
+    },
+    {
+     "symptom": "Stability light on after alignment",
+     "cause": "Steering angle sensor not reset. Check its reading with the wheel straight."
+    }
+   ],
+   "traps": [
+    "Trap: the vehicle pulls to the side with more positive caster. It is the reverse: it pulls to the side with less.",
+    "Trap: total rear toe in specification means there is no thrust angle. Compare each side.",
+    "Trap: adjusting camber to make up for a sagging spring. Correct ride height first.",
+    "Trap: blaming caster for tire wear. Look at toe, camber, pressure and worn shocks."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "These questions are about reading tire wear, finding vibrations and choosing, mounting and balancing tires. Learn the wear patterns, the order for checking runout, and what direct and indirect TPMS need after service.",
+   "topics": [
+    {
+     "title": "Reading tire wear",
+     "points": [
+      "Center wear: too much pressure. Wear on both shoulders: too little pressure.",
+      "Wear on one edge: camber, or severe toe error.",
+      "Feathered, sawtooth ribs: toe. With too much toe-in, the sharp edges point toward the vehicle's center.",
+      "Cupping: weak shocks or struts, loose parts or imbalance.",
+      "Replace tires at 2/32 inch, or when wear bars are level with the tread. Replace for exposed cords or sidewall bulges at any depth."
+     ]
+    },
+    {
+     "title": "Tire size, ratings and service",
+     "points": [
+      "In P225/60R16, 225 is the section width in millimeters, 60 is the sidewall height as a percentage of width, and 16 is the rim diameter in inches.",
+      "Replacements must meet or exceed the original load index and speed rating.",
+      "Set cold pressure from the vehicle placard, not the maximum on the sidewall.",
+      "The last four digits of the DOT code are the week and year of manufacture.",
+      "When seating beads, keep hands clear and do not exceed the stated maximum pressure, typically 40 psi.",
+      "Tighten lug nuts in a star pattern with a torque wrench, on clean, dry threads unless the maker says otherwise."
+     ]
+    },
+    {
+     "title": "Vibration, runout and balance",
+     "points": [
+      "Static imbalance makes a wheel hop up and down; dynamic imbalance also makes it wobble side to side.",
+      "Wheel vibrations usually follow vehicle speed, not engine speed.",
+      "Measure the runout of the complete assembly first, then the wheel and hub separately.",
+      "Match-mounting puts the tire's high spot at the wheel's low spot.",
+      "A wheel centered with the wrong cone can balance on the machine and still shake on the car.",
+      "Road-force balancing finds stiffness variation that an ordinary spin balance misses."
+     ]
+    },
+    {
+     "title": "Tire pressure monitoring (TPMS)",
+     "points": [
+      "Direct TPMS has a pressure sensor and radio transmitter in each wheel. Indirect TPMS compares wheel speeds from the ABS sensors.",
+      "U.S. systems must warn when a tire is 25 percent or more below placard pressure.",
+      "A light that flashes for 60 to 90 seconds and then stays on means a system fault. A steady light means low pressure.",
+      "After rotation, many direct systems need a location relearn. Indirect systems need a reset after pressures are set.",
+      "Break the bead away from the sensor, and fit a new valve service kit when the tire is replaced."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Steering wheel shake at 55 to 70 mph",
+     "cause": "Front wheel imbalance or runout. Balance the tires and measure runout with a dial indicator."
+    },
+    {
+     "symptom": "Seat or floor shake at speed",
+     "cause": "Rear wheel imbalance, runout or driveline vibration. Check wheels first, then driveline angles."
+    },
+    {
+     "symptom": "Pull changes sides when front tires are swapped",
+     "cause": "Tire conicity. Replace the bad tire, or move it to the rear if it is safe to use."
+    },
+    {
+     "symptom": "Low-speed waddle",
+     "cause": "Separated belt or bent wheel. Spin the wheel slowly and watch the tread and rim."
+    },
+    {
+     "symptom": "TPMS light flashes, then stays on",
+     "cause": "Dead sensor battery, missing sensor or receiver fault. Trigger each sensor with a TPMS tool."
+    },
+    {
+     "symptom": "Humming noise that changes with road surface",
+     "cause": "Tire tread noise. A bearing noise stays much the same from one road surface to another."
+    }
+   ],
+   "traps": [
+    "Trap: inflating to the number on the sidewall. That is the tire's maximum, not the vehicle's specification.",
+    "Trap: adding weight to fix a tire that is out of round. Balance cannot correct runout.",
+    "Trap: a flashing TPMS light means low air. Flashing at start-up points to a system fault."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Legal minimum tread depth in most states",
+   "value": "2/32 inch"
+  },
+  {
+   "item": "TPMS warning threshold (U.S.)",
+   "value": "25 percent or more below placard pressure"
+  },
+  {
+   "item": "Pressure change with temperature",
+   "value": "About 1 psi per 10 degrees F"
+  },
+  {
+   "item": "Maximum bead-seating pressure, passenger tire (typical)",
+   "value": "40 psi"
+  },
+  {
+   "item": "Wheel and tire assembly radial runout limit (typical)",
+   "value": "About 0.045 to 0.060 inch"
+  },
+  {
+   "item": "Wheel lateral runout limit (typical)",
+   "value": "About 0.030 to 0.045 inch"
+  },
+  {
+   "item": "Maximum side-to-side camber or caster difference (typical)",
+   "value": "0.5 degree"
+  },
+  {
+   "item": "1/16 inch of toe on a 28-inch tire",
+   "value": "About 0.13 degree"
+  },
+  {
+   "item": "Included angle",
+   "value": "SAI plus camber"
+  },
+  {
+   "item": "Thrust angle",
+   "value": "(Left rear toe minus right rear toe) divided by 2"
+  },
+  {
+   "item": "Power steering pressure with wheels straight (typical)",
+   "value": "Under about 125 to 150 psi"
+  },
+  {
+   "item": "Power steering relief pressure (typical)",
+   "value": "About 1,000 to 1,500 psi"
+  },
+  {
+   "item": "Longest time to close the pressure tester valve",
+   "value": "About 5 seconds"
+  },
+  {
+   "item": "Airbag power-down wait (varies)",
+   "value": "Often 2 minutes or more; some need up to 10"
+  },
+  {
+   "item": "Adjustable tapered roller bearing end play (typical)",
+   "value": "0.001 to 0.005 inch"
+  },
+  {
+   "item": "Passenger car lug nut torque (typical)",
+   "value": "About 80 to 110 lb-ft"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "What ruins a clockspring during steering gear work?",
+   "back": "Letting the steering wheel spin while the shaft is disconnected. Lock the wheel first."
+  },
+  {
+   "area": "A",
+   "front": "Steering effort changes twice per wheel revolution. What do you suspect?",
+   "back": "A binding U-joint in the intermediate shaft."
+  },
+  {
+   "area": "A",
+   "front": "In what order is a recirculating-ball gear adjusted?",
+   "back": "Worm bearing preload first, then sector lash with the gear centered."
+  },
+  {
+   "area": "A",
+   "front": "Pump pressure is normal with the tester valve closed but low at the steering stops. What is bad?",
+   "back": "The steering gear is leaking internally."
+  },
+  {
+   "area": "A",
+   "front": "What does foamy power steering fluid with no external leak suggest?",
+   "back": "Air drawn in on the supply side of the pump."
+  },
+  {
+   "area": "A",
+   "front": "What can an overtight rack yoke cause?",
+   "back": "Binding, heavy steering and poor return to center."
+  },
+  {
+   "area": "A",
+   "front": "New EPS assembly steers to one side by itself. What was missed?",
+   "back": "Torque sensor zero-point calibration."
+  },
+  {
+   "area": "A",
+   "front": "What does an idler arm at the wrong height cause?",
+   "back": "Bump steer, because the center link is not level."
+  },
+  {
+   "area": "B",
+   "front": "Which parts set ride height?",
+   "back": "Springs: coil, leaf, torsion bar or air. Not conventional shocks or stabilizer bars."
+  },
+  {
+   "area": "B",
+   "front": "Where do you support the vehicle to unload a ball joint when the spring sits on the lower arm?",
+   "back": "Under the lower control arm, as close to the ball joint as possible."
+  },
+  {
+   "area": "B",
+   "front": "How is a wear-indicator ball joint checked?",
+   "back": "With the vehicle's weight on its wheels."
+  },
+  {
+   "area": "B",
+   "front": "When do you torque bonded rubber bushings?",
+   "back": "With the suspension at normal ride height."
+  },
+  {
+   "area": "B",
+   "front": "A wheel bearing growl gets louder when steering left. Which side?",
+   "back": "Usually the right side, because a left turn loads it."
+  },
+  {
+   "area": "B",
+   "front": "What does a broken stabilizer bar link cause?",
+   "back": "A clunk on one-wheel bumps and more body roll. Ride height stays normal."
+  },
+  {
+   "area": "B",
+   "front": "What locates an axle on a leaf spring?",
+   "back": "The center bolt head, with the U-bolts clamping the axle in place."
+  },
+  {
+   "area": "B",
+   "front": "What must be done before lifting a vehicle with air suspension?",
+   "back": "Turn the system off or put it in service or jack mode."
+  },
+  {
+   "area": "C",
+   "front": "Which way does a vehicle pull with uneven camber?",
+   "back": "Toward the side with more positive camber."
+  },
+  {
+   "area": "C",
+   "front": "Which way does a vehicle pull with uneven caster?",
+   "back": "Toward the side with less positive caster."
+  },
+  {
+   "area": "C",
+   "front": "SAI and camber are wrong but the included angle is right. What does it mean?",
+   "back": "The mounting points moved, such as a strut tower, cradle or control arm. The knuckle is not bent."
+  },
+  {
+   "area": "C",
+   "front": "SAI is right but camber and included angle are wrong. What does it mean?",
+   "back": "Bent spindle, knuckle or strut."
+  },
+  {
+   "area": "C",
+   "front": "Toe is right but toe-out on turns is wrong. What is the cause?",
+   "back": "A bent steering arm."
+  },
+  {
+   "area": "C",
+   "front": "What is memory steer?",
+   "back": "A pull toward the last direction turned, caused by a binding steering or suspension part."
+  },
+  {
+   "area": "C",
+   "front": "How does raising the rear of a vehicle affect front caster?",
+   "back": "It reduces positive caster."
+  },
+  {
+   "area": "C",
+   "front": "Which alignment angle is set last?",
+   "back": "Front toe, with the steering wheel centered."
+  },
+  {
+   "area": "D",
+   "front": "What causes feathered tread ribs?",
+   "back": "Incorrect toe."
+  },
+  {
+   "area": "D",
+   "front": "What causes cupped tires?",
+   "back": "Weak shocks or struts, loose parts or wheel imbalance."
+  },
+  {
+   "area": "D",
+   "front": "What does swapping the front tires side to side tell you?",
+   "back": "If the pull changes direction, a tire is the cause."
+  },
+  {
+   "area": "D",
+   "front": "What does a TPMS light that flashes, then stays on, mean?",
+   "back": "A fault in the TPMS itself, such as a dead sensor."
+  },
+  {
+   "area": "D",
+   "front": "Which tire ratings must a replacement meet or exceed?",
+   "back": "Load index and speed rating."
+  },
+  {
+   "area": "D",
+   "front": "What does indirect TPMS measure?",
+   "back": "Differences in wheel speed from the ABS sensors, not actual pressure."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a4-001",
+   "area": "A",
+   "q": "With the front wheels off the ground, the effort to turn the steering wheel alternates from light to heavy twice in every revolution. Technician A says that a binding intermediate shaft U-joint could be the cause. Technician B says that a slipping power steering belt could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A binding U-joint goes through two tight spots per shaft revolution, so the effort rises and falls twice each turn. A slipping belt gives heavy effort under high load, not a pattern tied to shaft rotation."
+  },
+  {
+   "id": "a4-002",
+   "area": "A",
+   "q": "A driver airbag module must be removed to replace the clockspring. Technician A says that the battery should be disconnected and the specified waiting time allowed before unplugging the module. Technician B says that the removed module should be set on the bench with its trim cover facing up. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The wait lets the backup capacitors discharge. Laying the module trim cover up leaves room for the bag to expand if it deploys, instead of launching the module."
+  },
+  {
+   "id": "a4-003",
+   "area": "A",
+   "q": "A rack and pinion gear was just replaced. Soon after the first full-lock turn, the airbag warning light came on and the horn and steering wheel switches quit working. What is the MOST likely cause?",
+   "choices": [
+    "The steering wheel was rotated while the shaft was disconnected",
+    "The intermediate shaft pinch bolt was left loose at the pinion",
+    "The front toe was set with the steering wheel off center",
+    "The battery was disconnected while the rack was being replaced"
+   ],
+   "answer": 0,
+   "why": "If the wheel turns while the shaft is disconnected, the clockspring loses its center position and its ribbon tears near full lock. The airbag, horn and switch circuits all pass through it."
+  },
+  {
+   "id": "a4-004",
+   "area": "A",
+   "q": "A column-mounted electric power steering assembly was replaced. The vehicle now steers itself gently to the left whenever the driver releases the wheel, even on a lift with the engine running. No parts are binding and no DTCs are stored. What should be done next?",
+   "choices": [
+    "Adjust the left tie rod to correct the pull",
+    "Perform the torque sensor zero-point calibration",
+    "Cross-rotate the front tires and road test again",
+    "Replace the steering angle sensor and clockspring"
+   ],
+   "answer": 1,
+   "why": "If the torque sensor's zero point was not learned, the module sees driver effort that is not there and commands assist. Tire or toe changes cannot cure self-steer that happens with the wheels off the ground."
+  },
+  {
+   "id": "a4-005",
+   "area": "A",
+   "q": "A recirculating-ball steering gear needs both of its adjustments set. Technician A says that the sector lash should be set first and the worm bearing preload last. Technician B says that the sector lash should be set with the gear turned against one of its stops. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Worm bearing preload is set first, with the sector lash backed off. Sector lash is then set with the gear centered, where the mesh is tightest; setting it off center would make the gear bind when centered."
+  },
+  {
+   "id": "a4-006",
+   "area": "A",
+   "q": "When the left outer clamp is loosened on a hydraulic rack and pinion gear, power steering fluid runs out of the bellows boot. What is the correct conclusion?",
+   "choices": [
+    "The boot's breather tube is blocked",
+    "The reservoir return hose is leaking",
+    "The rack's internal end seal is leaking",
+    "The inner tie rod socket lost its lubricant"
+   ],
+   "answer": 2,
+   "why": "The boot should hold no hydraulic fluid. Fluid inside means it passed a rack end seal, so the rack needs replacement or resealing. A new boot would only hide the leak."
+  },
+  {
+   "id": "a4-007",
+   "area": "A",
+   "q": "A gauge and shutoff valve are installed in the power steering pressure hose. With the fluid hot, the engine idling, the valve open and the wheels straight ahead, pressure is 250 psi. The specification is 125 psi maximum. Which of these could be the cause?",
+   "choices": [
+    "Worn pump vanes and rotor",
+    "A pump relief valve stuck open",
+    "A glazed and slipping pump belt",
+    "A restricted return hose"
+   ],
+   "answer": 3,
+   "why": "High pressure with no steering load means the fluid is meeting resistance downstream, such as a kinked or collapsed return hose. Worn vanes, an open relief valve or a slipping belt lower pressure."
+  },
+  {
+   "id": "a4-008",
+   "area": "A",
+   "q": "A power steering pump groans and the fluid in the reservoir is foamy. There are no external leaks, and the fluid level rises noticeably when the engine is shut off. What is the MOST likely cause?",
+   "choices": [
+    "Air entering at the pump supply hose connection",
+    "A pressure hose leaking slightly at its crimp",
+    "Excessive clearance at the rack support yoke",
+    "An internal leak past the rack piston seal"
+   ],
+   "answer": 0,
+   "why": "The supply side runs below atmospheric pressure, so a loose clamp or bad O-ring can draw in air without dripping. Aerated fluid foams, groans, and changes level when the pump stops."
+  },
+  {
+   "id": "a4-009",
+   "area": "A",
+   "q": "Air must be bled from a hydraulic power steering system after a pump replacement. Technician A says that the steering wheel should be held firmly against each stop for 30 seconds to force the air out. Technician B says that the wheel can be turned slowly from side to side with the front wheels raised, rechecking the fluid level often. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Slow turns with the tires unloaded purge air without churning it into the fluid. Holding the wheel at the stop puts the pump on relief, which quickly overheats the fluid and pump."
+  },
+  {
+   "id": "a4-010",
+   "area": "A",
+   "q": "After a power steering pump replacement, the new serpentine belt chirps and one edge is fraying. The belt is the correct part and the tensioner works normally. What should be checked first?",
+   "choices": [
+    "Maximum output pressure of the pump",
+    "Press-on depth of the pump pulley",
+    "Bearing noise in the generator",
+    "Wear at the tensioner pivot stop"
+   ],
+   "answer": 1,
+   "why": "The pulley is moved from the old pump and pressed onto the new shaft. If it is not at the specified depth, it sits out of plane with the others, causing chirp and edge wear."
+  },
+  {
+   "id": "a4-011",
+   "area": "A",
+   "q": "A truck with parallelogram steering linkage has a worn idler arm. Technician A says that vertical looseness at the idler arm can let toe change and cause wander. Technician B says that mounting the new idler arm at the wrong height can cause bump steer. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The idler arm holds the center link level and at the right height. Looseness changes toe as the truck moves, and a center link that is not level makes the two tie rods swing through different arcs."
+  },
+  {
+   "id": "a4-012",
+   "area": "A",
+   "q": "All of the following can cause excessive steering wheel free play on a vehicle with rack and pinion steering EXCEPT:",
+   "choices": [
+    "loose bushings where the rack mounts to the cradle.",
+    "a worn flexible coupling on the steering shaft.",
+    "an overtightened rack support yoke adjuster.",
+    "looseness in an inner tie rod ball socket."
+   ],
+   "answer": 2,
+   "why": "Too much yoke preload makes the steering bind and return poorly; it does not add play. The other three each put lost motion between the steering wheel and the road wheels."
+  },
+  {
+   "id": "a4-013",
+   "area": "A",
+   "q": "A vehicle with rack-mounted electric power steering has normal assist at first. Effort increases after several minutes of repeated parking maneuvers, then returns to normal after the vehicle sits. No DTCs are stored. Technician A says that a failed torque sensor is the most likely cause. Technician B says that the module may be limiting motor current to protect the system from heat. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Electric steering systems cut motor current as the motor and module heat up and restore it once they cool. A failed torque sensor would normally set a DTC and would not recover in step with temperature."
+  },
+  {
+   "id": "a4-014",
+   "area": "A",
+   "q": "A hydraulic power steering system uses an electronic control valve that defaults to full assist when its solenoid is not energized. The driver says the steering is too light at highway speed but normal when parking. Which of these could be the cause?",
+   "choices": [
+    "A slipping power steering pump belt",
+    "A pump flow control valve stuck open",
+    "A kinked power steering pressure hose",
+    "An open in the solenoid control circuit"
+   ],
+   "answer": 3,
+   "why": "With an open circuit the solenoid is never energized, so the system stays at full assist at all speeds. The other faults reduce assist and would be felt most when parking."
+  },
+  {
+   "id": "a4-015",
+   "area": "A",
+   "q": "After a front collision, a vehicle steers normally. Its energy-absorbing steering column measures 1/2 inch shorter than specified, and the plastic shear pins in the column are broken. What should the technician do?",
+   "choices": [
+    "Replace the steering column assembly",
+    "Pull the column back out and install new pins",
+    "Reuse the column if the steering turns freely",
+    "Weld the column jacket at the specified length"
+   ],
+   "answer": 0,
+   "why": "Once the column has collapsed even partly, its energy-absorbing parts are used up and cannot be restored. It must be replaced even if it still steers."
+  },
+  {
+   "id": "a4-016",
+   "area": "B",
+   "q": "A front suspension uses lower ball joints with built-in wear indicators. How should the vehicle be positioned to read the indicators?",
+   "choices": [
+    "With the frame lifted and the wheels hanging",
+    "With the tires on the floor carrying its weight",
+    "With jacks placed under both lower control arms",
+    "With the stabilizer bar links disconnected"
+   ],
+   "answer": 1,
+   "why": "These wear indicators are designed to be read with the joint under normal load, so the vehicle stays on its wheels. Raising it changes the load and moves the indicator."
+  },
+  {
+   "id": "a4-017",
+   "area": "B",
+   "q": "On a front-wheel-drive car with MacPherson struts, a spring twang is heard when the wheel is turned while parked, and the steering does not return well after a turn. Technician A says that a seized upper strut bearing could be the cause. Technician B says that a broken stabilizer bar link could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "When the strut bearing seizes, the coil spring winds up and then releases as the strut turns, causing the twang and poor return. A broken stabilizer link clunks over bumps and does not resist steering."
+  },
+  {
+   "id": "a4-018",
+   "area": "B",
+   "q": "A pickup with front torsion bars sits 1 inch low at the left front. No suspension parts are worn or damaged. Technician A says that the left and right torsion bars can be switched to even out the height. Technician B says that the height should be corrected at the torsion bar adjuster before the wheels are aligned. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Height is set at the torsion bar adjuster, and since height changes camber and caster it is done before alignment. Torsion bars are made to twist in one direction and must not be swapped."
+  },
+  {
+   "id": "a4-019",
+   "area": "B",
+   "q": "A growling noise starts at about 35 mph and follows vehicle speed. It gets louder when the vehicle is steered to the left and fades when it is steered to the right. What is the MOST likely cause?",
+   "choices": [
+    "A worn left front wheel bearing",
+    "A cupped tire at the left rear",
+    "A worn right front wheel bearing",
+    "A loose left front strut mount"
+   ],
+   "answer": 2,
+   "why": "Steering left shifts weight to the right side, which loads the right bearing and makes a worn one louder. A left bearing would get louder in a right turn."
+  },
+  {
+   "id": "a4-020",
+   "area": "B",
+   "q": "The left rear corner of a vehicle with four-corner air suspension drops overnight. It returns to normal height shortly after the engine is started. What is the MOST likely cause?",
+   "choices": [
+    "A seized air compressor motor",
+    "A failed compressor relay",
+    "A leaking rear shock absorber",
+    "A leaking left rear air spring"
+   ],
+   "answer": 3,
+   "why": "Only one corner loses height and the system can refill it, so the compressor and relay work and air is leaking at that corner. A compressor fault would prevent recovery, and a shock does not set ride height."
+  },
+  {
+   "id": "a4-021",
+   "area": "B",
+   "q": "An air spring must be replaced on a vehicle with electronically controlled air suspension. Technician A says that the system should be turned off or put in service mode before the vehicle is raised. Technician B says that the air pressure in the spring should be released before the spring is removed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "If left active, the system can vent or fill springs while the vehicle is in the air. Air springs hold enough pressure to cause injury, so the pressure is released first."
+  },
+  {
+   "id": "a4-022",
+   "area": "B",
+   "q": "A pickup with rear leaf springs goes down the road at an angle. The wheelbase is 5/8 inch shorter on the left than on the right, and the frame measures straight. What should be inspected first?",
+   "choices": [
+    "The center bolt in the left rear spring pack",
+    "The shock absorber mounts on the rear axle",
+    "The jounce bumpers above the rear axle",
+    "The stabilizer bar links at the rear axle"
+   ],
+   "answer": 0,
+   "why": "The center bolt head locates the axle on the spring. If it shears, the axle can slide along the spring and change the wheelbase on that side. Shocks, bumpers and stabilizer links do not position the axle."
+  },
+  {
+   "id": "a4-023",
+   "area": "B",
+   "q": "New lower control arms with bonded rubber bushings are being installed. When should the pivot bolts be tightened to final torque?",
+   "choices": [
+    "With the control arms hanging at full droop",
+    "With the suspension at normal ride height",
+    "With the suspension held at full compression",
+    "With the coil springs removed from the arms"
+   ],
+   "answer": 1,
+   "why": "Bonded bushings twist instead of sliding. Tightening them at ride height puts the rubber's relaxed point in the middle of its travel; otherwise it stays twisted, tears early and can affect ride height."
+  },
+  {
+   "id": "a4-024",
+   "area": "B",
+   "q": "A vehicle with coil springs and conventional shock absorbers sits 1 inch below specification at the right rear. The tires match and the vehicle is unloaded. Technician A says that a weak right rear shock absorber could be the cause. Technician B says that a broken right rear stabilizer bar link could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The springs hold the vehicle up. Conventional shocks only damp motion and the stabilizer bar only resists roll, so look for a sagged or broken spring, a missing insulator or a bent mount."
+  },
+  {
+   "id": "a4-025",
+   "area": "B",
+   "q": "The front suspension of a car bottoms out on moderate bumps. Which of these is the LEAST likely cause?",
+   "choices": [
+    "Sagging front coil springs",
+    "A missing jounce bumper",
+    "Worn stabilizer bar frame bushings",
+    "Struts with no damping left"
+   ],
+   "answer": 2,
+   "why": "Stabilizer bushings affect body roll and cause noise but carry no weight when both wheels move together. Weak springs, missing bumpers and dead struts all allow hard bottoming."
+  },
+  {
+   "id": "a4-026",
+   "area": "B",
+   "q": "A press-in front wheel bearing with a built-in magnetic encoder was replaced. The bearing is quiet, but now there is no speed signal from that wheel. The sensor and its wiring test good. What is the MOST likely cause?",
+   "choices": [
+    "The axle nut was tightened to slightly less than its specified final torque",
+    "The snap ring was installed with its gap facing the wheel speed sensor",
+    "The hub flange was not resurfaced before the new bearing was pressed in",
+    "The bearing was installed with its encoder facing away from the sensor"
+   ],
+   "answer": 3,
+   "why": "The encoder is a magnetized ring on one side of the bearing. Installed backward, it is too far away for the sensor to read, though the bearing still runs quietly."
+  },
+  {
+   "id": "a4-027",
+   "area": "B",
+   "q": "A front-wheel-drive car has a single clunk from the front on hard acceleration and again on braking. Technician A says that loose subframe mounting bolts could be the cause. Technician B says that a torn lower control arm rear bushing could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Acceleration and braking push the suspension in opposite directions. A loose subframe or a torn control arm bushing lets parts shift and clunk each time the force reverses."
+  },
+  {
+   "id": "a4-028",
+   "area": "B",
+   "q": "After a 3-inch suspension lift was installed on a truck with a solid front axle and coil springs, the axle sits about 3/4 inch to one side of the frame. All parts are tight. What is needed to correct this?",
+   "choices": [
+    "A track bar of the correct length or a relocated mount",
+    "A longer steering damper with new mounting brackets for it",
+    "New stabilizer bar links that match the added height",
+    "Adjustment of the drag link to center the steering wheel"
+   ],
+   "answer": 0,
+   "why": "The track bar locates the axle side to side. Lifting the body makes the bar's angle steeper and pulls the axle sideways, so its length or mount must change. The drag link only centers the steering."
+  },
+  {
+   "id": "a4-029",
+   "area": "B",
+   "q": "A strut assembly is on the bench so that the strut can be replaced and the coil spring reused. Technician A says that the upper rod nut should be removed before a compressor is put on the spring. Technician B says that the spring is safe to handle once the rod nut has been loosened two turns. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The rod nut holds back the force of the compressed spring. The spring must be compressed until it is free of its seats before the nut is loosened at all, or the parts can fly apart."
+  },
+  {
+   "id": "a4-030",
+   "area": "B",
+   "q": "The rear of a car with independent rear suspension seems to steer by itself when the driver lifts off the throttle in a curve. Tires and pressures are correct. What should be inspected first?",
+   "choices": [
+    "The rear spring insulators",
+    "The rear toe link bushings",
+    "The rear jounce bumpers",
+    "The rear upper shock mounts"
+   ],
+   "answer": 1,
+   "why": "Worn toe link bushings let rear toe change as the load reverses, which steers the rear of the car. Insulators, jounce bumpers and shock mounts do not control toe."
+  },
+  {
+   "id": "a4-031",
+   "area": "C",
+   "q": "A vehicle drifts left on a flat road. Readings are: camber +0.2 degree on both sides; caster +3.5 degrees left and +4.5 degrees right; total toe within specification. Maximum cross-caster is 0.5 degree. Swapping the front tires made no difference. What is the MOST likely cause?",
+   "choices": [
+    "The positive camber on both sides",
+    "The total toe setting at the front",
+    "The caster difference between sides",
+    "Radial pull from the left front tire"
+   ],
+   "answer": 2,
+   "why": "A vehicle tends to pull toward the side with less positive caster, and here the left is a full degree lower. Equal camber cancels out, and the tire swap ruled out the tires."
+  },
+  {
+   "id": "a4-032",
+   "area": "C",
+   "q": "Front camber is +1.0 degree on the left and 0.0 degree on the right. Caster is +3.0 degrees on both sides. Technician A says that these readings would tend to pull the vehicle to the left. Technician B says that adding positive caster on the left side would make that pull worse. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A vehicle pulls toward the side with more positive camber, here the left. More positive caster on the left would tend to lead the vehicle right, which works against the camber pull."
+  },
+  {
+   "id": "a4-033",
+   "area": "C",
+   "q": "A vehicle with MacPherson struts has a left camber of -1.5 degrees, SAI of 14.5 degrees and included angle of 13.0 degrees. Specifications are camber 0.0, SAI 13.0 and included angle 13.0 degrees. Which of these could be the cause?",
+   "choices": [
+    "A bent wheel spindle",
+    "A bent strut housing",
+    "A bent steering arm",
+    "A strut tower pushed inward"
+   ],
+   "answer": 3,
+   "why": "SAI and camber changed by equal and opposite amounts, so the knuckle and strut still have their correct shape but the steering axis is tilted. A bent spindle or strut would change the included angle."
+  },
+  {
+   "id": "a4-034",
+   "area": "C",
+   "q": "After a side impact, a strut-equipped vehicle has front camber of -1.2 degrees on the left and +1.2 degrees on the right. The specification is 0.0 plus or minus 0.5 degree. Technician A says that the front cradle may have shifted toward the left side. Technician B says that the cradle position should be checked against its alignment holes or reference points before camber is corrected. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Moving the cradle left pushes the left lower ball joint out and pulls the right one in, giving opposite camber errors. Repositioning the cradle fixes the cause at both wheels."
+  },
+  {
+   "id": "a4-035",
+   "area": "C",
+   "q": "A car drives straight with its steering wheel off center, although front toe was just set with the wheel centered. Rear toe is +0.30 degree left and -0.10 degree right; the specification is +0.10 plus or minus 0.10 degree per wheel. What should be done?",
+   "choices": [
+    "Set each rear toe to specification, then reset front toe",
+    "Leave the rear alone because its total toe is in range",
+    "Remove the steering wheel and reinstall it one spline over",
+    "Turn both front tie rods equally until the wheel is centered"
+   ],
+   "answer": 0,
+   "why": "Total rear toe looks acceptable, but the uneven individual values create a thrust angle, and the driver steers to offset it. Rear toe comes first because the front is aligned to the rear thrust line."
+  },
+  {
+   "id": "a4-036",
+   "area": "C",
+   "q": "The right front wheel has 3/4 inch of setback after the vehicle hit a curb hard. Technician A says that a bent lower control arm or a shifted cradle could be the cause. Technician B says that adjusting front toe will correct the setback. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Setback means one wheel sits behind the other, so something holding the wheel fore and aft has moved. Toe adjustment only steers the wheels and does not move either one back into place."
+  },
+  {
+   "id": "a4-037",
+   "area": "C",
+   "q": "A vehicle darts to one side each time the front suspension hits a bump. Toe is correct at ride height but changes sharply as the suspension moves. Technician A says that setting static toe to the maximum toe-in specification will correct the problem. Technician B says that increasing positive caster on both sides will correct the problem. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "This is bump steer: the tie rods and control arms swing through mismatched arcs. The repair is to correct the steering linkage or rack height, or the bent part causing it. Static settings do not change the arcs."
+  },
+  {
+   "id": "a4-038",
+   "area": "C",
+   "q": "After new outer tie rod ends were installed, a vehicle pulls right after a right turn and pulls left after a left turn. Technician A says that a dragging right front brake could be the cause. Technician B says that too much side-to-side camber difference could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A pull that follows the last turn is memory steer, caused by binding in a steering joint, strut bearing or the steering gear. A dragging brake or a camber split pulls the same way every time."
+  },
+  {
+   "id": "a4-039",
+   "area": "C",
+   "q": "After a four-wheel alignment that included centering the steering wheel, the stability control warning light comes on during the road test. The alignment readings are all within specification. Technician A says that the light shows that front toe was set incorrectly. Technician B says that the steering angle sensor may need to be reset or relearned. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Changing the straight-ahead steering wheel position can leave the steering angle sensor disagreeing with the yaw and wheel speed signals. Toe is known to be in specification."
+  },
+  {
+   "id": "a4-040",
+   "area": "C",
+   "q": "An alignment corrected a large thrust angle on a car with a forward-facing camera and radar. Service information calls for sensor calibration after any thrust angle correction. Which of these describes the correct procedure?",
+   "choices": [
+    "Calibrate before the alignment, then clear any codes stored during the work",
+    "Calibrate after the alignment, with tire pressure and ride height correct",
+    "Calibrate only if a driver-assist warning light comes on at a later time",
+    "Calibrate with the front wheels raised so that they can turn freely"
+   ],
+   "answer": 1,
+   "why": "The sensors are aimed relative to the vehicle's thrust line and height, so those must be correct first. Aim can be wrong without setting a code or warning light."
+  },
+  {
+   "id": "a4-041",
+   "area": "C",
+   "q": "During an alignment pre-check, the left front ride height is 1 1/4 inches below specification, and left camber and caster are out of range. What should the technician do next?",
+   "choices": [
+    "Set camber and caster as close to specification as possible",
+    "Adjust front toe first and then recheck the camber",
+    "Find and correct the cause of the low ride height",
+    "Install an offset bushing kit to restore the left camber"
+   ],
+   "answer": 2,
+   "why": "Control arm angles, and so camber and caster, change with ride height. Adjusting around a sagged spring hides the fault, and the settings will be wrong once it is repaired."
+  },
+  {
+   "id": "a4-042",
+   "area": "C",
+   "q": "A car tracks straight with its steering wheel turned slightly left. Total front toe is correct, the thrust angle is zero, and the gear is centered when the wheel is centered. How should the tie rods be adjusted?",
+   "choices": [
+    "Left wheel toward toe-in, right wheel toward toe-out, equally",
+    "Both front wheels toward toe-in by the same amount",
+    "Both front wheels toward toe-out by the same amount",
+    "Left wheel toward toe-out, right wheel toward toe-in, equally"
+   ],
+   "answer": 3,
+   "why": "With the steering wheel centered, the road wheels now point right. Steering both left means toe-out at the left wheel and equal toe-in at the right, which keeps total toe the same."
+  },
+  {
+   "id": "a4-043",
+   "area": "C",
+   "q": "A front-wheel-drive car pulls to the right only under hard acceleration and tracks straight when coasting or cruising. Which of these is the MOST likely cause?",
+   "choices": [
+    "A collapsed engine mount",
+    "A right front tire with conicity",
+    "Low caster on both front wheels",
+    "A dragging right front caliper"
+   ],
+   "answer": 0,
+   "why": "A collapsed mount lets the powertrain shift, making the halfshaft angles unequal, and that produces torque steer under load. Tire conicity and a dragging caliper would also pull at a steady cruise."
+  },
+  {
+   "id": "a4-044",
+   "area": "C",
+   "q": "The owner raised the rear of a vehicle 2 inches with spacers and left the front at stock height. It now wanders at highway speed and the steering returns poorly after turns. What is the MOST likely cause?",
+   "choices": [
+    "Increased positive caster",
+    "Reduced positive caster",
+    "Excessive negative camber",
+    "Reduced toe-out on turns"
+   ],
+   "answer": 1,
+   "why": "Raising the rear tips the steering axis forward, taking away positive caster. Less caster means less straight-line stability and weaker return; more caster would do the opposite."
+  },
+  {
+   "id": "a4-045",
+   "area": "D",
+   "q": "A car drifts to the right. After the two front tires are swapped side to side, it drifts to the left. Technician A says that uneven front caster could be the cause. Technician B says that conicity in one of the front tires could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The drift changed direction when the tires moved, so it belongs to a tire. A caster problem stays with the vehicle and would have kept the drift to the right."
+  },
+  {
+   "id": "a4-046",
+   "area": "D",
+   "q": "A wheel and tire assembly has 0.070 inch of radial runout; the limit is 0.050 inch. With the tire removed, the wheel's bead seats measure 0.010 inch and the hub is within specification. What should be tried first?",
+   "choices": [
+    "Add weights until the radial runout is cancelled",
+    "Replace the hub and bearing assembly",
+    "Reposition the tire 180 degrees on the wheel",
+    "Replace the wheel and reuse the tire"
+   ],
+   "answer": 2,
+   "why": "Match-mounting can put the tire's high spot over the wheel's low spot and bring the assembly within limits; if not, replace the tire. Balance weights offset mass, not an out-of-round shape."
+  },
+  {
+   "id": "a4-047",
+   "area": "D",
+   "q": "A truck specifies 35 psi in front and 42 psi at the rear. After a tire rotation and pressure adjustment, the display for a direct TPMS shows 42 psi in front and 35 psi at the rear. A gauge confirms that the actual pressures are correct. What is needed?",
+   "choices": [
+    "New sensors in all four wheels",
+    "A reset of the tire size in the module",
+    "New valve cores and sealing caps",
+    "A sensor location relearn"
+   ],
+   "answer": 3,
+   "why": "The sensors read correctly but moved to new positions in the rotation, so the module still shows them at the old ones. A relearn matches each sensor ID to its new location."
+  },
+  {
+   "id": "a4-048",
+   "area": "D",
+   "q": "A vehicle has directional tires of the same size at all four positions. Technician A says that the tires can be moved front to rear on the same side. Technician B says that the tires can be crossed side to side without being remounted on the wheels. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Directional tires must roll in the direction of the sidewall arrow. Front-to-rear movement on one side keeps that direction; crossing sides reverses it unless the tires are dismounted and turned around."
+  },
+  {
+   "id": "a4-049",
+   "area": "D",
+   "q": "A front tire has cupped, scalloped dips spaced around the tread. Inflation and alignment are within specification. What is the MOST likely cause?",
+   "choices": [
+    "A worn strut that no longer controls wheel bounce",
+    "Long-term driving with too much air in the tires",
+    "Repeated hard cornering on dry pavement surfaces",
+    "Infrequent rotation between front and rear axles"
+   ],
+   "answer": 0,
+   "why": "Cupping comes from the tire hopping instead of staying pressed to the road, typically due to weak damping, looseness or imbalance. Overinflation wears the center, and hard cornering wears the shoulders."
+  },
+  {
+   "id": "a4-050",
+   "area": "D",
+   "q": "The placard on an SUV lists P265/70R17 tires with a 113S service description. All of the replacement tires below are P265/70R17. Which one meets or exceeds the original load and speed ratings?",
+   "choices": [
+    "111T",
+    "115T",
+    "112H",
+    "115Q"
+   ],
+   "answer": 1,
+   "why": "The load index must be at least 113 and the speed rating at least S. 115T exceeds both. 111T and 112H carry less load, and Q is a lower speed rating than S."
+  }
+ ]
+}

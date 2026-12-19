@@ -1,0 +1,1248 @@
+{
+ "id": "a2",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This is more than half of the test. It covers road testing, fluid checks, stall and pressure tests, converter clutch faults, and electronic control diagnosis. Work from simple to complex: verify the concern, check fluid, scan for DTCs, then decide whether the fault is electrical, hydraulic or mechanical. Use an apply chart to find the part that all the bad gears share and the good gears do not.",
+   "topics": [
+    {
+     "title": "Fluid and first checks",
+     "points": [
+      "Check fluid level and condition before any other test. Use the range, temperature and method given in the service information.",
+      "Milky pink ATF means coolant or water has mixed in. Dark fluid with a burned smell means overheating and clutch wear.",
+      "Both high and low levels can aerate the fluid, which causes slipping and noise.",
+      "Identify the unit first: a torque converter automatic, a dual-clutch (DCT), a belt or chain CVT, or a hybrid drive. The fluids and tests differ.",
+      "Look for technical service bulletins and software updates before disassembly."
+     ]
+    },
+    {
+     "title": "Converter and stall diagnosis",
+     "points": [
+      "High stall speed means a clutch or band slips, or line pressure is low.",
+      "Low stall speed means the engine is weak or the stator one-way clutch slips.",
+      "A slipping stator gives a weak launch and normal cruising. A seized stator gives a normal launch, poor top speed and overheating.",
+      "Keep a stall test to about 5 seconds, cool the fluid in Neutral between tests, and do it only where the manufacturer allows it.",
+      "Converter slip is engine rpm minus turbine (input) rpm. Near zero means the converter clutch is fully applied.",
+      "Shudder that stops when the converter clutch is released points to the converter clutch. If it stays, look for an engine misfire."
+     ]
+    },
+    {
+     "title": "Hydraulic pressure and apply charts",
+     "points": [
+      "Low pressure in all ranges at idle that recovers with rpm points to a worn pump or internal leakage.",
+      "Low pressure in one range points to a leak in a circuit used only in that range.",
+      "High pressure in all ranges points to pressure control: the solenoid, its circuit or the regulator valve.",
+      "Normal line pressure does not prove that a clutch is good. Worn plates or a leaking piston seal after an orifice can still slip.",
+      "List the parts applied in each bad gear, then cross out the ones that also work in a good gear.",
+      "Stop/start units use an auxiliary electric pump or an accumulator to keep the launch clutch filled while the engine is off."
+     ]
+    },
+    {
+     "title": "Electronic control and OBD II",
+     "points": [
+      "Failsafe (limp) mode usually means one or two forward gears and full line pressure. Scan for DTCs and check TCM power and grounds first.",
+      "Actual gear ratio is input speed divided by output speed. A number higher than the commanded ratio means slip.",
+      "Two-trip faults store a pending DTC first, then a confirmed DTC with the MIL on.",
+      "Permanent DTCs cannot be cleared by a scan tool or by disconnecting the battery. The monitor must run and pass.",
+      "Low battery voltage, a bad ground or alternator ripple can cause several unrelated codes and odd shifts.",
+      "A bidirectional command that gives a click proves that the circuit works, not that oil flows through the valve."
+     ]
+    },
+    {
+     "title": "Circuit testing",
+     "points": [
+      "Voltage drop must be measured with current flowing.",
+      "Measure resistance with the part isolated and the power off. Connect an ammeter in series.",
+      "An NTC temperature sensor that is open reads very cold. A shorted one reads very hot.",
+      "Magnetic speed sensors make an AC signal that grows with speed. Hall-effect sensors need a supply and give a square wave.",
+      "A high-speed CAN bus reads about 60 ohms between CAN high and CAN low with the battery disconnected. 120 ohms means one terminator is missing."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Weak launch, normal at cruising speed",
+     "cause": "Slipping stator one-way clutch. Confirm with a stall test that reads low in all ranges on an engine that tests good."
+    },
+    {
+     "symptom": "Engine stalls at each stop in gear",
+     "cause": "Converter clutch stuck on. Check whether commanded off still gives near-zero slip, then check the solenoid and control valve."
+    },
+    {
+     "symptom": "Slips in two gears only",
+     "cause": "A clutch, band or seal common to those gears. Use the apply chart, then do pressure and air tests."
+    },
+    {
+     "symptom": "Whine in all ranges that follows engine speed",
+     "cause": "Pump or converter, or a restricted filter. Check fluid level and line pressure."
+    },
+    {
+     "symptom": "Whine in lower gears that stops in direct drive",
+     "cause": "Planetary gears. They do not mesh under load when the set is locked as a unit."
+    },
+    {
+     "symptom": "All shifts harsh",
+     "cause": "High line pressure from an open pressure control solenoid circuit, or failsafe mode. Compare commanded and actual current."
+    },
+    {
+     "symptom": "Slow engagement only after sitting overnight",
+     "cause": "Converter drain-back through worn clearances or a bad check valve. Compare the first start with a hot restart."
+    },
+    {
+     "symptom": "Starts in a high gear with no shifts",
+     "cause": "Failsafe mode or a TCM with no power. Check communication, fuses, power and ground."
+    }
+   ],
+   "traps": [
+    "Assuming a shudder is always the converter clutch. An engine misfire feels almost the same; turn the converter clutch off and see whether it stays.",
+    "Condemning a transmission because of an internal part before checking fluid, DTCs, power, grounds and software.",
+    "Reading high stall as a good sign. High stall means slip; low stall means a weak engine or a slipping stator.",
+    "Thinking that clearing codes also clears permanent DTCs. Only a passed monitor does."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers work done with the transmission still in the vehicle: linkage, range sensor, seals, mounts, cooler, valve body, servos, accumulators, electrical parts and fluid service. Questions often give a fault that appeared right after a repair, so ask what that job could have disturbed.",
+   "topics": [
+    {
+     "title": "Linkage, range sensor and mounts",
+     "points": [
+      "Adjust the shift cable first, then the range sensor, in the position given by the manufacturer, often Neutral.",
+      "The engine must crank only in Park and Neutral.",
+      "A cable that is out of adjustment can place the manual valve between ranges, which lowers pressure and burns clutches.",
+      "Tighten mounts with the powertrain settled in its natural position, so that the rubber is not twisted.",
+      "A broken mount can cause a clunk on engagement and can pull on cables and half-shafts."
+     ]
+    },
+    {
+     "title": "Valve body service",
+     "points": [
+      "Work clean. Keep valves, springs and check balls in order, and note each check ball location.",
+      "A clean, dry steel valve should fall through its bore under its own weight.",
+      "Compare new gaskets with the old ones and with the spacer plate, since similar gaskets can have different holes.",
+      "Tighten bolts in sequence with a torque wrench, usually in lb-in.",
+      "A missing check ball often makes one shift harsh. A worn bore makes a shift slip or a converter clutch fail to hold.",
+      "Vacuum testing of valve bores finds wear that cannot be seen."
+     ]
+    },
+    {
+     "title": "Servos, accumulators and bands",
+     "points": [
+      "A servo applies a band. A leaking servo seal makes that band slip.",
+      "An accumulator cushions a shift. If its piston sticks, the shift is harsh; if its seal leaks, the shift is soft or flares.",
+      "Band adjustment: tighten the screw to the specified torque, back off the specified turns, hold the screw and tighten the locknut.",
+      "A band with too little clearance drags. One with too much clearance applies late or slips.",
+      "A worn pin bore needs a sleeve or a new case. New piston seals will not fix it."
+     ]
+    },
+    {
+     "title": "Cooler, fluid and seals",
+     "points": [
+      "Check cooler flow as well as condition. A common guideline is about 1 quart in 20 seconds at idle.",
+      "Measure flow before and after the cooler to find which side is restricted.",
+      "Units without a dipstick are checked at a level plug, with the vehicle level, the engine running and the fluid in a stated temperature range.",
+      "Use only the specified fluid. CVT, DCT and automatic fluids are not interchangeable.",
+      "A plugged vent or a worn bushing will ruin a new seal. Find the reason for the first leak.",
+      "Fine gray film in the pan is normal wear. Metal chips or thick black debris are not."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Cranks in Neutral but not in Park",
+     "cause": "Shift cable or range sensor out of adjustment. Compare scan tool range data with the lever position."
+    },
+    {
+     "symptom": "One shift harsh after valve body service",
+     "cause": "Missing or misplaced check ball, wrong gasket or stuck accumulator. Recheck against the diagram."
+    },
+    {
+     "symptom": "New rear seal leaks again",
+     "cause": "Worn extension bushing, damaged yoke or plugged vent. Check the yoke for up-and-down play."
+    },
+    {
+     "symptom": "Fluid overheats, shifts normal",
+     "cause": "Restricted cooler, thermal bypass valve stuck in bypass, or an engine cooling fault. Measure cooler flow and temperature drop."
+    },
+    {
+     "symptom": "Whine and slipping after a filter change",
+     "cause": "Low fluid, or a filter seal that is missing or damaged. Recheck the level, then remove the pan."
+    },
+    {
+     "symptom": "Solenoid does not work but tests good",
+     "cause": "Wiring, relay or driver fault. Measure voltage drop on both sides of the circuit with the solenoid commanded on."
+    }
+   ],
+   "traps": [
+    "Assuming no fluid at the level plug means the level is fine. It normally means the fluid is low.",
+    "Treating all fine material in the pan as failure. Judge the amount and type.",
+    "Replacing the starter when the engine cranks in one range but not the other."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers removal, bench inspection, measurement and installation. Expect questions on converter seating, flexplate failures, end play, clutch clearance, air tests, cooler cleaning and relearn steps. Know which way a selective part changes a measurement.",
+   "topics": [
+    {
+     "title": "Removal and installation",
+     "points": [
+      "Support the engine, mark the converter to the flexplate, and keep the converter pushed back in the housing.",
+      "Seat the converter fully on the bench. It must engage the input shaft splines, the stator support and the pump drive.",
+      "With the bell housing bolted up, the converter should still turn freely and slide forward a small amount to meet the flexplate.",
+      "Never use the bell housing bolts to pull the unit into place.",
+      "Missing or worn dowel pins cause misalignment, broken flexplates and front seal leaks.",
+      "Inspect the rear crankshaft seal and engine core plugs while the transmission is out."
+     ]
+    },
+    {
+     "title": "Coolers and relearn",
+     "points": [
+      "After a failure that made debris, flush or replace the cooler and lines, then check flow.",
+      "Some coolers with fine internal passages cannot be flushed clean and must be replaced.",
+      "A new TCM, valve body or solenoid body may need software, a calibration file or an ID number entered.",
+      "Reset the adaptive values and do the fast-learn or drive procedure after an overhaul.",
+      "Hold battery voltage steady with a programming power supply."
+     ]
+    },
+    {
+     "title": "Measurements",
+     "points": [
+      "Pump: check gear-to-cover, gear-to-crescent and outer gear-to-case clearance with a straightedge and feeler gauge.",
+      "Input shaft end play is measured with a dial indicator on the shaft and is set with a selective washer or shim.",
+      "Clutch pack clearance is measured with a feeler gauge or dial indicator and is set with a selective snap ring, pressure plate or steel plate.",
+      "Thicker selective parts reduce end play and clearance. Thicker shims raise tapered bearing preload.",
+      "Transaxle differential preload is checked by turning torque.",
+      "Replace a planetary carrier with blue pinions, loose pins or too much pinion end play."
+     ]
+    },
+    {
+     "title": "Clutches and one-way clutches",
+     "points": [
+      "Soak new friction plates in the specified ATF before assembly, commonly for 30 minutes or as stated.",
+      "Air test each clutch and servo with low, regulated, dry air. A good one gives a dull thud and holds.",
+      "A one-way clutch must lock in one direction and turn freely in the other. It can be installed backward.",
+      "Look for the root cause of a burned clutch: a seal, a check ball, a worn bore or low pressure.",
+      "Measure bushings and shaft journals. A worn bushing lets pressure and lubrication oil escape."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "No drive right after installation, with pump noise",
+     "cause": "Converter not seated and pump drive broken. Check line pressure, then remove the unit."
+    },
+    {
+     "symptom": "Flexplate cracks again and again",
+     "cause": "Missing dowels, wrong flexplate or bad converter pilot fit. Check alignment and crankshaft end play."
+    },
+    {
+     "symptom": "Front seal leaks soon after overhaul",
+     "cause": "Worn pump bushing, rough converter hub or misalignment. Inspect the hub and measure the bushing."
+    },
+    {
+     "symptom": "Harsh or flared shifts after overhaul with no DTCs",
+     "cause": "Adaptive values not reset or solenoid data not loaded. Do the relearn procedure."
+    },
+    {
+     "symptom": "Steady hiss during a clutch air test",
+     "cause": "Cut or rolled piston seal, or a bad sealing ring. Take the clutch apart and check the lips."
+    },
+    {
+     "symptom": "No reverse or wrong gears after assembly",
+     "cause": "One-way clutch fitted backward or a part left out. Compare free-turn direction with the manual."
+    }
+   ],
+   "traps": [
+    "Pulling a partly seated converter in with the bell housing bolts. It breaks the pump.",
+    "Choosing a thinner selective part to reduce clearance. Thicker parts reduce clearance.",
+    "Using full shop air pressure for clutch tests. It hides small leaks and can push seals out of place."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Stall test time",
+   "value": "About 5 seconds maximum at wide-open throttle"
+  },
+  {
+   "item": "Cooling time between stall tests",
+   "value": "Typical: 1 to 2 minutes in Neutral at about 1,000 rpm, or as the manual states"
+  },
+  {
+   "item": "Normal ATF operating temperature",
+   "value": "Typical: 175 to 200°F; some newer units run hotter by design"
+  },
+  {
+   "item": "Cooler flow",
+   "value": "Common guideline: at least 1 quart in 20 seconds at idle"
+  },
+  {
+   "item": "Clutch air test pressure",
+   "value": "Typical: 25 to 40 psi of clean, dry air"
+  },
+  {
+   "item": "Converter slip when fully applied",
+   "value": "Near 0 rpm; some systems hold a small controlled slip, typically 20 to 50 rpm"
+  },
+  {
+   "item": "High-speed CAN resistance",
+   "value": "About 60 ohms (two 120-ohm resistors in parallel), battery disconnected"
+  },
+  {
+   "item": "High-speed CAN voltage",
+   "value": "About 2.5 V on both lines when idle; about 3.5 V high and 1.5 V low when dominant"
+  },
+  {
+   "item": "Battery open-circuit voltage, full charge",
+   "value": "About 12.6 V"
+  },
+  {
+   "item": "Charging voltage",
+   "value": "Typical: 13.5 to 14.7 V; smart charging systems vary more"
+  },
+  {
+   "item": "Voltage drop on a ground",
+   "value": "Typical maximum: 0.1 V for a module ground, 0.2 V for a higher-current ground"
+  },
+  {
+   "item": "Open NTC sensor reading on a scan tool",
+   "value": "Typical: about -40°F"
+  },
+  {
+   "item": "Input shaft end play",
+   "value": "Varies by maker; often about 0.005 to 0.035 in."
+  },
+  {
+   "item": "Friction plate soak time",
+   "value": "Typical: at least 30 minutes in the specified ATF"
+  },
+  {
+   "item": "Gear ratio from speed sensors",
+   "value": "Input rpm divided by output rpm"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "High stall speed in Drive only: what is slipping?",
+   "back": "A clutch, band or one-way clutch used in Drive 1st but not in Reverse."
+  },
+  {
+   "area": "A",
+   "front": "Low stall speed in all ranges: two main causes?",
+   "back": "Low engine power, or a stator one-way clutch that slips."
+  },
+  {
+   "area": "A",
+   "front": "Slipping stator compared with a seized stator?",
+   "back": "Slipping: weak launch, normal cruise. Seized: normal launch, poor top speed, overheating."
+  },
+  {
+   "area": "A",
+   "front": "How do you calculate actual gear ratio from scan data?",
+   "back": "Input (turbine) speed divided by output speed."
+  },
+  {
+   "area": "A",
+   "front": "How do you calculate torque converter slip?",
+   "back": "Engine rpm minus turbine (input shaft) rpm."
+  },
+  {
+   "area": "A",
+   "front": "What clears a permanent DTC?",
+   "back": "The module itself, after the monitor for that fault runs and passes."
+  },
+  {
+   "area": "A",
+   "front": "What does milky pink ATF mean?",
+   "back": "Coolant or water in the fluid. Check the cooler in the radiator."
+  },
+  {
+   "area": "A",
+   "front": "Open NTC temperature sensor: what does the scan tool show?",
+   "back": "A very low temperature, often about -40°F."
+  },
+  {
+   "area": "A",
+   "front": "Pump noise compared with final drive noise?",
+   "back": "Pump noise follows engine speed in all ranges. Final drive noise follows road speed."
+  },
+  {
+   "area": "A",
+   "front": "Why does planetary noise stop in direct drive?",
+   "back": "The set turns as one unit, so the gears do not mesh under load."
+  },
+  {
+   "area": "A",
+   "front": "What does a stop/start auxiliary pump do?",
+   "back": "It keeps clutch pressure while the engine is off, so the vehicle can launch at once after a restart."
+  },
+  {
+   "area": "A",
+   "front": "Line pressure low at idle, normal at 2,000 rpm?",
+   "back": "Worn pump or internal leakage."
+  },
+  {
+   "area": "B",
+   "front": "Engine cranks in Neutral but not in Park. What do you check?",
+   "back": "Shift cable and transmission range sensor adjustment."
+  },
+  {
+   "area": "B",
+   "front": "How do you test a cleaned spool valve for free movement?",
+   "back": "It should fall through a dry, tilted bore under its own weight."
+  },
+  {
+   "area": "B",
+   "front": "What does an accumulator do?",
+   "back": "It absorbs some apply oil to cushion a clutch or band apply."
+  },
+  {
+   "area": "B",
+   "front": "Effect of a missing check ball?",
+   "back": "Oil skips its metering orifice, so a shift can be harsh; in other circuits it may cause a slip."
+  },
+  {
+   "area": "B",
+   "front": "How is a typical band adjusted?",
+   "back": "Tighten the screw to specification, back off the stated turns, hold it, and tighten the locknut."
+  },
+  {
+   "area": "B",
+   "front": "What does a worn extension housing bushing cause?",
+   "back": "Repeated rear seal leaks and possibly driveline vibration."
+  },
+  {
+   "area": "B",
+   "front": "Thermal bypass valve stuck in bypass: what happens?",
+   "back": "Fluid does not go through the cooler, so the transmission overheats."
+  },
+  {
+   "area": "B",
+   "front": "What conditions are needed for a level check on a unit with no dipstick?",
+   "back": "Vehicle level, engine running, and fluid within the stated temperature range."
+  },
+  {
+   "area": "C",
+   "front": "Which parts must the converter engage when it is seated?",
+   "back": "Input shaft splines, stator support splines and the pump drive."
+  },
+  {
+   "area": "C",
+   "front": "What does repeated flexplate cracking suggest?",
+   "back": "Misalignment: missing dowel pins, bad pilot fit or the wrong flexplate."
+  },
+  {
+   "area": "C",
+   "front": "Clutch pack clearance is too large. Which selective part do you use?",
+   "back": "A thicker snap ring, pressure plate or steel plate."
+  },
+  {
+   "area": "C",
+   "front": "What should a good clutch do in an air test?",
+   "back": "Apply with a dull thud and hold, without a steady hiss."
+  },
+  {
+   "area": "C",
+   "front": "Turning torque of a differential is too low. What change is needed?",
+   "back": "A thicker preload shim."
+  },
+  {
+   "area": "C",
+   "front": "What must be done to the cooler after a clutch failure?",
+   "back": "Flush it and check its flow, or replace it if it cannot be cleaned."
+  },
+  {
+   "area": "C",
+   "front": "How do you check a one-way clutch?",
+   "back": "It locks in one direction and turns freely in the other. Check the direction against the manual."
+  },
+  {
+   "area": "C",
+   "front": "What steps may follow a new TCM or solenoid body?",
+   "back": "Programming, entering calibration data, resetting adaptive values and a relearn drive."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a2-001",
+   "area": "A",
+   "q": "A front-wheel drive car with a dry-clutch dual-clutch transmission (DCT) shudders each time it pulls away from a stop in 1st gear. Gear changes at speed are normal. Technician A says that a slipping torque converter clutch could be the cause. Technician B says that a contaminated or worn clutch disc could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A dry DCT launches the car with a friction disc, much like a manual clutch, so a worn or contaminated disc shudders on engagement. It has no torque converter, so there is no converter clutch to slip."
+  },
+  {
+   "id": "a2-002",
+   "area": "A",
+   "q": "The ATF on the dipstick of a transmission is pink and milky. The vehicle has a transmission cooler built into the radiator tank. Which of these is the MOST likely cause?",
+   "choices": [
+    "A leak inside the radiator between coolant and ATF",
+    "Fluid that has been overheated by towing",
+    "Clutch lining material carried in the fluid",
+    "Air drawn in past a damaged filter seal"
+   ],
+   "answer": 0,
+   "why": "A milky pink color means water or coolant has mixed with the ATF, and an internal cooler leak is the usual path. Overheated fluid turns dark and smells burned; aerated fluid is foamy but clears after it sits."
+  },
+  {
+   "id": "a2-003",
+   "area": "A",
+   "q": "The ATF in a transmission is full of fine air bubbles and the customer reports slipping after long drives. Technician A says that an overfilled transmission could be the cause. Technician B says that a low fluid level could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "When overfilled, rotating parts whip the fluid into foam. When low, the pump draws in air at the filter. Both put compressible air in the hydraulic circuits and cause slipping."
+  },
+  {
+   "id": "a2-004",
+   "area": "A",
+   "q": "The cause of a transmission DTC has been repaired, but the vehicle still has a permanent DTC stored and is due for an emissions inspection. Technician A says that disconnecting the battery for 30 minutes will erase the permanent DTC. Technician B says that the clear-codes command on a generic scan tool will erase the permanent DTC right away. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A permanent DTC cannot be erased by a scan tool or by removing battery power. The module erases it after its own monitor runs and passes under the required driving conditions."
+  },
+  {
+   "id": "a2-005",
+   "area": "A",
+   "q": "A scan tool shows a pending torque converter clutch DTC. The MIL is off and no confirmed DTC is stored. The fault uses two-trip detection. What does this indicate?",
+   "choices": [
+    "The fault has been repaired and the code is old",
+    "The fault cannot affect vehicle emissions",
+    "The fault was seen once and has not been confirmed",
+    "The MIL circuit is open or the lamp has failed"
+   ],
+   "answer": 2,
+   "why": "With two-trip logic the first failure stores a pending DTC. The MIL comes on and a confirmed DTC is stored if the monitor fails again on the next trip that runs it."
+  },
+  {
+   "id": "a2-006",
+   "area": "A",
+   "q": "A vehicle pulls away from a stop normally but will not go faster than about 50 mph, and the ATF overheats at highway speed. Engine output and exhaust back pressure are normal. Which of these is the MOST likely cause?",
+   "choices": [
+    "A slipping stator one-way clutch",
+    "A seized stator one-way clutch",
+    "A converter clutch that does not apply",
+    "A worn low one-way clutch"
+   ],
+   "answer": 1,
+   "why": "A stator that is locked still multiplies torque at launch, but at higher speed it cannot freewheel, so it blocks fluid flow, limits speed and makes heat. A slipping stator one-way clutch does the reverse: weak launch and normal cruising."
+  },
+  {
+   "id": "a2-007",
+   "area": "A",
+   "q": "Stall test results: Drive, 3,100 rpm; Reverse, 2,350 rpm. The specification is 2,200 to 2,500 rpm in both ranges. The forward clutch is applied in all forward gears but not in Reverse. Which of these is the MOST likely cause?",
+   "choices": [
+    "A slipping stator one-way clutch",
+    "Low line pressure in all ranges",
+    "Low engine power output",
+    "A slipping forward clutch"
+   ],
+   "answer": 3,
+   "why": "High stall speed means something is slipping, and it happens only in Drive. Low line pressure would raise the reading in both ranges, while a bad stator or a weak engine would lower it in both."
+  },
+  {
+   "id": "a2-008",
+   "area": "A",
+   "q": "Stall speed is 600 rpm below the specification in both Drive and Reverse. Technician A says that an engine that is low on power could be the cause. Technician B says that a stator one-way clutch that slips could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Either fault lowers stall speed in every range. A slipping stator does not redirect fluid to help the impeller, so it loads the engine down. Check engine performance before condemning the converter."
+  },
+  {
+   "id": "a2-009",
+   "area": "A",
+   "q": "A technician is about to perform a stall test on a vehicle for which the manufacturer allows it. Technician A says that the throttle should be held wide open for at least 30 seconds so that the rpm reading can stabilize. Technician B says that the Drive and Reverse tests should be done back to back with no pause between them. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "At stall, all engine power becomes heat in the converter. Keep wide-open throttle to about 5 seconds or less, and run the engine in Neutral between tests so the fluid can cool."
+  },
+  {
+   "id": "a2-010",
+   "area": "A",
+   "q": "Line pressure is below specification in every range at idle but comes up to specification in every range at 2,000 rpm. Fluid level and condition are good. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn fluid pump",
+    "A leaking forward clutch piston seal",
+    "A pressure regulator valve stuck at high pressure",
+    "A converter clutch that is stuck on"
+   ],
+   "answer": 0,
+   "why": "A worn pump leaks internally and cannot keep up at low speed, but its output catches up as rpm rises. A clutch seal leak would show only in the ranges that use that clutch."
+  },
+  {
+   "id": "a2-011",
+   "area": "A",
+   "q": "Line pressure is within specification in Park, Neutral and all forward ranges, but is low in Reverse at all engine speeds. Technician A says that a leaking seal in the reverse clutch circuit could be the cause. Technician B says that a clogged transmission filter could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Low pressure in one range points to a leak in a circuit used only in that range. A clogged filter starves the pump and affects pressure in every range."
+  },
+  {
+   "id": "a2-012",
+   "area": "A",
+   "q": "A vehicle has a shudder at 40 to 50 mph under light, steady throttle, just as the converter clutch applies. The shudder stops at once when the converter clutch is released by touching the brake pedal. Which of these is the MOST likely cause?",
+   "choices": [
+    "A driveshaft that is out of balance",
+    "A stator one-way clutch that slips",
+    "Converter clutch lining that grabs and slips",
+    "A planetary gear set with worn pinions"
+   ],
+   "answer": 2,
+   "why": "Shudder that starts with converter clutch apply and ends with release is typical of a converter clutch that grabs and slips, often from worn lining or degraded fluid. Driveshaft imbalance follows road speed and would not change with the brake switch."
+  },
+  {
+   "id": "a2-013",
+   "area": "A",
+   "q": "A vehicle shudders at 45 mph under light load. The technician uses a scan tool to keep the converter clutch off, and confirms from slip rpm that it stays off. The shudder is still present. Technician A says that worn converter clutch lining is the cause of the shudder. Technician B says that an engine misfire under load could be the cause of the shudder. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "If the shudder stays with the converter clutch off, the converter clutch is not causing it. Engine misfire feels much like converter shudder, so check misfire data."
+  },
+  {
+   "id": "a2-014",
+   "area": "A",
+   "q": "An engine starts and idles in Park, but stalls like a manual vehicle with the clutch out every time it comes to a stop in Drive. Which of these is the MOST likely cause?",
+   "choices": [
+    "A stator one-way clutch that slips in both directions",
+    "A converter clutch control valve stuck in the apply position",
+    "A pressure regulator valve stuck in the low-pressure position",
+    "A low one-way clutch that slips in the holding direction"
+   ],
+   "answer": 1,
+   "why": "A converter clutch that stays applied links the engine directly to the input shaft, so the engine stalls as the wheels stop. The other faults cause weak launch or slipping, which do not pull the engine down."
+  },
+  {
+   "id": "a2-015",
+   "area": "A",
+   "q": "A 4-speed transmission applies these parts: 1st, forward clutch and low one-way clutch; 2nd, forward clutch and 2-4 band; 3rd, forward clutch and 3-4 clutch; 4th, 3-4 clutch and 2-4 band. It has good 1st and 3rd gears but flares to a higher rpm when 2nd or 4th is commanded. Which of these is the MOST likely cause?",
+   "choices": [
+    "A leaking forward clutch piston seal",
+    "A worn set of 3-4 clutch plates",
+    "A low one-way clutch that slips",
+    "A leaking 2-4 servo piston seal"
+   ],
+   "answer": 3,
+   "why": "The part common to 2nd and 4th, and not used in 1st or 3rd, is the 2-4 band. A leaking servo seal keeps it from holding. The forward and 3-4 clutches are proven good by normal 3rd gear."
+  },
+  {
+   "id": "a2-016",
+   "area": "A",
+   "q": "A rear-wheel drive vehicle slips badly when pulling away in Drive 1st, but pulls away normally in Manual Low and in Reverse. The low/reverse clutch is applied only in Manual Low and Reverse. Which of these is the MOST likely cause?",
+   "choices": [
+    "A low one-way clutch that does not hold",
+    "A forward clutch with worn plates",
+    "A low/reverse clutch that does not apply",
+    "A pump with low output pressure"
+   ],
+   "answer": 0,
+   "why": "In Drive 1st only the one-way clutch holds the reaction member. In Manual Low the low/reverse clutch holds the same member, which hides the fault. The forward clutch is also used in Manual Low, so it is good."
+  },
+  {
+   "id": "a2-017",
+   "area": "A",
+   "q": "After the engine stop/start system restarts the engine, a transmission is slow to engage and then engages with a bang. Normal engagement from Park is good. The manufacturer uses either an electric auxiliary pump or a hydraulic accumulator on this model, depending on the version. Technician A says that an electric auxiliary pump that does not run could be the cause. Technician B says that an accumulator that does not hold its pressure could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The engine-driven pump stops with the engine. An auxiliary pump or a charged accumulator keeps the launch clutch filled during the stop, so a failure of either delays engagement and then makes it harsh."
+  },
+  {
+   "id": "a2-018",
+   "area": "A",
+   "q": "A transaxle has a whine that is present in Park, Neutral and all gears. It rises and falls with engine speed and can be heard with the vehicle stopped. Which of these is the MOST likely source?",
+   "choices": [
+    "The final drive gears",
+    "The output shaft bearing",
+    "The transaxle fluid pump",
+    "The differential side bearings"
+   ],
+   "answer": 2,
+   "why": "The pump turns whenever the engine runs, so its noise follows engine speed in all ranges. The other parts turn only when the vehicle moves, so their noise follows road speed."
+  },
+  {
+   "id": "a2-019",
+   "area": "A",
+   "q": "A transmission makes a whining noise in 1st, 2nd and Reverse. The noise goes away completely in direct drive. Technician A says that worn planetary gears could be the cause. Technician B says that a worn output shaft bearing could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "In direct drive the planetary set turns as one unit, so its gears do not mesh under load and the noise stops. The output shaft bearing keeps turning in direct drive, so it would still be heard."
+  },
+  {
+   "id": "a2-020",
+   "area": "A",
+   "q": "Clean red ATF drips from the bottom of the bell housing while the engine runs. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "a worn converter hub seal.",
+    "a worn extension housing seal.",
+    "a cracked weld on the converter.",
+    "a damaged pump-to-case O-ring."
+   ],
+   "answer": 1,
+   "why": "The extension housing seal is at the rear of the transmission, so a leak there does not come out of the bell housing. The other three all leak inside the bell housing."
+  },
+  {
+   "id": "a2-021",
+   "area": "A",
+   "q": "All shifts are harsh and line pressure stays at maximum, even at idle. In this transmission, line pressure falls as current through the pressure control solenoid rises. The scan tool shows 0.9 amp commanded and 0.0 amp actual. Which of these is the MOST likely cause?",
+   "choices": [
+    "A pressure regulator valve with a broken spring",
+    "A transmission filter that is partly clogged",
+    "A pump with too much gear clearance",
+    "An open in the pressure control solenoid circuit"
+   ],
+   "answer": 3,
+   "why": "No current is flowing although it is commanded, so the circuit is open. This design goes to full pressure with no current, which protects the clutches. A clogged filter or worn pump would lower pressure."
+  },
+  {
+   "id": "a2-022",
+   "area": "A",
+   "q": "A scan tool shows the converter clutch solenoid commanded on at 60 mph, but slip stays at 250 rpm. The solenoid clicks on command, and its resistance and current are within specification. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn converter clutch regulator valve bore",
+    "An open in the solenoid control wire",
+    "A brake pedal switch that is stuck on",
+    "A failed solenoid driver in the module"
+   ],
+   "answer": 0,
+   "why": "The command and the electrical side are proven good, so the fault is hydraulic or mechanical. A worn valve bore bleeds off apply pressure. A stuck brake switch would stop the module from commanding the clutch on."
+  },
+  {
+   "id": "a2-023",
+   "area": "A",
+   "q": "A lab scope is connected to a two-wire magnetic (variable reluctance) input speed sensor. The frequency is correct and every pulse is even, but the amplitude is far below the specification. Which of these is the MOST likely cause?",
+   "choices": [
+    "One broken tooth on the reluctor wheel",
+    "An open in the winding of the sensor",
+    "Too large an air gap at the sensor tip",
+    "A lost 5-volt supply to the sensor"
+   ],
+   "answer": 2,
+   "why": "A large gap weakens the magnetic change at every tooth, so the whole signal is small but regular. One broken tooth disturbs one pulse per turn, an open winding gives no signal, and this sensor type makes its own voltage."
+  },
+  {
+   "id": "a2-024",
+   "area": "A",
+   "q": "A three-wire Hall-effect output speed sensor is suspected of causing erratic shifts. Technician A says that the sensor should be tested by measuring resistance across its signal and ground terminals. Technician B says that the sensor should be tested by checking its supply, its ground and its switching signal with the output shaft turning. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A Hall-effect sensor contains electronics, so a resistance reading proves little. Check that it has power and ground, then look for a clean square-wave signal. Resistance tests suit magnetic sensors."
+  },
+  {
+   "id": "a2-025",
+   "area": "A",
+   "q": "A technician is using a digital multimeter to check a shift solenoid circuit. Technician A says that solenoid resistance should be measured with the circuit powered up. Technician B says that solenoid current should be measured by connecting the ammeter in parallel with the solenoid. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Resistance must be measured with the component isolated and power off. An ammeter goes in series; placed in parallel it makes a near short circuit and can blow the meter fuse or damage the circuit."
+  },
+  {
+   "id": "a2-026",
+   "area": "A",
+   "q": "A shift solenoid has battery power on one side and is grounded by the TCM. While the TCM holds the solenoid on, the feed side measures 12.5 volts to battery negative, and the control side at the solenoid measures 2.8 volts. The maximum allowed on the control side is 0.8 volt. Which of these is the MOST likely cause?",
+   "choices": [
+    "A blown fuse in the solenoid feed circuit",
+    "High resistance between the solenoid and ground",
+    "High resistance inside the solenoid winding",
+    "An open circuit inside the solenoid winding"
+   ],
+   "answer": 1,
+   "why": "With current flowing, the control side should be close to 0 volts. A reading of 2.8 volts is voltage being dropped across unwanted resistance after the solenoid. An open winding or blown fuse would leave the control side near 0 volts."
+  },
+  {
+   "id": "a2-027",
+   "area": "A",
+   "q": "A scan tool shows a transmission fluid temperature of 310°F on a vehicle that has been parked overnight. When the NTC temperature sensor is unplugged, the reading changes to -40°F. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open in the signal wire",
+    "A signal wire shorted to ground",
+    "A failed reference supply in the TCM",
+    "An internally shorted sensor"
+   ],
+   "answer": 3,
+   "why": "An NTC sensor reads hot when resistance is very low. Unplugging it took the reading to the open-circuit limit, so the wiring and TCM work and the sensor is shorted. With a grounded signal wire the reading would have stayed hot."
+  },
+  {
+   "id": "a2-028",
+   "area": "A",
+   "q": "Several modules have set communication DTCs. With the battery disconnected, resistance between CAN high and CAN low at the data link connector is 120 ohms. The network uses two 120-ohm terminating resistors in parallel. What does the reading indicate?",
+   "choices": [
+    "One terminating resistor is out of the circuit",
+    "The resistance of the network is normal",
+    "CAN high and CAN low are shorted together",
+    "CAN high is shorted directly to ground"
+   ],
+   "answer": 0,
+   "why": "Two 120-ohm resistors in parallel should read about 60 ohms. A reading of 120 ohms means only one is connected, because of an open wire, a disconnected module or a failed resistor. A short between the lines would read near 0 ohms."
+  },
+  {
+   "id": "a2-029",
+   "area": "A",
+   "q": "A vehicle will not shift out of Park with the ignition on and the brake pedal pressed. The brake lamps also do not work. Nothing else is wrong. Which of these should be checked FIRST?",
+   "choices": [
+    "The shift cable adjustment",
+    "The Park pawl and its rod",
+    "The brake switch and its fuse",
+    "The transmission range sensor"
+   ],
+   "answer": 2,
+   "why": "The shift interlock needs a brake-applied signal. With the brake lamps out as well, the common part is the brake switch or its supply. The other items would not affect the brake lamps."
+  },
+  {
+   "id": "a2-030",
+   "area": "A",
+   "q": "Fourth gear has a ratio of 0.70 to 1. With 4th commanded and the vehicle at steady speed, the scan tool shows input (turbine) speed at 2,100 rpm and output speed at 2,500 rpm. Both sensors are accurate. What does this indicate?",
+   "choices": [
+    "The torque converter clutch is slipping",
+    "A clutch or band used in 4th is slipping",
+    "The transmission is holding 4th correctly",
+    "The output speed signal is dropping out"
+   ],
+   "answer": 1,
+   "why": "Actual ratio is input divided by output: 2,100 / 2,500 = 0.84. In a true 0.70 gear the input would turn at 1,750 rpm, so a holding member is slipping. Converter slip is the difference between engine speed and turbine speed."
+  },
+  {
+   "id": "a2-031",
+   "area": "A",
+   "q": "A transmission starts off in 3rd gear and does not shift. Park, Reverse and Neutral work normally. The scan tool communicates with all modules except the TCM. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn set of 3rd gear clutch plates",
+    "A shift valve stuck in its bore",
+    "A restricted transmission filter",
+    "A loss of power to the TCM"
+   ],
+   "answer": 3,
+   "why": "With no TCM control the solenoids are off and the hydraulics default to one forward gear. A TCM that does not communicate should be checked for power, ground and network wiring before any internal repair."
+  },
+  {
+   "id": "a2-032",
+   "area": "A",
+   "q": "A transmission takes several seconds to engage Drive or Reverse, but only on the first start after the vehicle sits overnight. The fluid level is correct and all shifts are normal. Which of these is the MOST likely cause?",
+   "choices": [
+    "Fluid draining out of the torque converter",
+    "A clutch pack with worn friction plates",
+    "A converter clutch that does not release",
+    "A band that is adjusted too loosely"
+   ],
+   "answer": 0,
+   "why": "When converter fluid drains back to the pan overnight, the pump must refill it before full pressure is available. Worn plates or a loose band would cause trouble at other times too, and in particular gears."
+  },
+  {
+   "id": "a2-033",
+   "area": "A",
+   "q": "A vehicle with a belt-type continuously variable transmission (CVT) has judder on acceleration, and a ratio/belt slip DTC is stored. Technician A says that the wrong type of fluid could be the cause. Technician B says that low clamping pressure at a pulley could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The belt needs both the correct CVT fluid, which gives the right friction, and enough pulley clamping pressure. If either is wrong the belt slips, which feels like judder and scores the pulleys."
+  },
+  {
+   "id": "a2-034",
+   "area": "A",
+   "q": "A TCM is about to be reprogrammed (flashed) in the vehicle. Technician A says that a stable power supply made for programming should be connected to the battery. Technician B says that a conventional charger on its fast-charge setting should be connected to the battery. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Programming needs a clean, steady voltage for the whole session. A fast charger can create high voltage and ripple, which can interrupt the flash and ruin the module."
+  },
+  {
+   "id": "a2-035",
+   "area": "A",
+   "q": "The transmission of a hybrid vehicle must be removed. Orange cables connect it to the inverter. Technician A says that the high-voltage system must be disabled and zero volts verified with a suitable meter before the cables are touched. Technician B says that disconnecting the 12-volt battery is all that is needed to make the cables safe. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Remove the service disconnect, wait the time stated for the capacitors to discharge, then verify zero volts with a CAT III meter and rated gloves. Disconnecting the 12-volt battery alone does not prove that the high-voltage side is dead."
+  },
+  {
+   "id": "a2-036",
+   "area": "B",
+   "q": "An engine cranks normally in Neutral but not in Park. The starter circuit is wired through the transmission range sensor. Technician A says that a range sensor or shift cable that is out of adjustment could be the cause. Technician B says that a worn starter motor could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The starter works in Neutral, so the starter itself is good. The range sensor is not reporting Park, most often because the sensor or the cable is out of adjustment."
+  },
+  {
+   "id": "a2-037",
+   "area": "B",
+   "q": "A valve body is being bolted back onto the case. Technician A says that tightening the bolts in any order with an impact wrench is acceptable because the bolts are small. Technician B says that the bolts should be tightened in the specified sequence with a torque wrench because uneven clamping can distort the valve body. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Valve body bolts are usually specified in lb-in and tightened in a set sequence. Uneven clamping warps the casting, which causes cross leaks and sticking valves."
+  },
+  {
+   "id": "a2-038",
+   "area": "B",
+   "q": "Fluid leaks past a servo pin where it passes through an aluminum case. The pin bore is worn oval. The pin is not worn. Technician A says that a new servo piston seal will stop the leak at the pin bore. Technician B says that the bore must be sleeved or the case replaced to stop the leak. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The leak is between the pin and the worn bore, so the bore must be restored. The piston seal only seals the outside of the piston."
+  },
+  {
+   "id": "a2-039",
+   "area": "B",
+   "q": "A transmission runs too hot in normal driving. Fluid level is correct, and a thermal bypass valve is fitted in the cooler lines. Technician A says that a thermal bypass valve stuck in the bypass position could be the cause. Technician B says that an engine radiator with blocked cooling fins could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A bypass valve stuck in bypass sends fluid back without cooling it. A radiator that cannot shed heat also leaves the transmission cooler too hot, so check both systems."
+  },
+  {
+   "id": "a2-040",
+   "area": "B",
+   "q": "The fluid level of a transmission without a dipstick must be checked after a leak repair. The service information calls for a level check plug. Technician A says that the check is made with the engine off and the fluid cold. Technician B says that the level is correct when no fluid comes out of the check hole. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The usual procedure is engine running, vehicle level and fluid within a stated temperature range. The level is correct when a small stream slows to a drip at the hole; no fluid at all normally means it is low."
+  },
+  {
+   "id": "a2-041",
+   "area": "B",
+   "q": "During a routine fluid change a light film of fine gray material is found in the pan. There are no metal chips, and the transmission shifts normally. Technician A says that the transmission must be removed and overhauled. Technician B says that the film shows that coolant has entered the fluid. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A light film of fine material is normal clutch and band wear. Heavy clutch debris or metal chips would be a concern. Coolant makes the fluid milky, not gray in the pan."
+  },
+  {
+   "id": "a2-042",
+   "area": "B",
+   "q": "After a valve body was cleaned and reassembled, the 2-3 shift, which had been smooth, is harsh. All other shifts and line pressure are normal. Which of these is the MOST likely cause?",
+   "choices": [
+    "A pan filled with too little fluid",
+    "A filter that is partly clogged",
+    "A check ball left out of the valve body",
+    "A cooler line that is kinked"
+   ],
+   "answer": 2,
+   "why": "Check balls route apply oil through a metering orifice in one direction. With a ball missing, oil skips the orifice and the clutch applies too fast. The other faults would affect more than one shift and would not make it harsh."
+  },
+  {
+   "id": "a2-043",
+   "area": "B",
+   "q": "A technician has cleaned and dried a steel spool valve and its valve body bore. Which of these shows that the valve is free?",
+   "choices": [
+    "It needs light taps from a brass drift to move",
+    "It slides through the bore under its own weight",
+    "It moves only when the spring is fitted behind it",
+    "It turns in the bore but does not slide end to end"
+   ],
+   "answer": 1,
+   "why": "A clean, dry valve should fall through its bore under its own weight when the casting is tilted. Any drag can let the valve stick in use."
+  },
+  {
+   "id": "a2-044",
+   "area": "B",
+   "q": "A new extension housing seal leaks after two weeks. The vent is clear, and the driveshaft slip yoke is smooth and not worn. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn fluid pump bushing",
+    "A clogged transmission filter",
+    "A leaking manual shaft seal",
+    "A worn extension housing bushing"
+   ],
+   "answer": 3,
+   "why": "A worn bushing lets the slip yoke move up and down, which the seal lip cannot follow. A filter or front pump fault does not affect the seal at the rear."
+  },
+  {
+   "id": "a2-045",
+   "area": "B",
+   "q": "Cooler flow is specified as at least 1 quart in 20 seconds. Flow from the cooler return line is 1 quart in 60 seconds. Flow measured at the line feeding the cooler, with that line disconnected from the cooler, is 1 quart in 15 seconds. What should be done?",
+   "choices": [
+    "Clean or replace the cooler",
+    "Replace the transmission pump",
+    "Replace the torque converter",
+    "Add one quart of clean ATF"
+   ],
+   "answer": 0,
+   "why": "Flow out of the transmission is good, and flow after the cooler is poor, so the restriction is in the cooler or its return line. A bad pump would give low flow at the feed line too."
+  },
+  {
+   "id": "a2-046",
+   "area": "B",
+   "q": "The piston seal of a 1-2 accumulator is torn. All other parts are good. The accumulator is connected to the 2nd gear apply circuit. Which of these is the MOST likely symptom?",
+   "choices": [
+    "A whine in Park that follows engine speed",
+    "No engine braking while in Manual Low",
+    "A flare or slip during the 1-2 shift",
+    "Converter clutch shudder at cruising speed"
+   ],
+   "answer": 2,
+   "why": "A torn seal bleeds 2nd gear apply oil, so the clutch or band comes on slowly and slips. The other symptoms do not involve the 1-2 apply circuit."
+  },
+  {
+   "id": "a2-047",
+   "area": "B",
+   "q": "A band adjuster was tightened to 72 lb-in. It should then have been backed off 2 turns, but it was locked without being backed off. What is the MOST likely result?",
+   "choices": [
+    "The band slips each time it is applied",
+    "The band drags on the drum when released",
+    "The servo piston seal is blown out",
+    "The line pressure falls in all gears"
+   ],
+   "answer": 1,
+   "why": "Backing off the screw sets the running clearance. Without it the band rubs the drum when it should be free, causing heat, burned lining and bind-up. Too much clearance, not too little, causes slipping."
+  },
+  {
+   "id": "a2-048",
+   "area": "B",
+   "q": "A relay feeds the transmission solenoids. With the solenoids working, the relay input terminal measures 12.5 volts and its output terminal measures 9.1 volts. The relay coil clicks on and off. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open winding in the relay coil",
+    "A blown fuse that feeds the relay",
+    "A poor ground at the relay coil",
+    "Burned contacts inside the relay"
+   ],
+   "answer": 3,
+   "why": "The 3.4-volt drop is across the relay contacts while current flows, so they have high resistance. The coil and its ground work, because the relay clicks, and the input has full voltage."
+  },
+  {
+   "id": "a2-049",
+   "area": "B",
+   "q": "After a transaxle mount was replaced on a front-wheel drive car, a vibration is felt in the body at idle in Drive. The engine runs smoothly and the other mounts are in good condition. Which of these is the MOST likely cause?",
+   "choices": [
+    "A mount that was tightened in a twisted position",
+    "A constant velocity joint with a torn boot",
+    "A converter clutch that applies too late",
+    "A front wheel and tire that is out of balance"
+   ],
+   "answer": 0,
+   "why": "A mount tightened under side load passes normal engine vibration into the body. Loosen the mounts, let the powertrain settle in its natural position, then tighten to specification. The other faults need the vehicle to be moving."
+  },
+  {
+   "id": "a2-050",
+   "area": "B",
+   "q": "A shift solenoid gets battery voltage at all times and is turned on when the TCM grounds its control wire. When the scan tool commands it on, the voltage at the TCM control terminal stays at 12 volts. TCM powers and grounds are good. Which of these is the MOST likely cause?",
+   "choices": [
+    "An open winding inside the shift solenoid",
+    "A blown fuse in the solenoid feed circuit",
+    "An open solenoid driver inside the TCM",
+    "A control wire that is shorted to ground"
+   ],
+   "answer": 2,
+   "why": "Battery voltage at the TCM terminal proves that the fuse, winding and wire are complete. The TCM is not pulling the circuit to ground. Each of the other faults would read near 0 volts at that terminal."
+  },
+  {
+   "id": "a2-051",
+   "area": "B",
+   "q": "A manual shaft seal is being replaced with the transmission in the vehicle. Before the new seal is driven in, which of these is MOST important to check?",
+   "choices": [
+    "Wear on the converter hub",
+    "Burrs and scratches on the shaft",
+    "Backlash of the parking gear",
+    "Free height of the pump springs"
+   ],
+   "answer": 1,
+   "why": "The seal lip runs on the manual shaft, and a burr, often raised where the lever clamps on, will cut the new lip during installation."
+  },
+  {
+   "id": "a2-052",
+   "area": "C",
+   "q": "A torque converter is being fitted to a transmission that is on the bench. Technician A says that the converter should be turned and pushed in until it has seated on the splines and in the pump drive. Technician B says that the converter can be left partly seated because the bell housing bolts will pull it into place. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The converter must engage the input shaft, the stator support and the pump drive before the transmission is raised. Pulling the bell housing in with the bolts breaks the pump gears or bends the flexplate."
+  },
+  {
+   "id": "a2-053",
+   "area": "C",
+   "q": "A transmission failed and sent metal and clutch debris through the oil cooler. A rebuilt unit is being installed. Technician A says that blowing a short burst of shop air through the cooler is enough to clean it. Technician B says that the cooler must be replaced if it cannot be flushed completely clean, and flow should be checked afterward. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Debris left in the cooler goes straight to the lubrication circuit of the new unit. Flush with the proper equipment, replace coolers that cannot be cleaned, and confirm flow."
+  },
+  {
+   "id": "a2-054",
+   "area": "C",
+   "q": "Transmission input shaft end play is 0.060 in. The specification is 0.015 to 0.035 in. Technician A says that a worn thrust washer or thrust bearing could be the cause. Technician B says that the end play is normally corrected with a selective thrust washer or shim once worn parts are replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Worn thrust surfaces increase end play. After worn parts are replaced, a selective washer or shim of the right thickness brings end play back into range."
+  },
+  {
+   "id": "a2-055",
+   "area": "C",
+   "q": "Clutches are being air tested with the valve body removed and a test plate fitted. Technician A says that full shop air pressure of 150 psi should be used so that the pistons move quickly. Technician B says that a steady hiss with no thud shows that a clutch is working normally. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Use clean, dry air at the low pressure given in the service information, commonly about 25 to 40 psi. A good clutch gives a dull thud and then holds; a steady hiss points to a leaking seal."
+  },
+  {
+   "id": "a2-056",
+   "area": "C",
+   "q": "Clutch pack clearance is 0.095 in. The specification is 0.030 to 0.060 in. All plates are new and the correct number is fitted. What should be done?",
+   "choices": [
+    "Fit a thinner selective snap ring",
+    "Fit a stronger piston return spring",
+    "Leave it, because new plates swell in ATF",
+    "Fit a thicker selective snap ring"
+   ],
+   "answer": 3,
+   "why": "A thicker selective snap ring or pressure plate takes up space and reduces clearance. Too much clearance causes a late apply, a flare or a harsh shift; a return spring does not set clearance."
+  },
+  {
+   "id": "a2-057",
+   "area": "C",
+   "q": "A flexplate cracked around the crankshaft bolt circle. A new flexplate cracked in the same place a month later. Which of these is the MOST likely cause?",
+   "choices": [
+    "Missing transmission case dowel pins",
+    "Too much clutch pack clearance",
+    "A worn extension housing bushing",
+    "A converter clutch that does not apply"
+   ],
+   "answer": 0,
+   "why": "The dowel pins center the transmission on the engine. Without them the converter runs off center and flexes the plate on every turn until it cracks. Also check that the converter pilot fits the crankshaft bore."
+  },
+  {
+   "id": "a2-058",
+   "area": "C",
+   "q": "A solenoid body is replaced on an electronically controlled transmission. The new part has a tag with a calibration number. Shifts are harsh after the installation, and no DTCs are set. Which step was MOST likely missed?",
+   "choices": [
+    "Breaking in the new clutches at low speed",
+    "Setting the idle speed with a scan tool",
+    "Loading the new solenoid data into the TCM",
+    "Resetting the engine oil life monitor"
+   ],
+   "answer": 2,
+   "why": "Solenoid flow varies from part to part, so many manufacturers supply calibration data that must be written to the TCM, followed by an adaptation procedure. Without it the TCM controls the new part with the old part's values."
+  },
+  {
+   "id": "a2-059",
+   "area": "C",
+   "q": "Planetary pinion end play is measured with a feeler gauge at 0.045 in. The specification is 0.008 to 0.028 in. The pinions and needle bearings cannot be serviced separately on this unit. What should be done?",
+   "choices": [
+    "Fit a thicker input shaft thrust washer",
+    "Replace the planetary carrier assembly",
+    "Machine the sun gear to reduce the clearance",
+    "Reuse it, because the end play takes up in use"
+   ],
+   "answer": 1,
+   "why": "Too much pinion end play means worn thrust washers or a worn carrier. Since the pinions are not serviced separately, the carrier is replaced. The input shaft washer sets input shaft end play, not pinion end play."
+  },
+  {
+   "id": "a2-060",
+   "area": "C",
+   "q": "Differential bearing preload on a transaxle is set with a selective shim behind one bearing cup. Turning torque is 4 lb-in, and the specification is 13 to 18 lb-in. What should be done?",
+   "choices": [
+    "Fit a thinner shim behind the cup",
+    "Fit a thicker final drive gear thrust washer",
+    "Loosen the transaxle case half bolts one turn",
+    "Fit a thicker shim behind the cup"
+   ],
+   "answer": 3,
+   "why": "Turning torque below specification means the tapered bearings are too loose. A thicker shim pushes the cup toward the bearing and raises preload. A thinner shim would lower it further."
+  }
+ ]
+}

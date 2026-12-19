@@ -1,0 +1,1460 @@
+{
+ "id": "a9",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "Nine scored questions on finding the right system before doing deep tests. Smoke color, crankcase pressure, fuel quality, oil condition and battery voltage are the main clues. A diesel needs air, heat from compression, and clean fuel at the right pressure and time.",
+   "topics": [
+    {
+     "title": "Start with information",
+     "points": [
+      "Record the VIN, engine model and calibration, then check bulletins and software updates.",
+      "Look for modified or missing emission parts and tuning before trusting normal specifications.",
+      "Save trouble codes and freeze frame data before clearing anything.",
+      "Verify a repair by clearing the codes and driving under the conditions that set them."
+     ]
+    },
+    {
+     "title": "Smoke and odor",
+     "points": [
+      "Black smoke: too much fuel or too little air. Check the filter, boost, EGR valve and injectors.",
+      "White smoke with a fuel smell: fuel that did not burn. Check glow plugs, compression, timing and injectors.",
+      "White smoke with a sweet smell and coolant loss: EGR cooler, head gasket or a cracked head.",
+      "Blue smoke: engine oil from turbo seals, valve seals or rings.",
+      "Visible smoke on an engine with a DPF suggests that the filter is damaged or missing."
+     ]
+    },
+    {
+     "title": "Crankcase pressure and oil condition",
+     "points": [
+      "Measure crankcase pressure with the specified orifice tool or gauge on a hot engine.",
+      "High readings can come from rings, turbo seals, a vacuum pump or a plugged ventilation filter. Isolate them one at a time.",
+      "Oil level that rises: fuel dilution from regeneration or a leaking injector, or coolant.",
+      "Oil analysis: silicon with iron and aluminum suggests dirt; sodium, potassium or glycol suggests coolant.",
+      "Black oil is normal in a diesel and does not prove that the oil is worn out."
+     ]
+    },
+    {
+     "title": "Fuel, starting and charging",
+     "points": [
+      "Check for water, gasoline, DEF, dirt and microbes. Take a sample from the tank bottom or separator.",
+      "Diesels need high cranking speed to make heat. Load test each battery separately on dual systems.",
+      "One bad battery in parallel drains the good one. Replace them as a set.",
+      "Crank/no-start: check scan tool rpm, supply pressure, then rail pressure compared with the starting minimum.",
+      "Low voltage while cranking can shut down injector drivers even when the engine turns."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "White smoke and rough run when cold",
+     "cause": "Glow plugs or low compression. Measure glow plug current and cylinder balance."
+    },
+    {
+     "symptom": "Black smoke and low power",
+     "cause": "Restricted air, boost leak or EGR stuck open. Compare desired and actual boost."
+    },
+    {
+     "symptom": "Oil level rising with fuel smell",
+     "cause": "Interrupted regenerations or a leaking injector. Check the regeneration history and injector balance."
+    },
+    {
+     "symptom": "Dies after some miles, restarts later",
+     "cause": "Blocked tank pickup or a plugged tank vent. Measure supply vacuum when the problem is present."
+    },
+    {
+     "symptom": "Slow crank every morning",
+     "cause": "Weak battery in the pair or key-off draw. Separate and load test."
+    },
+    {
+     "symptom": "High crankcase pressure",
+     "cause": "Rings, turbo seals or ventilation filter. Isolate the turbo drain and retest."
+    }
+   ],
+   "traps": [
+    "High crankcase pressure does not always mean worn rings. Rule out the turbocharger and ventilation filter first.",
+    "DEF in the fuel tank is a serious contamination. A filter change is not enough.",
+    "A misfire on a diesel has no ignition cause. Think of fuel delivery and compression."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "Five scored questions on the head, valves, injector sleeves, bridges and cam timing. Diesel heads carry high pressure, so protrusion, recession and gasket thickness are checked closely. Follow the order of steps in the service information.",
+   "topics": [
+    {
+     "title": "Head and gasket",
+     "points": [
+      "Check the head for cracks between the valve seats and around injector and glow plug bores.",
+      "Check thickness and flatness. Some diesel heads may not be resurfaced.",
+      "Select gasket thickness from the measured piston protrusion; notches or holes often mark the grade.",
+      "Clean and dry blind bolt holes. Trapped liquid can crack the block.",
+      "Tighten from the center outward, in steps, usually with a final angle."
+     ]
+    },
+    {
+     "title": "Valves and seats",
+     "points": [
+      "Measure valve recession after seat work. Too deep lowers compression; too shallow risks contact with the piston.",
+      "Check stem-to-guide clearance before grinding seats.",
+      "Replace locks and retainers that show wear, and fit new stem seals.",
+      "Test the seal of finished valves with vacuum or solvent."
+     ]
+    },
+    {
+     "title": "Sleeves, glow plugs and injector bores",
+     "points": [
+      "A leaking wet injector sleeve can put fuel or combustion gas in the coolant.",
+      "Pressure test the head after sleeves are replaced.",
+      "Check injector tip protrusion. A missing or doubled sealing washer changes it and can overheat the piston or tip.",
+      "Clean the bore and use a new sealing washer and the specified torque.",
+      "Soak and turn seized glow plugs slowly. A broken tip can fall into the cylinder."
+     ]
+    },
+    {
+     "title": "Valve train and timing",
+     "points": [
+      "Set a valve bridge so that it contacts both valves, then set rocker lash.",
+      "Adjust valves on the cam base circle in the specified engine position.",
+      "Let hydraulic lifters bleed down after assembly before turning the engine over.",
+      "Measure camshaft end play with a dial indicator and gear backlash with an indicator or feeler gauge.",
+      "Some high-pressure pumps must be timed to the engine. Check the service information."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Fuel in the coolant",
+     "cause": "Leaking injector sleeve or cracked head. Pressure test the fuel and coolant passages."
+    },
+    {
+     "symptom": "Ticking with combustion soot at an injector",
+     "cause": "Failed injector sealing washer. Remove the injector and check the bore."
+    },
+    {
+     "symptom": "Low compression after a valve job",
+     "cause": "Excess valve recession or poor seating. Measure recession and leakage."
+    },
+    {
+     "symptom": "Bent pushrods after assembly",
+     "cause": "Lifters were not bled down, or timing is wrong. Check both before restarting."
+    }
+   ],
+   "traps": [
+    "A thicker gasket lowers compression. It is not a way to gain power.",
+    "Setting rocker lash before the bridge gives a wrong lash.",
+    "Longer pushrods or ground stem tips do not correct a valve that is too deep in the head."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "Five scored questions on block, liner, piston and crankshaft measurements. High cylinder pressure makes piston cooling, ring gap and liner height critical. Know what each reading protects against.",
+   "topics": [
+    {
+     "title": "Block and liners",
+     "points": [
+      "Measure deck flatness and height. Machining the deck raises piston protrusion.",
+      "Measure liner protrusion with the liner clamped. Low or uneven protrusion lets the head gasket leak.",
+      "Pitting on the coolant side of wet liners comes from cavitation and weak coolant additives.",
+      "Measure bores for taper and out-of-round at several depths."
+     ]
+    },
+    {
+     "title": "Pistons and rings",
+     "points": [
+      "Measure piston protrusion over the pin, at two points, and average the readings.",
+      "Set ring gap with the ring square in the bore. File a tight ring.",
+      "Check groove wear with a new ring and a feeler gauge. Keystone rings need a special method.",
+      "A melted or eroded crown suggests a bad injector spray, over-fueling or loss of cooling oil.",
+      "Align or replace bent piston cooling jets. A missing jet also lowers oil pressure."
+     ]
+    },
+    {
+     "title": "Crankshaft and bearings",
+     "points": [
+      "Check for cracks with magnetic particle inspection, mainly in the journal fillets.",
+      "Select-fit bearings are chosen from marks on the block, crankshaft and rods.",
+      "Fracture-split rod caps fit only their own rod. Do not set them down on the broken faces.",
+      "Check end play with a dial indicator, and oil clearance with plastic gauging material or by measuring."
+     ]
+    },
+    {
+     "title": "Damper, flywheel and gears",
+     "points": [
+      "Replace a viscous damper that is dented, leaking or past its service life.",
+      "Replace a rubber damper if the rubber is cracked or the ring has moved.",
+      "Check a dual-mass flywheel for rotation and rock against the specification. Most cannot be machined.",
+      "Measure gear backlash and end play before condemning a timing gear."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Bang at shutdown with a manual transmission",
+     "cause": "Worn dual-mass flywheel. Check free play and rock."
+    },
+    {
+     "symptom": "Coolant leaks into a cylinder or the oil pan",
+     "cause": "Pitted liner or bad liner seals. Pressurize the coolant with the pan off."
+    },
+    {
+     "symptom": "One scuffed or melted piston",
+     "cause": "Blocked or bent cooling jet, or a bad injector. Check jet aim and injector spray."
+    },
+    {
+     "symptom": "Repeated head gasket failure at one cylinder",
+     "cause": "Low liner protrusion or poor deck flatness. Measure both."
+    }
+   ],
+   "traps": [
+    "Do not enlarge a cylinder to correct ring gap. File the ring.",
+    "A dented viscous damper is bad even when it does not leak.",
+    "Normal oil pressure does not prove that the cooling jets are aimed correctly."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "Six scored questions on oil pressure, oil quality, coolers, coolant and fans. Compare oil and coolant temperatures and verify gauges. The correct oil and coolant type matter more on a diesel with a DPF and EGR cooler.",
+   "topics": [
+    {
+     "title": "Oil pressure and control",
+     "points": [
+      "Verify pressure with a manual gauge at the specified temperature and rpm.",
+      "Regulator stuck open: low pressure. Stuck closed: high pressure and possible filter or cooler damage.",
+      "Slow pressure after start-up suggests a leaking anti-drainback valve or the wrong filter.",
+      "On HEUI engines, engine oil also drives the injectors, so oil level and quality affect starting."
+     ]
+    },
+    {
+     "title": "Oil choice and coolers",
+     "points": [
+      "Use the specified low-ash oil with a DPF. Ash from oil stays in the filter.",
+      "FA-4 oils are not a substitute unless the maker approves them.",
+      "If the oil runs much hotter than the coolant under load, the oil cooler is restricted.",
+      "After a bearing failure, replace or thoroughly clean the oil cooler. It holds debris.",
+      "A leaking cooler usually puts oil in the coolant when running, and coolant can seep into the oil after shutdown."
+     ]
+    },
+    {
+     "title": "Turbo lubrication",
+     "points": [
+      "Clean or replace the supply and drain lines with a new turbo.",
+      "Fill the turbo with clean oil before the first start, and do not rev the engine until there is pressure.",
+      "The drain flows by gravity. Kinks, sealant or crankcase pressure can stop it.",
+      "Let the engine idle before shutdown after heavy load, to prevent oil coking."
+     ]
+    },
+    {
+     "title": "Cooling system",
+     "points": [
+      "Use the specified coolant type and check its additives, freeze point and pH.",
+      "Pressure that rises within a minute of a cold start is combustion gas.",
+      "Test the cap and the system to the specified pressure.",
+      "Use vacuum filling or the bleed procedure to remove air. Air pockets can crack an EGR cooler.",
+      "Compare commanded and actual fan speed on electronic fan clutches."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Oil much hotter than the coolant",
+     "cause": "Restricted oil cooler. Compare both temperatures on a loaded road test."
+    },
+    {
+     "symptom": "Coolant pushed out under load",
+     "cause": "Combustion leak. Watch pressure from a cold start and use a block test."
+    },
+    {
+     "symptom": "Constant fan roar",
+     "cause": "Locked fan clutch or a high temperature input. Compare the command and the fan speed."
+    },
+    {
+     "symptom": "Low oil pressure after a pump replacement",
+     "cause": "Regulator valve stuck open. Remove and inspect the valve and its bore."
+    },
+    {
+     "symptom": "New turbo leaks oil",
+     "cause": "Restricted drain or high crankcase pressure. Check both before blaming the turbo."
+    }
+   ],
+   "traps": [
+    "Regeneration does not burn oil ash.",
+    "Coolant color does not identify the type. Check the specification.",
+    "Hard tap water adds scale. Use premix or deionized water."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "Twelve scored questions on intake, boost, EGR and aftertreatment, so study this area well. Follow the gas path and ask where pressure or temperature changes. Compare commanded and actual values, and check sensors with the engine off.",
+   "topics": [
+    {
+     "title": "Intake and charge air",
+     "points": [
+      "Restriction before the turbo is measured in inches of water; boost is measured in psi.",
+      "High intake restriction: filter or duct. It causes low boost and dark smoke.",
+      "Test the charge air cooler with low regulated pressure and compare the leak-down with the specification.",
+      "A little oil film in the charge piping is normal. Pools of oil are not.",
+      "The intake throttle helps EGR flow and regeneration, and closes at shutdown for a smooth stop."
+     ]
+    },
+    {
+     "title": "Turbocharger",
+     "points": [
+      "VGT vanes close at low speed for quick boost and open as exhaust flow rises.",
+      "Vanes stuck open: lag and low boost. Stuck closed: overboost and high exhaust pressure at speed.",
+      "Soot and rust make vanes stick. Check with actuator sweep tests and commanded-versus-actual values.",
+      "Check shaft play and look for wheel contact with the housing.",
+      "Find the cause of a failed turbo (dirt, oil supply, drain) before fitting a new one."
+     ]
+    },
+    {
+     "title": "EGR and crankcase ventilation",
+     "points": [
+      "EGR lowers NOx by lowering combustion temperature.",
+      "EGR stuck open: black smoke and low power. Stuck closed or plugged: NOx or low-flow codes.",
+      "Coolant loss with white smoke and no external leak: test the EGR cooler under pressure.",
+      "A plugged ventilation filter raises crankcase pressure and causes oil leaks and oil carryover."
+     ]
+    },
+    {
+     "title": "Starting aids",
+     "points": [
+      "Test glow plugs with a current clamp or by resistance to ground.",
+      "An open plug has no current; a bad control module affects several plugs.",
+      "Voltage present across a grid heater with no current means an open element.",
+      "Never use starting fluid with glow plugs or a grid heater. It can explode."
+     ]
+    },
+    {
+     "title": "DOC, DPF and SCR",
+     "points": [
+      "The DOC burns fuel to raise DPF temperature. It should show a clear temperature rise during active regeneration.",
+      "Regeneration burns soot. Ash must be cleaned off the vehicle, or the DPF replaced.",
+      "Differential pressure must read zero with the engine off.",
+      "DEF is 32.5 percent urea. Check it with a DEF refractometer.",
+      "Find the cause of a plugged DPF, such as an injector or boost fault, before replacing it.",
+      "Stationary regeneration makes very hot exhaust. Park outside, away from anything that can burn."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Slow boost at low speed",
+     "cause": "Vanes stuck open or a boost leak. Sweep the actuator and pressure test the system."
+    },
+    {
+     "symptom": "Frequent regeneration",
+     "cause": "Short trips, oil ash, bad injector or false pressure reading. Check key-on differential pressure and history."
+    },
+    {
+     "symptom": "SCR efficiency code",
+     "cause": "Diluted DEF, deposits or poor dosing. Test DEF concentration first."
+    },
+    {
+     "symptom": "DOC outlet no hotter than inlet in regeneration",
+     "cause": "No fuel delivered, or a failed DOC. Verify post-injection, then the DOC."
+    },
+    {
+     "symptom": "Coolant loss and white smoke",
+     "cause": "EGR cooler leak. Pressure test the cooler."
+    },
+    {
+     "symptom": "Heavy shake at shutdown",
+     "cause": "Intake throttle not closing. Command it with a scan tool."
+    }
+   ],
+   "traps": [
+    "A loaded DPF is often the result of another fault. Do not replace it without finding the cause.",
+    "Dried white crystals at the DEF injector are urea, not coolant.",
+    "VGT vanes close to build boost at low speed. They do not close further at full exhaust flow."
+   ]
+  },
+  {
+   "area": "F",
+   "summary": "Thirteen scored questions, the largest area. Work from the tank forward: fuel quality, supply pressure, high pressure, then injectors and controls. Know how common rail, HEUI, EUI and pump-line-nozzle systems make injection pressure.",
+   "topics": [
+    {
+     "title": "Supply side",
+     "points": [
+      "Measure supply pressure under load and on both sides of the filter. A large drop means a plugged filter.",
+      "Vacuum at a pump inlet shows restriction. Air leaks show up as bubbles in a clear hose.",
+      "Suction leaks may not drip. They cause long cranking and stalling after sitting.",
+      "Drain the separator regularly. Water that returns comes from the tank.",
+      "Below the cloud point, wax plugs filters. Use winter blend or approved treatment.",
+      "Prime with the pump or scan tool procedure. Do not crank for long periods with a dry high-pressure pump."
+     ]
+    },
+    {
+     "title": "Common rail high pressure",
+     "points": [
+      "Compare desired and actual rail pressure during cranking, at idle and under load.",
+      "Low rail pressure: supply, pump, pressure control valve, relief valve or internal injector leaks.",
+      "Injector return flow test: the injector with far higher return is worn.",
+      "Wait for the pressure to bleed down, and never loosen a line with the engine running.",
+      "Replace lines marked for single use, and keep everything very clean.",
+      "Metal in the fuel means replacing the pump, injectors, rails and lines, and cleaning the tank."
+     ]
+    },
+    {
+     "title": "HEUI, EUI and pump-line-nozzle",
+     "points": [
+      "HEUI: high-pressure engine oil pushes an intensifier piston in the injector.",
+      "HEUI no-start: check oil level, injection control pressure and oil leaks at injector O-rings.",
+      "EUI: the cam and rocker drive the plunger. A solenoid controls timing and amount.",
+      "Set EUI height or rocker adjustment when an injector is replaced.",
+      "Pump-line-nozzle: spring tension sets nozzle opening pressure. Test it on a nozzle tester."
+     ]
+    },
+    {
+     "title": "Electronics and programming",
+     "points": [
+      "Enter injector calibration codes for the cylinder where each injector is installed.",
+      "Keep a battery maintainer connected while programming a module.",
+      "Pedal sensors use two signals. If they disagree, the module limits power.",
+      "Test a three-wire sensor: reference voltage, ground, then signal. Jump the signal to check the wiring.",
+      "Injector circuits can have high voltage. Do not probe them with the engine running unless the procedure says so."
+     ]
+    },
+    {
+     "title": "Interrelated systems",
+     "points": [
+      "Start-and-stall with a flashing security lamp: theft deterrent.",
+      "Low power can be a torque limit from aftertreatment, transmission or stability control. Read codes in all modules.",
+      "Aftermarket tuners and accessories can cause false codes. Return to stock before diagnosing.",
+      "Measure voltage drop with the circuit working. An open circuit has no drop to measure."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Long crank, then starts",
+     "cause": "Air leak, worn injectors or slow rail pressure. Check return flow and rail pressure while cranking."
+    },
+    {
+     "symptom": "Low power under load only",
+     "cause": "Restricted filter or weak supply pump. Measure supply pressure under load."
+    },
+    {
+     "symptom": "Stalls in cold weather",
+     "cause": "Waxed fuel filter. Look for cloudy fuel."
+    },
+    {
+     "symptom": "Knock from one cylinder",
+     "cause": "Injector over-fueling or opening early. Use cylinder cutout and injector balance data."
+    },
+    {
+     "symptom": "Starts and stalls in two seconds",
+     "cause": "Theft deterrent. Check the security lamp and codes."
+    },
+    {
+     "symptom": "Reduced power with pedal codes",
+     "cause": "Pedal sensor signals disagree. Compare both signals through full pedal travel."
+    }
+   ],
+   "traps": [
+    "High injector return is an internal leak, not a plugged nozzle.",
+    "The injector code goes with the injector, not with the cylinder.",
+    "Rail pressure may be low because of the supply side. Check the low pressure first."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Diesel cranking compression",
+   "value": "About 350-450 psi or more (typical)"
+  },
+  {
+   "item": "DEF concentration",
+   "value": "32.5 percent urea in deionized water"
+  },
+  {
+   "item": "DEF freezing point",
+   "value": "About 12 F"
+  },
+  {
+   "item": "Ultra-low sulfur diesel limit",
+   "value": "15 ppm sulfur"
+  },
+  {
+   "item": "Minimum cetane number for U.S. diesel",
+   "value": "40"
+  },
+  {
+   "item": "Biodiesel blend limit",
+   "value": "Often B20 or lower (varies by maker)"
+  },
+  {
+   "item": "Common rail pressure at idle",
+   "value": "About 4,000-6,000 psi (typical)"
+  },
+  {
+   "item": "Common rail maximum pressure",
+   "value": "About 23,000-36,000 psi, depending on design"
+  },
+  {
+   "item": "DPF active regeneration temperature",
+   "value": "About 1,000-1,200 F (typical)"
+  },
+  {
+   "item": "DPF differential pressure, key on and engine off",
+   "value": "0 psi"
+  },
+  {
+   "item": "Charge air cooler test pressure",
+   "value": "About 20-30 psi, regulated (typical)"
+  },
+  {
+   "item": "Maximum intake restriction",
+   "value": "About 20-25 in. H2O at full load (typical)"
+  },
+  {
+   "item": "Oil-to-coolant temperature difference under load",
+   "value": "About 15 F maximum on some light diesels; check specification"
+  },
+  {
+   "item": "Glow plug resistance",
+   "value": "Usually under about 2 ohms when cold (typical)"
+  },
+  {
+   "item": "Fully charged 12-volt battery",
+   "value": "About 12.6 V at rest"
+  },
+  {
+   "item": "Charging voltage",
+   "value": "About 13.5-14.8 V (typical)"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "White smoke with a raw fuel smell",
+   "back": "Fuel not burning: glow plugs, low compression, late timing or a bad injector."
+  },
+  {
+   "area": "A",
+   "front": "Black smoke under load",
+   "back": "Too much fuel or too little air: filter, boost leak, EGR stuck open or injector."
+  },
+  {
+   "area": "A",
+   "front": "Silicon, iron and aluminum high in an oil sample",
+   "back": "Dirt is getting past the air intake system."
+  },
+  {
+   "area": "A",
+   "front": "Oil level rising with fuel smell",
+   "back": "Fuel dilution from interrupted regenerations or a leaking injector."
+  },
+  {
+   "area": "A",
+   "front": "Two parallel batteries, one with a bad cell",
+   "back": "The bad one drains the good one. Replace them as a set."
+  },
+  {
+   "area": "B",
+   "front": "How is head gasket thickness selected?",
+   "back": "From measured piston protrusion and the maker's chart."
+  },
+  {
+   "area": "B",
+   "front": "Order of valve bridge and lash adjustment",
+   "back": "Bridge first, then rocker lash."
+  },
+  {
+   "area": "B",
+   "front": "Fuel in the coolant on an engine with wet sleeves",
+   "back": "Cracked injector sleeve or failed sleeve seal."
+  },
+  {
+   "area": "B",
+   "front": "Effect of too much valve recession",
+   "back": "More clearance volume, lower compression and poor airflow."
+  },
+  {
+   "area": "C",
+   "front": "Where is piston protrusion measured?",
+   "back": "In line with the pin, at two points, then averaged."
+  },
+  {
+   "area": "C",
+   "front": "Ring end gap is too small",
+   "back": "File the ring. Butted ends can break the ring and score the cylinder."
+  },
+  {
+   "area": "C",
+   "front": "Dented viscous damper",
+   "back": "Replace it."
+  },
+  {
+   "area": "C",
+   "front": "Low liner protrusion",
+   "back": "The head gasket cannot seal well around that cylinder."
+  },
+  {
+   "area": "D",
+   "front": "Oil 37 F hotter than coolant under steady load",
+   "back": "Restricted oil cooler, if the specification is about 15 F."
+  },
+  {
+   "area": "D",
+   "front": "Why low-ash oil with a DPF?",
+   "back": "Oil ash cannot be burned off and plugs the filter."
+  },
+  {
+   "area": "D",
+   "front": "System pressure rises within a minute of a cold start",
+   "back": "Combustion gas is entering the coolant."
+  },
+  {
+   "area": "D",
+   "front": "Oil pressure regulator stuck open",
+   "back": "Low oil pressure even with a good pump."
+  },
+  {
+   "area": "E",
+   "front": "VGT vanes at low engine speed",
+   "back": "Closed toward the minimum opening to raise gas speed and build boost."
+  },
+  {
+   "area": "E",
+   "front": "DPF: soot or ash?",
+   "back": "Regeneration burns soot. Ash needs off-vehicle cleaning or replacement."
+  },
+  {
+   "area": "E",
+   "front": "DPF differential pressure with the engine off",
+   "back": "It should be zero. If not, suspect the sensor or its circuit."
+  },
+  {
+   "area": "E",
+   "front": "No temperature rise across the DOC in regeneration with fuel delivered",
+   "back": "The DOC has failed or is fouled."
+  },
+  {
+   "area": "E",
+   "front": "SCR code with DEF at 22 percent urea",
+   "back": "Diluted DEF. Drain and refill, then recheck."
+  },
+  {
+   "area": "E",
+   "front": "Engine shudders at shutdown",
+   "back": "Intake throttle is not closing."
+  },
+  {
+   "area": "F",
+   "front": "One injector with very high return flow",
+   "back": "Internal leak. It can cause low rail pressure and long cranking."
+  },
+  {
+   "area": "F",
+   "front": "What creates injection pressure in HEUI?",
+   "back": "High-pressure engine oil acting on the intensifier piston."
+  },
+  {
+   "area": "F",
+   "front": "What creates injection pressure in EUI?",
+   "back": "A plunger driven by the camshaft and rocker arm."
+  },
+  {
+   "area": "F",
+   "front": "Injector moved to another cylinder",
+   "back": "Its calibration code must be programmed for the new cylinder."
+  },
+  {
+   "area": "F",
+   "front": "Safe way to look for a high-pressure fuel leak",
+   "back": "Use cardboard, never a hand. Fuel can penetrate skin."
+  },
+  {
+   "area": "F",
+   "front": "Filter inlet 14 psi, outlet 4 psi",
+   "back": "The filter is restricted."
+  },
+  {
+   "area": "F",
+   "front": "Metal found in the common rail system",
+   "back": "Replace pump, injectors, rails and lines, and clean the tank and low side."
+  }
+ ],
+ "questions": [
+  {
+   "id": "a9-001",
+   "area": "A",
+   "q": "A turbocharged diesel engine has crankcase pressure that is higher than specified. The ventilation system is not restricted. Technician A says worn turbocharger shaft seals could be the cause. Technician B says a restricted air filter element could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Compressed air and exhaust leaking past the turbo seals travel down the oil drain into the crankcase. A restricted air filter lowers inlet pressure and does not pressurize the crankcase."
+  },
+  {
+   "id": "a9-002",
+   "area": "A",
+   "q": "The fuel of a common rail diesel is suspected of being contaminated. Technician A says if diesel exhaust fluid (DEF) was added to the fuel tank, replacing the fuel filter is the only repair needed. Technician B says gasoline in the diesel fuel can damage the high-pressure pump because it reduces lubrication. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "DEF is corrosive to fuel system parts; the tank must be drained, the system flushed and damaged parts replaced. The high-pressure pump is lubricated by the fuel, and gasoline has poor lubricity."
+  },
+  {
+   "id": "a9-003",
+   "area": "A",
+   "q": "A diesel engine runs rough and makes white smoke that smells of raw fuel for a few minutes after a cold start. Technician A says inoperative glow plugs could be the cause. Technician B says low compression could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "White smoke with a fuel odor is fuel that did not burn. Either fault leaves the cold combustion chamber without enough heat to ignite all of the fuel."
+  },
+  {
+   "id": "a9-004",
+   "area": "A",
+   "q": "A diesel engine has a stored diagnostic trouble code with the warning lamp on. Technician A says the code should be cleared before the freeze frame data is recorded. Technician B says disconnecting the batteries is the best way to verify that a repair was successful. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Clearing the code erases the freeze frame, so data is recorded first. A repair is verified by clearing codes with a scan tool and running the enabling conditions; disconnecting the batteries can also erase learned values."
+  },
+  {
+   "id": "a9-005",
+   "area": "A",
+   "q": "A light-duty diesel makes excessive black smoke under load. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "air leaking into the fuel supply line.",
+    "a restricted air filter element.",
+    "an EGR valve that is stuck open.",
+    "an injector with an eroded nozzle."
+   ],
+   "answer": 0,
+   "why": "Black smoke is partly burned fuel from too much fuel or too little air. Air in the supply line reduces fuel delivery and typically causes hard starting, stalling, low power or white smoke."
+  },
+  {
+   "id": "a9-006",
+   "area": "A",
+   "q": "A common rail diesel has a sharp knock at idle. The knock stops when cylinder 4 is cut out with a scan tool. Compression is even and crankshaft bearing clearances are good. Which of these is the MOST likely cause?",
+   "choices": [
+    "A worn idler gear in the front gear train",
+    "An over-fueling injector in cylinder 4",
+    "A cracked flexplate near the crank bolts",
+    "A failing belt-driven vacuum pump"
+   ],
+   "answer": 1,
+   "why": "The noise depends on combustion in cylinder 4, and the bearings are good, so abnormal injection is the likely source. The other parts keep turning during the cutout and would still make noise."
+  },
+  {
+   "id": "a9-007",
+   "area": "A",
+   "q": "An oil analysis from a diesel engine shows high silicon along with high iron and aluminum. Coolant and fuel content are normal. Which of these is the MOST likely cause?",
+   "choices": [
+    "Coolant entering through a cracked EGR cooler",
+    "Fuel entering from frequent incomplete regenerations",
+    "Dirt entering through a leaking air intake duct",
+    "Soot entering from retarded injection timing"
+   ],
+   "answer": 2,
+   "why": "Silicon with iron and aluminum usually means dirt is entering and wearing the cylinders and pistons. Silicon can also come from sealants or coolant additives, but here the coolant content is normal."
+  },
+  {
+   "id": "a9-008",
+   "area": "A",
+   "q": "A diesel pickup with two parallel 12-volt batteries cranks slowly each morning. The batteries are charged, separated and left overnight. Battery 1 reads 12.6 V and battery 2 reads 10.5 V. What is indicated?",
+   "choices": [
+    "The truck has a parasitic draw",
+    "The alternator is undercharging",
+    "Battery 1 is overcharged",
+    "Battery 2 has a shorted cell"
+   ],
+   "answer": 3,
+   "why": "Each good cell gives about 2.1 V, so 10.5 V indicates a dead cell. When connected in parallel, battery 2 drains battery 1 overnight. Batteries used in parallel are normally replaced as a set."
+  },
+  {
+   "id": "a9-009",
+   "area": "A",
+   "q": "A diesel vehicle has repeated headlight bulb failures and batteries that boil over. Battery voltage is 16.4 V at 1,500 rpm with the batteries fully charged. Which of these could be the cause?",
+   "choices": [
+    "A failed alternator voltage regulator",
+    "High resistance in the alternator output cable",
+    "A slipping alternator drive belt",
+    "An open alternator stator winding"
+   ],
+   "answer": 0,
+   "why": "A voltage of 16.4 V is an overcharge, meaning the regulator is not limiting field current. The other faults cause low output or low voltage at the batteries."
+  },
+  {
+   "id": "a9-010",
+   "area": "A",
+   "q": "A diesel engine loses power and dies after about 20 minutes of driving, then restarts after sitting. When it dies, the vacuum at the fuel supply pump inlet is 16 in. Hg. The maximum specification is 5 in. Hg. Which of these could be the cause?",
+   "choices": [
+    "A leaking high-pressure pump",
+    "Debris covering the fuel tank pickup",
+    "A restricted fuel return line",
+    "A loose supply line at the tank"
+   ],
+   "answer": 1,
+   "why": "High inlet vacuum means a restriction between the tank and the pump. Debris is drawn to the pickup during running and falls away at rest. A loose supply line would let in air and lower the vacuum."
+  },
+  {
+   "id": "a9-011",
+   "area": "A",
+   "q": "The oil level of a diesel engine rises between oil changes, and the oil is thin and smells like fuel. The injectors are not leaking. The vehicle makes only short trips. Which of these is the MOST likely cause?",
+   "choices": [
+    "A glow plug relay that stays on",
+    "A coolant leak in the engine oil cooler",
+    "Repeatedly interrupted DPF regenerations",
+    "An overfilled DEF tank"
+   ],
+   "answer": 2,
+   "why": "Many engines inject extra fuel late in the cycle to heat the exhaust for regeneration. When short trips interrupt and restart the process, some of the fuel washes down the cylinder walls into the oil."
+  },
+  {
+   "id": "a9-012",
+   "area": "B",
+   "q": "A cylinder head gasket for a diesel engine is available in several thicknesses. Technician A says the gasket thickness is selected from measured piston protrusion above the block deck. Technician B says a thicker gasket is used to raise the compression ratio. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Piston protrusion is measured and the grade that gives the correct piston-to-head clearance is fitted. A thicker gasket increases the clearance volume and lowers the compression ratio."
+  },
+  {
+   "id": "a9-013",
+   "area": "B",
+   "q": "A diesel cylinder head is being installed. Technician A says oil left in the blind bolt holes will improve clamping force. Technician B says the bolts should be tightened starting at the ends and working toward the center. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Trapped oil can hydraulically lock a bolt, giving a false torque reading or cracking the block. Head bolts are normally tightened from the center outward, in steps, following the service information."
+  },
+  {
+   "id": "a9-014",
+   "area": "B",
+   "q": "A diesel engine has a fuel film and a fuel odor in the coolant reservoir. The injectors are seated in replaceable sleeves that are surrounded by coolant. Which of these could be the cause?",
+   "choices": [
+    "A failed glow plug",
+    "A worn valve guide",
+    "A leaking charge air cooler",
+    "A cracked injector sleeve"
+   ],
+   "answer": 3,
+   "why": "A wet injector sleeve separates coolant from the injector bore. If it cracks or its seals leak, fuel or combustion gas can enter the coolant. The repair is verified by pressure testing."
+  },
+  {
+   "id": "a9-015",
+   "area": "B",
+   "q": "After a valve job, the intake valves of a diesel engine are recessed 0.065 in. below the head surface. The specification is 0.030-0.045 in. What should be done?",
+   "choices": [
+    "Replace the valve seats and recheck the recession",
+    "Install the head with a thicker head gasket",
+    "Grind the valve stem tips until it is in range",
+    "Install longer pushrods and set the valve lash"
+   ],
+   "answer": 0,
+   "why": "Too much recession increases the clearance volume, lowers compression and disturbs airflow. New seats, machined to the correct depth, bring the valves back into range; the other steps do not move the valve head."
+  },
+  {
+   "id": "a9-016",
+   "area": "B",
+   "q": "A diesel engine has four valves per cylinder and adjustable valve bridges (crossheads). What is the correct way to adjust the valve train?",
+   "choices": [
+    "Set the rocker lash, then loosen the bridge one full turn",
+    "Set the bridge to contact both valves, then set rocker lash",
+    "Set the bridge with one valve open, then set rocker lash",
+    "Set the rocker lash to zero, then torque the bridge screw"
+   ],
+   "answer": 1,
+   "why": "The bridge has to touch both valve stems at the same time so the valves open equally. Rocker lash is set after that with the valves closed; doing it in the reverse order changes the lash."
+  },
+  {
+   "id": "a9-017",
+   "area": "B",
+   "q": "Hydraulic lifters that have been pumped full of oil are installed in an interference-type pushrod diesel, and the rocker arms are torqued down. What should be done before the engine is cranked?",
+   "choices": [
+    "Back off each rocker arm bolt by one full turn",
+    "Rotate the crankshaft quickly by hand two turns",
+    "Wait for the lifters to bleed down as specified",
+    "Fill the cylinders with oil through the glow plug holes"
+   ],
+   "answer": 2,
+   "why": "Full lifters can hold valves open when the rocker arms are tightened, and the pistons can then hit the valves or bend pushrods. The service information gives a waiting time for the lifters to bleed down."
+  },
+  {
+   "id": "a9-018",
+   "area": "C",
+   "q": "A diesel engine uses oil jets to cool the undersides of the pistons. Technician A says a bent jet can be reused if engine oil pressure is normal. Technician B says a missing jet can cause piston damage and lower engine oil pressure. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A bent jet misses its target, and the piston overheats even when the oil pressure is normal. A missing jet leaves the piston without cooling and an open hole that bleeds off oil pressure."
+  },
+  {
+   "id": "a9-019",
+   "area": "C",
+   "q": "A diesel engine with replaceable wet cylinder liners is being assembled. Technician A says liner protrusion that is too low can cause the head gasket to leak. Technician B says liner protrusion is measured with the liner held down in the block. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The protruding liner clamps the fire ring of the gasket, so a low liner reduces sealing force. The liner is clamped or pressed down so that the measurement is made with it fully seated."
+  },
+  {
+   "id": "a9-020",
+   "area": "C",
+   "q": "Piston protrusion is being measured with a dial indicator on a diesel engine. Where should the indicator be placed on the piston crown?",
+   "choices": [
+    "On the thrust side edge of the piston only",
+    "At the deepest point of the combustion bowl",
+    "At 90 degrees to the piston pin, on one side",
+    "In line with the piston pin, on both sides"
+   ],
+   "answer": 3,
+   "why": "The piston rocks around the pin, so points on the thrust sides rise and fall. Measuring over the pin axis at two points and averaging them reduces the error."
+  },
+  {
+   "id": "a9-021",
+   "area": "C",
+   "q": "The top piston ring end gap on a diesel engine measures 0.008 in. in a new cylinder. The specification is 0.014-0.022 in. What should the technician do?",
+   "choices": [
+    "File the ring ends to the specified gap",
+    "Install the ring because the gap will increase",
+    "Hone the cylinder until the gap is correct",
+    "Use the ring in the second ring groove instead"
+   ],
+   "answer": 0,
+   "why": "If the gap is too small, the ends can butt together as the ring gets hot, which scores the cylinder or breaks the ring. The gap is set by filing the ring, never by enlarging a correctly sized bore."
+  },
+  {
+   "id": "a9-022",
+   "area": "C",
+   "q": "During an engine repair, a dent is found in the outer housing of a viscous (silicone-filled) crankshaft vibration damper. What should be done?",
+   "choices": [
+    "Rebalance the damper on the engine",
+    "Replace the damper",
+    "Drill and refill the damper with silicone",
+    "Reuse the damper if it has no leaks"
+   ],
+   "answer": 1,
+   "why": "The inner ring must float freely in fluid with very small clearances. A dent can lock or drag the ring, which ends the damping and may lead to a broken crankshaft."
+  },
+  {
+   "id": "a9-023",
+   "area": "C",
+   "q": "A diesel vehicle with a manual transmission rattles at idle and bangs when the engine is shut off. The transmission and clutch disc are good. What should be checked?",
+   "choices": [
+    "Crankshaft position sensor air gap",
+    "Camshaft bearing oil clearance",
+    "Dual-mass flywheel free play and rock",
+    "Crankshaft pilot bearing preload"
+   ],
+   "answer": 2,
+   "why": "The springs of a dual-mass flywheel absorb diesel torsional pulses. When they wear, the two masses knock together, mostly at idle, start-up and shutdown. Rotation and rock are compared with the maker's limits."
+  },
+  {
+   "id": "a9-024",
+   "area": "D",
+   "q": "A diesel engine equipped with a diesel particulate filter (DPF) is due for an oil change. Technician A says the specified low-ash oil should be used. Technician B says ash from the wrong oil will be burned off during the next regeneration. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Metallic additives in the oil leave ash that collects in the DPF. Regeneration burns soot but not ash, so oil with too much ash shortens filter life."
+  },
+  {
+   "id": "a9-025",
+   "area": "D",
+   "q": "The cooling system of a diesel engine is going to be topped up. Technician A says any coolant can be mixed with extended-life organic acid coolant without affecting its service life. Technician B says hard tap water is preferred for mixing because its minerals protect the metal. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Mixing coolant types dilutes the inhibitors and shortens their life. Minerals in hard water form scale and use up the inhibitors, so premixed coolant or deionized water is recommended."
+  },
+  {
+   "id": "a9-026",
+   "area": "D",
+   "q": "A turbocharger has failed, and its replacement is being installed. Technician A says repeated shutdown right after heavy loads could have coked the oil in the bearing housing. Technician B says a restricted oil drain line can push oil past the seals of the new turbocharger. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Heat soak with no oil flow bakes the oil into hard deposits, so a cool-down idle is advised. The drain works by gravity, so a restriction raises the oil level in the housing and forces oil past the seals."
+  },
+  {
+   "id": "a9-027",
+   "area": "D",
+   "q": "During a loaded road test, a diesel engine runs at a steady 195 F coolant temperature and 232 F oil temperature. The maximum difference allowed is 15 F. Both sensors are accurate. Which of these is the MOST likely cause?",
+   "choices": [
+    "A thermostat that is stuck open",
+    "A restricted charge air cooler",
+    "A slipping cooling fan clutch",
+    "A restricted engine oil cooler"
+   ],
+   "answer": 3,
+   "why": "Normal coolant temperature with hot oil shows that heat is not moving from the oil to the coolant. Deposits in the coolant side of the oil cooler are a common cause. A slipping fan would raise the coolant temperature too."
+  },
+  {
+   "id": "a9-028",
+   "area": "D",
+   "q": "A diesel engine has 12 psi of oil pressure at 1,800 rpm hot; the specification is 40 psi. Bearing clearances, oil level, pickup tube and a new oil pump have been checked and are good. Which of these could be the cause?",
+   "choices": [
+    "An oil pressure regulator valve stuck open",
+    "An oil filter anti-drainback valve leaking",
+    "An oil cooler bypass valve stuck open",
+    "A piston cooling jet that is plugged"
+   ],
+   "answer": 0,
+   "why": "A regulator valve held open by debris or a scored bore returns too much oil to the pan. A leaking anti-drainback valve only delays pressure at start-up, an open cooler bypass does not dump oil from the system, and a plugged jet reduces oil flow out of the gallery."
+  },
+  {
+   "id": "a9-029",
+   "area": "D",
+   "q": "A diesel engine pushes coolant from its reservoir under load. With a gauge attached, system pressure climbs to 20 psi within one minute of a cold start. The system uses a 16 psi cap. Which of these is the MOST likely cause?",
+   "choices": [
+    "Coolant leaking through the water pump seal",
+    "Combustion gas leaking past the head gasket",
+    "A thermostat that remains open when cold",
+    "A coolant temperature sensor that reads high"
+   ],
+   "answer": 1,
+   "why": "The coolant has not had time to heat and expand, so the rapid pressure rise has to come from combustion gas. A water pump seal leak would lose pressure, not build it."
+  },
+  {
+   "id": "a9-030",
+   "area": "D",
+   "q": "A diesel pickup has a constant loud fan roar and reduced fuel economy. The control module commands the electronic viscous fan clutch to 10 percent, but the fan turns at nearly the same speed as its pulley. Coolant temperature is normal. What is indicated?",
+   "choices": [
+    "The fan shroud is missing",
+    "The coolant sensor is reading high",
+    "The fan clutch is locked up",
+    "The fan drive belt is slipping"
+   ],
+   "answer": 2,
+   "why": "With a 10 percent command, the fan should turn much slower than the pulley. Fan speed near input speed means the clutch is engaged. A sensor reading high would have increased the command."
+  },
+  {
+   "id": "a9-031",
+   "area": "E",
+   "q": "A variable geometry turbocharger (VGT) is being discussed. Technician A says closing the vanes at low engine speed increases exhaust gas velocity and speeds up the turbine. Technician B says vanes that are stuck fully open will cause overboost at low engine speed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Closing the vanes narrows the path and speeds up the gas, which builds boost sooner. Vanes stuck open act like an oversized turbine and cause lag and low boost at low speed."
+  },
+  {
+   "id": "a9-032",
+   "area": "E",
+   "q": "A charge air cooler is going to be tested for leaks. Technician A says full shop air line pressure should be applied to the cooler. Technician B says regulated low pressure should be applied, and the pressure drop over time compared with the specification. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Test pressure is regulated, typically to around 30 psi or less, with plugs that are safely secured. Full shop air can burst the cooler or launch a plug. A small pressure loss over time is often allowed."
+  },
+  {
+   "id": "a9-033",
+   "area": "E",
+   "q": "A diesel particulate filter (DPF) has a high differential pressure reading soon after a successful regeneration. Technician A says another regeneration will remove the remaining ash. Technician B says the DPF may need off-vehicle cleaning or replacement. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Regeneration oxidizes soot, but ash does not burn. If the restriction remains after a complete regeneration, ash loading is likely, and the filter has to be cleaned off the vehicle or replaced."
+  },
+  {
+   "id": "a9-034",
+   "area": "E",
+   "q": "The EGR cooler of a diesel engine is being diagnosed. Technician A says an internal leak in the cooler can cause coolant loss and white exhaust smoke. Technician B says soot that restricts the cooler can set a code for insufficient EGR flow. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A cracked cooler lets coolant into the exhaust and intake stream, where it turns to steam. Soot buildup narrows the passages and reduces the flow measured by the control module."
+  },
+  {
+   "id": "a9-035",
+   "area": "E",
+   "q": "A glow plug system is being tested on a cold engine that starts hard. Technician A says a clamp-on ammeter can show whether a glow plug is drawing current. Technician B says a disconnected glow plug with infinite resistance from its terminal to its body is open and should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A glow plug that draws no current when it is powered, or one that measures infinite resistance from its terminal to its body, has an open element."
+  },
+  {
+   "id": "a9-036",
+   "area": "E",
+   "q": "Diesel exhaust fluid (DEF) is being discussed. Technician A says tap water can be added to stretch the DEF when the tank is low. Technician B says white crystals around the DEF injector prove that coolant is leaking into the exhaust. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "DEF must be 32.5 percent urea in purified water; tap water dilutes it, and the minerals can poison the catalyst. White crystals are urea that has dried, usually from a DEF leak or poor spray."
+  },
+  {
+   "id": "a9-037",
+   "area": "E",
+   "q": "A diesel sets a code for low SCR catalyst efficiency. A refractometer reading shows 22 percent urea in the DEF tank. What should be done first?",
+   "choices": [
+    "Replace the SCR catalyst and both NOx sensors",
+    "Add concentrated urea to the DEF tank",
+    "Perform a stationary regeneration of the DPF",
+    "Drain the tank and refill it with fresh DEF"
+   ],
+   "answer": 3,
+   "why": "DEF should be 32.5 percent urea. Diluted DEF does not supply enough ammonia to reduce NOx, so fluid quality is corrected before the catalyst or sensors are judged."
+  },
+  {
+   "id": "a9-038",
+   "area": "E",
+   "q": "A DPF differential pressure sensor shows 1.5 psi on a scan tool with the key on and the engine off. The reading is the same with both hoses disconnected from the sensor. What is indicated?",
+   "choices": [
+    "A faulty sensor or sensor circuit",
+    "A DPF that is loaded with soot",
+    "A restricted muffler behind the DPF",
+    "A DPF with a cracked substrate"
+   ],
+   "answer": 0,
+   "why": "With the engine off and both ports open to the air, the difference must be zero. The false reading can trigger unneeded regenerations or hide the true soot load."
+  },
+  {
+   "id": "a9-039",
+   "area": "E",
+   "q": "During an active regeneration, exhaust temperature is 620 F entering the diesel oxidation catalyst (DOC) and 630 F leaving it. The control module is commanding, and the engine is delivering, post-injection fuel. Which of these is the MOST likely cause?",
+   "choices": [
+    "A DPF that has lost its filter substrate",
+    "A DOC that is no longer oxidizing fuel",
+    "A DEF injector that is stuck closed",
+    "An EGR cooler that is restricted"
+   ],
+   "answer": 1,
+   "why": "The DOC should burn the extra fuel and raise its outlet temperature to about 1,000 F or more. With fuel delivered and inlet temperature high enough, almost no rise points to a failed or fouled DOC."
+  },
+  {
+   "id": "a9-040",
+   "area": "E",
+   "q": "A diesel engine has low power. At 2,500 rpm, exhaust pressure is 6.0 psi ahead of the DPF and 0.3 psi behind it. The specification is 1.5 psi maximum ahead of the DPF. What is indicated?",
+   "choices": [
+    "The muffler is restricted",
+    "The turbine outlet is restricted",
+    "The DPF is restricted",
+    "The tailpipe is restricted"
+   ],
+   "answer": 2,
+   "why": "The pressure drops across the DPF, so the restriction is in the filter. A blocked muffler or tailpipe would raise the pressure behind the DPF as well."
+  },
+  {
+   "id": "a9-041",
+   "area": "E",
+   "q": "A diesel engine has low power and dark smoke under load. Restriction between the air filter and the turbocharger inlet is 30 in. H2O at full load. The maximum specification is 25 in. H2O. What should be done first?",
+   "choices": [
+    "Pressure test the charge air cooler",
+    "Replace the turbocharger assembly",
+    "Clean the EGR valve and its cooler",
+    "Inspect the air filter and inlet duct"
+   ],
+   "answer": 3,
+   "why": "High restriction ahead of the compressor means a plugged filter or blocked inlet duct. The charge air cooler is after the compressor and would not cause this reading."
+  },
+  {
+   "id": "a9-042",
+   "area": "E",
+   "q": "A diesel engine has an electric intake throttle that is commanded closed at key-off. The engine now shudders heavily as it shuts down, but it runs normally. Which of these could be the cause?",
+   "choices": [
+    "An intake throttle that is stuck open",
+    "An EGR valve that is stuck closed",
+    "A glow plug module that has failed",
+    "A charge air cooler that is leaking"
+   ],
+   "answer": 0,
+   "why": "Closing the throttle at shutdown cuts off the air so there is little compression, and the engine stops smoothly. If it stays open, the engine keeps compressing full charges as it stops and shakes."
+  },
+  {
+   "id": "a9-043",
+   "area": "E",
+   "q": "A diesel has oil in the charge air piping and high crankcase pressure. Cylinder compression and the turbocharger are good. Crankcase pressure is normal when the crankcase ventilation filter is removed for a test. What should be done?",
+   "choices": [
+    "Replace the piston rings",
+    "Replace the ventilation filter",
+    "Replace the charge air cooler",
+    "Replace the valve stem seals"
+   ],
+   "answer": 1,
+   "why": "The pressure drops when the filter is out of the circuit, so the filter is plugged. The trapped pressure hinders the turbo oil drain and pushes oil into the intake side."
+  },
+  {
+   "id": "a9-044",
+   "area": "E",
+   "q": "A diesel engine with an electric grid-type intake air heater starts hard in cold weather. When the heater is commanded on, 12.2 V is measured across the heater terminals, but a clamp meter shows 0 amps in its cable. What is indicated?",
+   "choices": [
+    "A shorted heater element",
+    "A failed heater relay",
+    "An open heater element",
+    "Low battery voltage"
+   ],
+   "answer": 2,
+   "why": "Full voltage across the terminals proves the relay, feed and ground are good. No current with voltage applied means the element is open. A short would draw very high current."
+  },
+  {
+   "id": "a9-045",
+   "area": "F",
+   "q": "Common rail injectors with calibration codes are being serviced. Technician A says the code of a new injector must be entered into the control module for the cylinder where it is installed. Technician B says when two injectors are swapped between cylinders, the codes in the module should be left as they were. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The code describes the flow of that individual injector, so it must follow the injector to whatever cylinder it is installed in. If the codes are not changed after a swap, fueling will be wrong on both cylinders."
+  },
+  {
+   "id": "a9-046",
+   "area": "F",
+   "q": "A fuel leak is suspected in the high-pressure side of a common rail system. Technician A says the engine should be shut off and the pressure allowed to bleed down before any line is loosened. Technician B says a gloved hand can be passed along the lines at idle to feel for the leak. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Rail pressure is thousands of psi and can stay high for some time after shutdown. A spray that fine can go through gloves and skin, so cardboard is used to look for leaks, never a hand."
+  },
+  {
+   "id": "a9-047",
+   "area": "F",
+   "q": "A return flow test on a common rail engine shows one injector returning five times as much fuel as the others. Technician A says a plugged nozzle in that injector is the cause. Technician B says the injector is leaking internally and could cause a long crank time. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "High return flow is fuel escaping past worn internal valves. The lost volume can keep the rail from reaching the pressure needed to start. A plugged nozzle reduces delivery but does not raise return flow like this."
+  },
+  {
+   "id": "a9-048",
+   "area": "F",
+   "q": "A hydraulically actuated electronic unit injector (HEUI) system is being diagnosed on an engine that cranks but does not start. Technician A says a camshaft lobe and rocker arm create the injection pressure in this system. Technician B says a leaking injector O-ring that lowers injection control (oil) pressure could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "HEUI uses high-pressure engine oil to drive the injector's intensifier piston. External or internal oil leaks can keep injection control pressure below the starting minimum. Cam-driven injection is used with EUI systems."
+  },
+  {
+   "id": "a9-049",
+   "area": "F",
+   "q": "A diesel engine starts and then stalls after sitting overnight. Air in the fuel system is suspected. Technician A says a clear section of hose in the supply line can be used to look for bubbles. Technician B says a fitting on the suction side can let in air without leaving a visible fuel leak. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The suction side runs below atmospheric pressure, so a loose fitting draws air in and may stay dry outside. Bubbles seen through a clear hose confirm the problem and help to locate it."
+  },
+  {
+   "id": "a9-050",
+   "area": "F",
+   "q": "A diesel engine with cam-operated electronic unit injectors (EUI) is being serviced. Technician A says a common rail supplies each EUI with fuel that is already at full injection pressure. Technician B says an EUI can be replaced without checking its rocker arm or height adjustment. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Each EUI is fed at low pressure and makes its own injection pressure with a plunger driven by the cam and rocker arm. Injector height or rocker adjustment is checked and set after installation."
+  },
+  {
+   "id": "a9-051",
+   "area": "F",
+   "q": "A three-wire fuel rail pressure sensor has a constant 0.0 V signal on the scan tool, even with the engine running. The sensor has a good 5 V reference and ground. With the sensor unplugged, jumping the 5 V reference to the signal wire makes the scan tool show 5.0 V. Technician A says the signal wire is open between the sensor and the control module. Technician B says the control module is faulty and should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The jumper test proves that the signal wire and the module input both work. With good reference voltage and ground, the remaining suspect is the sensor itself."
+  },
+  {
+   "id": "a9-052",
+   "area": "F",
+   "q": "A common rail diesel cranks but does not start. Rail pressure reaches only 1,500 psi; 4,000 psi is needed. Supply pressure is good, injector return flow is within specification, and the pressure control and relief valves are not leaking. Which of these could be the cause?",
+   "choices": [
+    "A restricted fuel supply filter",
+    "A plugged injector nozzle",
+    "An inoperative glow plug relay",
+    "A worn high-pressure pump"
+   ],
+   "answer": 3,
+   "why": "Good supply pressure rules out the filter, and the leak paths from the rail have been checked. The pump is not making enough volume. A plugged nozzle would not use up rail pressure, and glow plugs do not affect it."
+  },
+  {
+   "id": "a9-053",
+   "area": "F",
+   "q": "A diesel lacks power under load. Fuel supply pressure under load is 14 psi ahead of the engine-mounted filter and 4 psi after it. The minimum specification after the filter is 10 psi. What should be done?",
+   "choices": [
+    "Replace the engine-mounted fuel filter",
+    "Replace the electric fuel supply pump",
+    "Replace the high-pressure fuel pump",
+    "Replace the fuel tank pickup strainer"
+   ],
+   "answer": 0,
+   "why": "The 10 psi drop occurs across the filter. Pressure ahead of it is good, so the supply pump and the tank pickup are delivering enough fuel."
+  },
+  {
+   "id": "a9-054",
+   "area": "F",
+   "q": "The water-in-fuel lamp comes on. The separator is drained and the lamp goes out, but it comes back on two days later with more water in the separator. What should the technician do next?",
+   "choices": [
+    "Replace the water-in-fuel sensor and its harness",
+    "Check the tank for water and clean it as needed",
+    "Add an alcohol-based additive to the fuel tank",
+    "Replace the high-pressure pump and fuel rails"
+   ],
+   "answer": 1,
+   "why": "Finding water again shows that the sensor is correct and that the source is upstream, most likely in the tank. Alcohol can carry water through the separator and reduces lubrication of the injection parts."
+  },
+  {
+   "id": "a9-055",
+   "area": "F",
+   "q": "A diesel ran well yesterday but stalls soon after start-up this morning at -5 F. The fuel in the filter housing is cloudy and thick. The tank was last filled in a warm climate. What is the MOST likely cause?",
+   "choices": [
+    "Microbial growth has plugged the fuel return line",
+    "Excess cetane has made the fuel ignite too early",
+    "Wax from summer-grade fuel has plugged the filter",
+    "Gasoline in the tank has thinned the diesel fuel"
+   ],
+   "answer": 2,
+   "why": "Below its cloud point, diesel forms wax crystals that plug the filter. The repair is to warm the system, replace the filter and use winter-blended or properly treated fuel."
+  },
+  {
+   "id": "a9-056",
+   "area": "F",
+   "q": "The high-pressure pump of a common rail diesel has failed, and bright metal particles are found in the fuel rail and the return line. Which repair is correct?",
+   "choices": [
+    "Replace the pump and all the fuel filters, then clear the trouble codes",
+    "Replace the pump and add a lubricity additive to the fuel in the tank",
+    "Replace the pump and flush the injectors in place with clean solvent",
+    "Replace the pump, injectors, rails and lines, and clean the low side"
+   ],
+   "answer": 3,
+   "why": "The debris has traveled through the whole high-pressure system and back to the tank through the return. Parts that can hold debris are replaced, and the tank and low-pressure lines are cleaned, or the new pump and injectors will fail."
+  },
+  {
+   "id": "a9-057",
+   "area": "F",
+   "q": "A diesel has reduced power and a pedal sensor correlation code. As the pedal is pressed, sensor 1 rises from 1.0 to 4.0 V. Sensor 2 should rise from 0.5 to 2.0 V but stays at 0.5 V at the pedal connector. References and grounds are good. What is the MOST likely cause?",
+   "choices": [
+    "A faulty accelerator pedal position sensor",
+    "An open signal wire to the control module",
+    "A sticking electronic intake throttle",
+    "A faulty engine control module driver"
+   ],
+   "answer": 0,
+   "why": "Sensor 2 has good power and ground but its output does not change at the sensor itself, so the pedal assembly is faulty. An open signal wire between the pedal and module would not stop the signal from changing at the pedal."
+  },
+  {
+   "id": "a9-058",
+   "area": "F",
+   "q": "A diesel has low fuel supply pressure. With the electric supply pump running, 9.6 V is measured across the pump terminals. Battery voltage is 13.9 V, and the voltage drop on the ground side of the pump is 0.1 V. Which of these could be the cause?",
+   "choices": [
+    "A corroded pump ground connection",
+    "High resistance at the pump relay contacts",
+    "An open in the pump motor winding",
+    "A pressure regulator that is stuck open"
+   ],
+   "answer": 1,
+   "why": "About 4.2 V is being lost on the feed side, since the ground side drops only 0.1 V. Burned relay contacts are a common cause. An open winding would show nearly full voltage with the pump not running."
+  },
+  {
+   "id": "a9-059",
+   "area": "F",
+   "q": "A common rail diesel starts and then stalls after about two seconds every time. The security lamp flashes rapidly. Fuel supply pressure and cranking rail pressure are normal. What should be checked first?",
+   "choices": [
+    "The high-pressure pump timing and drive",
+    "The DPF soot load and regeneration history",
+    "The theft deterrent system and key recognition",
+    "The exhaust pressure ahead of the turbocharger"
+   ],
+   "answer": 2,
+   "why": "Many theft deterrent systems let the engine start briefly and then shut off the fuel. The flashing security lamp with normal pressures points to the immobilizer."
+  },
+  {
+   "id": "a9-060",
+   "area": "F",
+   "q": "A diesel with an electronically controlled pump-line-nozzle system has black smoke and a knock from cylinder 2. On a nozzle tester, the cylinder 2 injector opens at 1,500 psi. The specification is 2,700 psi. Which of these could be the cause?",
+   "choices": [
+    "A plugged nozzle orifice",
+    "A plugged injector return",
+    "A sticking glow plug tip",
+    "A weak nozzle spring"
+   ],
+   "answer": 3,
+   "why": "The spring sets the opening pressure. A weak spring lets the nozzle open early at low pressure, so the fuel is poorly atomized and causes a knock and smoke. Plugged orifices restrict flow but do not lower the opening pressure."
+  }
+ ]
+}

@@ -1,0 +1,1195 @@
+{
+ "id": "t7",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area covers the first part of any truck HVAC job: staying safe, confirming the complaint, and using your senses, temperatures and codes to choose a direction. Ask when the problem happens, such as on grades, at idle or parked overnight. Trucks have more equipment than cars, so identify which system serves the cab, the sleeper or both.",
+   "topics": [
+    {
+     "title": "Vehicle type and safety",
+     "points": [
+      "Identify the power source first: diesel, gasoline, natural gas, propane, or high-voltage electric.",
+      "LNG normally has no odorant. Use a methane detector and good ventilation, and keep ignition sources away.",
+      "Orange cables mean high voltage. Use tested insulating gloves with leather protectors until the circuit is proven dead.",
+      "Capacitors stay charged after the disconnect opens. Wait the specified time, then measure.",
+      "Wear eye protection and gloves around refrigerant. Liquid refrigerant causes frostbite.",
+      "Chock the wheels, and support a tilted cab or hood with its lock before working under it."
+     ]
+    },
+    {
+     "title": "Confirming the complaint",
+     "points": [
+      "Ask the driver about load, grade, engine speed, outside temperature and whether the truck was parked.",
+      "Check service history and bulletins. Several recharges point to a leak that was never repaired.",
+      "Road test under the conditions that cause the problem.",
+      "Compressor cutoff on a long grade can be the engine ECM reacting to high coolant temperature.",
+      "Compare cab and sleeper performance. A fault in both points to shared parts; a fault in one points to its own parts."
+     ]
+    },
+    {
+     "title": "Sight, sound, smell and touch",
+     "points": [
+      "A noise that stops when the clutch engages points to the pulley bearing. One that starts with engagement points to the compressor or its mounts.",
+      "A short hiss after shutdown is pressure equalizing and can be normal.",
+      "Oily dirt at a fitting marks a likely refrigerant leak.",
+      "A sharp temperature drop across a drier, hose or fitting marks a restriction.",
+      "A musty smell suggests growth on the evaporator or a plugged drain. A sweet smell suggests a heater core leak."
+     ]
+    },
+    {
+     "title": "Performance tests and codes",
+     "points": [
+      "Record ambient temperature, humidity, engine speed, pressures and vent temperature.",
+      "A parked truck has no ram air, so the engine fan or a shop fan must supply the condenser.",
+      "Truck codes are often shown as an SPN, which names the circuit or parameter, and an FMI, which describes the type of failure.",
+      "An FMI 5 generally means current below normal or an open circuit. An FMI 6 means current above normal or a grounded circuit.",
+      "Record active and inactive codes before clearing anything."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Warm air only on long grades",
+     "cause": "ECM compressor cutoff from high coolant temperature. Watch coolant temperature and compressor command on a road test."
+    },
+    {
+     "symptom": "Growl that stops when the clutch engages",
+     "cause": "Clutch pulley bearing. Remove the belt and spin the pulley by hand."
+    },
+    {
+     "symptom": "Oily dirt around a fitting",
+     "cause": "Refrigerant and oil leak. Clean it, then confirm with a detector or dye."
+    },
+    {
+     "symptom": "Large temperature drop across the receiver/drier",
+     "cause": "Restricted drier. Check temperatures at the inlet and outlet, then replace it."
+    },
+    {
+     "symptom": "Cab good, sleeper poor",
+     "cause": "A fault in the sleeper branch: valve, solenoid, blower, filter or coolant shutoff."
+    }
+   ],
+   "traps": [
+    "Do not rely on smell to find an LNG leak.",
+    "Topping off a system without finding the leak is not a repair, and it leaves the charge amount unknown.",
+    "Gauge readings mean little without ambient temperature and humidity."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "Half of the test comes from this area. It covers pressures, leak testing, refrigerant and oil service, the compressor and clutch, and every part in the refrigerant circuit, often with a second evaporator in the sleeper. Long hoses, vibration and stacked coolers cause many truck failures, so keep them in mind with every question.",
+   "topics": [
+    {
+     "title": "Reading the system",
+     "points": [
+      "High superheat at one evaporator means it is starved. Near-zero superheat means it is flooded.",
+      "When the cab cools and the sleeper does not, the compressor, condenser and drier are probably good.",
+      "Cooling that stops after a while, with the low side in a vacuum, then returns after a rest, points to moisture freezing at the valve.",
+      "Static pressure well above the chart, with pure refrigerant, means air in the system.",
+      "A sight glass can be clear when the system is full, overcharged or empty. Do not use it alone.",
+      "A moisture indicator in its wet color means the drier is saturated and must be replaced."
+     ]
+    },
+    {
+     "title": "Recovery, evacuation and charging",
+     "points": [
+      "Identify refrigerant first. Trucks are often topped off on the road with unknown products.",
+      "Measure the oil removed in recovery, and put back the same amount of new oil.",
+      "Cab-and-sleeper systems hold more and take longer to evacuate. Cold shops make it slower still.",
+      "Use a micron gauge to judge the vacuum. A dial gauge cannot show remaining moisture.",
+      "Charge by weight, and convert carefully: 0.25 lb is 4 oz, 0.5 lb is 8 oz, 0.75 lb is 12 oz.",
+      "Pressure test with regulated dry nitrogen. Never use oxygen or shop air.",
+      "Change the vacuum pump oil on schedule. Milky oil holds water and limits the vacuum."
+     ]
+    },
+    {
+     "title": "Compressor, clutch and belt drive",
+     "points": [
+      "Use the oil type and viscosity on the label, and correct the quantity when fitting a new compressor.",
+      "A clutch gap that is too small drags when off. One that is too large slips under load.",
+      "Low voltage at the coil also makes a clutch slip. Measure it with the clutch engaged.",
+      "A chirp that stops for a moment with a water mist points to pulley misalignment.",
+      "Loose or cracked compressor mounts throw belts and break hoses.",
+      "Repeat compressor failures come from debris, low charge, wrong oil quantity or liquid flooding."
+     ]
+    },
+    {
+     "title": "Condenser, evaporator and flow parts",
+     "points": [
+      "The condenser often sits in front of the charge air cooler and radiator. Look between the coolers for debris.",
+      "Clean fins from the engine side toward the front, with low pressure.",
+      "Clamp the expansion valve bulb tightly to a clean suction line and insulate it.",
+      "The thermostatic switch capillary must sit in the evaporator fins, or the core will freeze.",
+      "After a compressor failure, replace the drier or accumulator, the metering device and usually a parallel-flow condenser.",
+      "Sleeper units have their own filter and return-air grille, which bedding can block.",
+      "Keep evaporator drains clear so that water does not collect in the case."
+     ]
+    },
+    {
+     "title": "Pressure protection",
+     "points": [
+      "A binary switch has low and high cutouts. A trinary switch also has a mid-range contact that calls for the fan.",
+      "In cold weather, low static pressure can keep the low-pressure switch open. This is normal.",
+      "The relief valve is the last protection. If it opened, find out why the cutout and the fan did not prevent it.",
+      "Never leave a pressure switch bypassed."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Low side falls into a vacuum after 20 minutes, recovers with rest",
+     "cause": "Moisture freezing at the expansion valve. Replace the drier and evacuate deeply."
+    },
+    {
+     "symptom": "Sleeper not cool, cab normal",
+     "cause": "Sleeper expansion valve, solenoid or airflow. Compare line temperatures and superheat."
+    },
+    {
+     "symptom": "High head pressure at highway speed",
+     "cause": "Debris between stacked coolers, air in the system or an overcharge."
+    },
+    {
+     "symptom": "Evaporator ices up on long trips",
+     "cause": "Thermostatic switch stuck closed or its capillary tube out of the fins."
+    },
+    {
+     "symptom": "Broken compressor reeds",
+     "cause": "Liquid slugging. Check the expansion valve bulb and look for an overcharge."
+    },
+    {
+     "symptom": "Fan engages for coolant temperature but not for A/C pressure",
+     "cause": "Trinary switch mid-range contacts, wiring or an ECM setting."
+    },
+    {
+     "symptom": "Relief valve has opened",
+     "cause": "Extreme head pressure. Check the fan and condenser, and look for a bypassed cutout."
+    }
+   ],
+   "traps": [
+    "The decimal part of a pound is not ounces. 3.75 lb is 3 lb 12 oz.",
+    "A clear sight glass does not prove a full charge.",
+    "A new relief valve or pressure switch does not fix the cause of high pressure.",
+    "An orifice tube or drier with debris in it is replaced, not cleaned."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area links cab and sleeper heat to the diesel cooling system. Know how coolant reaches each heater core, how to test coolant for freeze protection and additive level, and how fans, caps and thermostats affect outlet temperature. Measured temperatures at hoses and cores settle most questions.",
+   "topics": [
+    {
+     "title": "Cab and sleeper heat",
+     "points": [
+      "Sleeper heat often has its own shutoff valves. Two cold hoses at the sleeper usually mean that a valve is closed.",
+      "Both hoses hot but cool air means a door, valve control or airflow problem.",
+      "One hose hot and the other much cooler means low flow through that core.",
+      "A thermostat stuck open gives a cool engine, weak heat and poor fuel economy.",
+      "Open the heater valves when filling, so that the cores and long lines bleed."
+     ]
+    },
+    {
+     "title": "Fogging",
+     "points": [
+      "Defrost should run the compressor when conditions allow, because the evaporator dries the air.",
+      "Fresh air clears the glass faster than recirculated air.",
+      "An oily or sweet-smelling film on the glass means a heater core leak.",
+      "Wet carpet, snow from boots or a plugged evaporator drain adds moisture to the cab."
+     ]
+    },
+    {
+     "title": "Coolant testing and service",
+     "points": [
+      "Test freeze protection with a refractometer and additive level with the correct test strips.",
+      "Conventional heavy-duty coolant needs supplemental coolant additive (SCA) to protect wet liners from cavitation pitting.",
+      "Too much additive can form gel and deposits that plug small passages.",
+      "Extended-life coolant has its own test and extender. Do not mix types without checking the maker's rules.",
+      "Never open a hot cooling system.",
+      "After a refill, warm the engine fully, let it cool, and recheck the level."
+     ]
+    },
+    {
+     "title": "Cooling system parts",
+     "points": [
+      "Constant-tension clamps stop cold leaks, because they follow the hose as it shrinks.",
+      "Use clamps with a smooth inner band on silicone hose.",
+      "Bubbles in the surge tank only while the air compressor pumps point to an air compressor head or gasket leak.",
+      "Constant bubbles that rise with engine load point to a cylinder head gasket or injector sleeve.",
+      "Many air-operated fan clutches lock on when air pressure is lost. Check which type the truck has.",
+      "A missing shroud or recirculation shield lets hot air go back through the radiator at low speed."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "No sleeper heat, cab heat good",
+     "cause": "Closed sleeper coolant valve, or air trapped in the sleeper lines. Feel both hoses."
+    },
+    {
+     "symptom": "Engine runs cool, weak heat",
+     "cause": "Thermostat stuck open or fan locked on. Watch how early the upper hose warms."
+    },
+    {
+     "symptom": "Coolant puddle after a cold night only",
+     "cause": "Cold-flow leak at a hose clamp. Fit constant-tension clamps."
+    },
+    {
+     "symptom": "Surge tank bubbles that follow the air governor",
+     "cause": "Air compressor gasket leak. Compare loaded and unloaded operation."
+    },
+    {
+     "symptom": "Glass fogs on defrost",
+     "cause": "Compressor not running in defrost, recirculation door stuck, or a wet case."
+    }
+   ],
+   "traps": [
+    "Good freeze protection does not prove that the additive level is good. Test both.",
+    "One full surge tank does not mean the system is full. Air purges as the thermostat opens.",
+    "Replacing a heater core will not help if a shutoff valve is closed."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers the electrical, air-operated and electronic controls for truck HVAC, as well as auxiliary power units, inverters and shore power. Follow power, ground, signal and air supply in order. Check programming and parameters whenever a module has been replaced.",
+   "topics": [
+    {
+     "title": "Blower, clutch and fan circuits",
+     "points": [
+      "Measure clutch voltage across the coil with the clutch engaged. If it is low, test the feed and ground sides separately.",
+      "A shorted blower transistor gives full speed all the time. An open one gives no blower.",
+      "A motor that draws well above its specification and turns hard is dragging. Replace the motor, not only the fuse.",
+      "Roof-mounted condenser fans are exposed to weather, so check connectors and grounds for corrosion.",
+      "Most HVAC circuits are 12 volts, but verify the system voltage before testing."
+     ]
+    },
+    {
+     "title": "Air-operated controls",
+     "points": [
+      "Some trucks use chassis air to move doors, heater valves, shutters and the fan clutch.",
+      "Check solenoid power and ground, then air at the inlet, then air at the outlet.",
+      "Supply air at the inlet and none at the outlet, with the solenoid energized, means the valve has failed.",
+      "Air at the outlet with no movement means a leaking line, a leaking actuator or a binding door.",
+      "HVAC air circuits are fed through a protection valve, so low truck air pressure can disable them."
+     ]
+    },
+    {
+     "title": "Electronic controls and service tools",
+     "points": [
+      "Compare the requested, commanded and actual values on the service tool.",
+      "After an ECM or body module is replaced, check that A/C and fan parameters are set for the vehicle.",
+      "Compare sensor data with a thermometer placed next to the sensor.",
+      "An inactive code is a fault that was present at some time. Test the circuit before replacing anything.",
+      "Calibrate door actuators after replacement if the maker requires it."
+     ]
+    },
+    {
+     "title": "APU, inverter and shore power",
+     "points": [
+      "Battery-powered units shut off at a set voltage to save power for starting. Short run time points to the batteries or charging.",
+      "An inverter shuts down when its input voltage is low. Measure at the inverter while it is loaded.",
+      "If the 120-volt unit runs on shore power, look at the inverter, batteries and cables.",
+      "An engine-driven APU may have its own compressor, condenser and belt. Diagnose it as a separate A/C system.",
+      "Disconnect shore power and shut off the inverter and APU before working on 120-volt wiring."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Fan clutch on all the time",
+     "cause": "No air at a spring-engaged clutch, or a constant fan request. Check air at the hub and the fan command."
+    },
+    {
+     "symptom": "Blower at full speed on every setting",
+     "cause": "Shorted power transistor. Unplug the control signal to confirm."
+    },
+    {
+     "symptom": "Clutch slips, low voltage across the coil",
+     "cause": "Voltage drop in the relay, wiring or ground. Test each side under load."
+    },
+    {
+     "symptom": "Sleeper blows full cold past the set temperature",
+     "cause": "Sleeper sensor reading warm. Compare data with a thermometer."
+    },
+    {
+     "symptom": "Inverter shuts off as the A/C starts",
+     "cause": "Voltage loss in the cables or weak batteries. Measure at the posts and at the inverter."
+    },
+    {
+     "symptom": "Battery HVAC stops early overnight",
+     "cause": "Weak or undercharged batteries. Load test them and check the charging circuit."
+    }
+   ],
+   "traps": [
+    "A low-voltage shutdown protects the truck. It does not show that the A/C unit has failed.",
+    "A new ECM that is not programmed for the truck can look like a wiring fault.",
+    "Do not clear codes before recording them."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "R-134a static pressure at 70°F",
+   "value": "About 71 psi"
+  },
+  {
+   "item": "R-134a static pressure at 80°F",
+   "value": "About 87 psi"
+  },
+  {
+   "item": "R-134a static pressure at 95°F",
+   "value": "About 114 psi"
+  },
+  {
+   "item": "Deep vacuum target (typical)",
+   "value": "500 microns or less"
+  },
+  {
+   "item": "Evacuation time, cab-and-sleeper system (typical)",
+   "value": "45 minutes or more"
+  },
+  {
+   "item": "Pound and ounce conversion",
+   "value": "1 lb = 16 oz; 0.25 lb = 4 oz; 0.75 lb = 12 oz"
+  },
+  {
+   "item": "Maximum fill of a recovery cylinder",
+   "value": "80% of capacity"
+  },
+  {
+   "item": "Clutch air gap (typical)",
+   "value": "0.016-0.031 inch; check the specification"
+  },
+  {
+   "item": "Clutch coil voltage",
+   "value": "Within about 0.5 volt of the supply, with the clutch engaged (typical)"
+  },
+  {
+   "item": "Low-pressure cutout (typical)",
+   "value": "Opens at about 25-30 psi static on a trinary switch; varies by maker"
+  },
+  {
+   "item": "High-pressure cutout (typical)",
+   "value": "About 375-450 psi"
+  },
+  {
+   "item": "Fan-on mid-range contact (typical trinary switch)",
+   "value": "About 200-250 psi"
+  },
+  {
+   "item": "Heavy-duty thermostat rating (typical)",
+   "value": "180-195°F"
+  },
+  {
+   "item": "Freeze point, 50/50 ethylene glycol",
+   "value": "About -34°F"
+  },
+  {
+   "item": "Nitrite in conventional SCA coolant (typical)",
+   "value": "At least about 1,200 ppm; follow the test strip chart"
+  },
+  {
+   "item": "FMI 3 and FMI 4",
+   "value": "Voltage above normal / voltage below normal"
+  },
+  {
+   "item": "FMI 5 and FMI 6",
+   "value": "Current below normal or open / current above normal or grounded"
+  },
+  {
+   "item": "J1939 bus resistance, power off",
+   "value": "About 60 ohms"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Why can you not smell an LNG leak?",
+   "back": "LNG normally has no odorant. Use a methane detector."
+  },
+  {
+   "area": "A",
+   "front": "Noise stops when the clutch engages",
+   "back": "Clutch pulley bearing. The bearing works only while the clutch is released."
+  },
+  {
+   "area": "A",
+   "front": "Sharp temperature drop across a drier",
+   "back": "The drier is restricted. Replace it."
+  },
+  {
+   "area": "A",
+   "front": "A/C cuts out on a long grade",
+   "back": "The ECM may have dropped the compressor for high coolant temperature. Check the engine cooling system."
+  },
+  {
+   "area": "A",
+   "front": "SPN and FMI: what does each one tell you?",
+   "back": "SPN names the circuit or parameter. FMI describes the type of failure."
+  },
+  {
+   "area": "A",
+   "front": "What must be recorded with every gauge reading?",
+   "back": "Ambient temperature, humidity and engine speed."
+  },
+  {
+   "area": "B",
+   "front": "Cab cool, sleeper warm: which parts are probably good?",
+   "back": "The shared ones: compressor, condenser and drier. Look at the sleeper branch."
+  },
+  {
+   "area": "B",
+   "front": "High superheat at an evaporator",
+   "back": "The core is starved: restricted valve, low charge or a blocked line."
+  },
+  {
+   "area": "B",
+   "front": "Expansion valve bulb loose on the suction line",
+   "back": "The bulb reads warm, the valve opens too far, and liquid can flood the compressor."
+  },
+  {
+   "area": "B",
+   "front": "Cools, quits with the low side in a vacuum, recovers after a rest",
+   "back": "Moisture is freezing at the expansion valve."
+  },
+  {
+   "area": "B",
+   "front": "Safe gas for pressure testing",
+   "back": "Regulated dry nitrogen, or an approved tracer gas. Never oxygen or shop air."
+  },
+  {
+   "area": "B",
+   "front": "What does a trinary switch do?",
+   "back": "Low-pressure cutout, high-pressure cutout, and a mid-range contact that requests the fan."
+  },
+  {
+   "area": "B",
+   "front": "3.75 lb in pounds and ounces",
+   "back": "3 lb 12 oz."
+  },
+  {
+   "area": "B",
+   "front": "Parts that cannot be flushed after a compressor failure",
+   "back": "Drier or accumulator, metering device, and usually a parallel-flow condenser."
+  },
+  {
+   "area": "B",
+   "front": "Belt chirp goes away for a moment with water",
+   "back": "Pulley misalignment."
+  },
+  {
+   "area": "B",
+   "front": "Where does debris hide on a stacked cooling package?",
+   "back": "Between the condenser, charge air cooler and radiator."
+  },
+  {
+   "area": "B",
+   "front": "Milky vacuum pump oil",
+   "back": "It holds moisture. Change it, or the pump will not reach a deep vacuum."
+  },
+  {
+   "area": "C",
+   "front": "Both sleeper heater hoses cold, cab heat good",
+   "back": "The sleeper coolant shutoff valve is closed, or air is trapped in the lines."
+  },
+  {
+   "area": "C",
+   "front": "What does SCA nitrite protect?",
+   "back": "Wet cylinder liners, from cavitation pitting."
+  },
+  {
+   "area": "C",
+   "front": "Surge tank bubbles only while the air compressor is loaded",
+   "back": "Leaking air compressor head gasket or head."
+  },
+  {
+   "area": "C",
+   "front": "Best clamp for cold-flow leaks",
+   "back": "A constant-tension clamp. On silicone hose, use one with a smooth inner band."
+  },
+  {
+   "area": "C",
+   "front": "Fastest way to clear a fogged windshield",
+   "back": "Defrost with fresh air, heat and the A/C compressor running."
+  },
+  {
+   "area": "D",
+   "front": "Spring-engaged fan clutch loses its air supply",
+   "back": "The fan locks on. Check the solenoid valve, air line and hub seal."
+  },
+  {
+   "area": "D",
+   "front": "Air at the valve inlet, none at the outlet, solenoid energized",
+   "back": "The solenoid valve has failed."
+  },
+  {
+   "area": "D",
+   "front": "Shorted blower transistor",
+   "back": "The blower runs at full speed on every setting."
+  },
+  {
+   "area": "D",
+   "front": "ECM replaced and the A/C fan function is lost",
+   "back": "Check the A/C fan control parameters in the new ECM."
+  },
+  {
+   "area": "D",
+   "front": "A/C works on shore power but not on the inverter",
+   "back": "Check inverter input voltage under load, the cables and the batteries."
+  },
+  {
+   "area": "D",
+   "front": "Battery HVAC quits after two hours",
+   "back": "Low-voltage shutdown. Test the batteries and their charging circuit."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t7-001",
+   "area": "A",
+   "q": "A battery-electric delivery truck needs its A/C compressor replaced. The compressor is fed by orange cables. Technician A says that tested, rated insulating gloves with leather protectors are needed until the circuit is proven dead. Technician B says that the high-voltage system can still hold a charge for a time after the disconnect is opened. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Orange cables carry enough voltage to kill. Capacitors stay charged after the disconnect opens, so wear the gloves, wait the specified time, then verify zero volts."
+  },
+  {
+   "id": "t7-002",
+   "area": "A",
+   "q": "A tractor fueled by liquefied natural gas (LNG) is brought in for heater repairs. Why must the shop use a methane detector instead of relying on smell to find a fuel leak?",
+   "choices": [
+    "LNG vapor quickly destroys the sense of smell",
+    "LNG leaks only while the engine is running",
+    "LNG vapor smells the same as diesel exhaust",
+    "LNG normally has no odorant added to it"
+   ],
+   "answer": 3,
+   "why": "The odorant used in pipeline gas would freeze out at LNG temperatures, so leaking LNG vapor has little or no smell. Methane detectors are needed around these trucks."
+  },
+  {
+   "id": "t7-003",
+   "area": "A",
+   "q": "A driver reports that cab air turns warm on long, loaded grades and gets cold again a few minutes after the top. On a road test the clutch is off during the pull, and the service tool shows coolant at 228°F. Pressures are normal on level road. What is the MOST likely cause?",
+   "choices": [
+    "The receiver/drier is restricted and it starves the evaporator",
+    "The evaporator thermostatic switch is stuck in its closed position",
+    "The engine ECM turned off the compressor for high coolant temperature",
+    "The refrigerant charge is low, and the low-pressure switch is open"
+   ],
+   "answer": 2,
+   "why": "Many engine ECMs drop the A/C compressor to cut load when the coolant gets too hot. Find out why the engine overheats; the A/C itself works normally on level road."
+  },
+  {
+   "id": "t7-004",
+   "area": "A",
+   "q": "A growling noise comes from the front of a tractor engine with the A/C off. It stops whenever the compressor clutch engages. What is the MOST likely cause?",
+   "choices": [
+    "A worn compressor shaft bearing",
+    "A worn clutch pulley bearing",
+    "Loose compressor mounting bolts",
+    "A slipping compressor clutch"
+   ],
+   "answer": 1,
+   "why": "The pulley turns on its bearing only while the clutch is released. Once the clutch engages, the pulley and hub turn together and the bearing stops working. Internal compressor noise would start with engagement."
+  },
+  {
+   "id": "t7-005",
+   "area": "A",
+   "q": "A driver hears a soft hiss from behind the dash for a minute or two after shutting off the engine with the A/C on. Technician A says that the sound can be normal as high-side and low-side pressures equalize through the expansion valve. Technician B says that the sound shows that the high-pressure relief valve is venting and must be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Refrigerant keeps flowing through the metering device until the pressures equalize. The relief valve is on the high side, usually at the compressor or receiver/drier, and it vents loudly at very high pressure."
+  },
+  {
+   "id": "t7-006",
+   "area": "A",
+   "q": "A truck A/C system cools poorly. An infrared thermometer shows the line entering the receiver/drier at 122°F and the line leaving it at 88°F. What does this indicate?",
+   "choices": [
+    "A restriction inside the receiver/drier",
+    "Normal heat loss across the receiver/drier",
+    "An overcharge held in the receiver/drier",
+    "Desiccant in the drier that is saturated with water"
+   ],
+   "answer": 0,
+   "why": "The two lines should be close to the same temperature. A sharp drop shows that liquid is expanding through a restriction. Saturated desiccant cannot be detected by temperature."
+  },
+  {
+   "id": "t7-007",
+   "area": "A",
+   "q": "A performance test is about to be run on a Class 8 tractor with an air-operated fan clutch. Technician A says that the fan should be kept disengaged so that the test shows the worst case. Technician B says that ambient temperature and humidity should be recorded along with the gauge and vent readings. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Gauge and vent readings only mean something when compared with the specification for that ambient temperature and humidity. With the truck stopped, the condenser needs the fan or a shop fan, or the high side will climb."
+  },
+  {
+   "id": "t7-008",
+   "area": "A",
+   "q": "A preventive maintenance inspection finds oily dirt packed around one condenser fitting. The vents are slightly warm. Technician A says that a light oily film at a fitting is normal weeping that needs no action. Technician B says that the system should be topped off and the truck returned to service without further checks. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Refrigerant carries oil, so an oily, dirty fitting is a likely leak. The leak should be confirmed and repaired, and the system evacuated and charged by weight."
+  },
+  {
+   "id": "t7-009",
+   "area": "B",
+   "q": "A conventional tractor has separate expansion valves for the cab and sleeper evaporators. The cab cools well. The sleeper blower works, but the air is only slightly cool. The sleeper refrigerant solenoid is open, the line to the sleeper expansion valve is warm, and superheat at the sleeper evaporator outlet is 38°F. What is the MOST likely cause?",
+   "choices": [
+    "A sleeper expansion valve stuck open",
+    "A plugged receiver/drier at the condenser",
+    "A worn compressor with low pumping output",
+    "A restricted sleeper expansion valve"
+   ],
+   "answer": 3,
+   "why": "Very high superheat means the sleeper core is starved. A valve stuck open would give almost no superheat, and a drier or compressor fault would affect the cab as well."
+  },
+  {
+   "id": "t7-010",
+   "area": "B",
+   "q": "A belt-driven compressor is being replaced on an R-134a truck system. Technician A says that the oil type and viscosity on the compressor or system label should be used. Technician B says that mineral oil can be used, because it mixes with R-134a as well as it did with R-12. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "R-134a systems use a synthetic oil, such as PAG, in the viscosity that the compressor maker specifies. Mineral oil does not mix with R-134a, so it would not return to the compressor."
+  },
+  {
+   "id": "t7-011",
+   "area": "B",
+   "q": "The sight glass on a truck receiver/drier is being used for diagnosis. Technician A says that a clear sight glass can be seen on a system that is completely empty. Technician B says that a few bubbles in an R-134a system do not by themselves prove that the charge is low. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A glass can be clear because the system is full, overcharged or empty. R-134a systems can show some bubbles at a normal charge, so use gauges and a weighed charge to decide."
+  },
+  {
+   "id": "t7-012",
+   "area": "B",
+   "q": "The moisture indicator in a truck liquid line has changed from its dry color to its wet color. The charge is full. What repair is needed?",
+   "choices": [
+    "Run the A/C on MAX for an hour so the drier can recover",
+    "Recover the charge, replace the indicator, then recharge",
+    "Recover, replace the drier, evacuate fully, then recharge",
+    "Add a small amount of refrigerant and a fresh oil charge"
+   ],
+   "answer": 2,
+   "why": "The wet color means the desiccant is saturated, and moisture in the system makes acid and ice. The drier must be replaced and the system deeply evacuated. Recovery alone does not remove the moisture."
+  },
+  {
+   "id": "t7-013",
+   "area": "B",
+   "q": "A truck cools well for about 20 minutes, then the vent air turns warm and the low side drops into a vacuum. If the A/C is turned off for 15 minutes, it cools normally again for another 20 minutes. What is the MOST likely cause?",
+   "choices": [
+    "Air trapped at the top of the condenser",
+    "Moisture freezing at the expansion valve",
+    "An expansion valve stuck in the open position",
+    "An A/C compressor with worn internal valves"
+   ],
+   "answer": 1,
+   "why": "Ice builds up at the valve orifice and blocks flow, then melts when the system is off. Air or a stuck-open valve would raise pressures instead of pulling the low side into a vacuum."
+  },
+  {
+   "id": "t7-014",
+   "area": "B",
+   "q": "A truck was parked overnight in a 70°F shop. With the engine off, both gauges read 106 psi. The R-134a chart lists 71 psi at 70°F, and an identifier confirms that the refrigerant is R-134a. What does this indicate?",
+   "choices": [
+    "Non-condensable air in the system",
+    "An overcharge of refrigerant",
+    "An overcharge of compressor oil",
+    "A restricted expansion valve"
+   ],
+   "answer": 0,
+   "why": "Once temperatures equalize, static pressure depends on temperature, not on the amount of refrigerant. A reading far above the chart means air is adding its own pressure."
+  },
+  {
+   "id": "t7-015",
+   "area": "B",
+   "q": "A truck A/C system is completely empty and must be pressurized to find a large leak. Technician A says that shop compressed air is suitable for pressurizing the system. Technician B says that oxygen from a welding outfit is suitable if the pressure is regulated. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Oxygen with refrigerant oil can explode, and shop air brings in moisture and can form a flammable mixture with refrigerant. Use regulated dry nitrogen, or a tracer gas approved for the purpose."
+  },
+  {
+   "id": "t7-016",
+   "area": "B",
+   "q": "Refrigerant is being recovered from a tractor before a hose is replaced. The machine collects oil along with the refrigerant. Technician A says that the amount of oil collected should be measured so that the same amount of new oil can be put back. Technician B says that the weight of refrigerant recovered should be compared with the label charge. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Oil taken out in recovery must be replaced with new oil to protect the compressor. The recovered weight shows whether the system was low, and so whether there is a leak to find."
+  },
+  {
+   "id": "t7-017",
+   "area": "B",
+   "q": "A cab-and-sleeper system was open for repairs and is now being evacuated in a 45°F shop. Technician A says that 10 minutes is enough if the manifold gauge has reached 29 in. Hg. Technician B says that a longer evacuation is needed, because moisture boils off more slowly when the system is cold. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "A dial gauge cannot show whether moisture remains. A large system with long sleeper lines, in a cold shop, needs more time, warming if possible, and a micron gauge to confirm."
+  },
+  {
+   "id": "t7-018",
+   "area": "B",
+   "q": "A truck compressor has come apart and spread metal through the system. Which of these parts can normally be flushed and reused?",
+   "choices": [
+    "The receiver/drier",
+    "A parallel-flow condenser",
+    "The expansion valve",
+    "A plain metal liquid line"
+   ],
+   "answer": 3,
+   "why": "A smooth, open line can be flushed and checked. Desiccant, the small passages of a parallel-flow condenser and a metering valve trap debris, so those parts are replaced."
+  },
+  {
+   "id": "t7-019",
+   "area": "B",
+   "q": "The label on a tractor lists an R-134a charge of 3.75 lb. The charging machine is set in pounds and ounces. What should be entered?",
+   "choices": [
+    "3 lb 7.5 oz",
+    "3 lb 8 oz",
+    "3 lb 12 oz",
+    "4 lb 3 oz"
+   ],
+   "answer": 2,
+   "why": "There are 16 oz in a pound, and 0.75 x 16 = 12 oz. Reading the decimal as ounces leaves the system short, which shows up as poor cooling."
+  },
+  {
+   "id": "t7-020",
+   "area": "B",
+   "q": "A truck that was \"topped off\" on the road is in for poor cooling. An identifier shows 86% R-134a and 14% hydrocarbons. Technician A says that the shop's R-134a recovery machine should not be used on this truck. Technician B says that fresh R-134a can be added until the hydrocarbon content is low enough to ignore. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The mixture would contaminate the machine and its tank, and it can be flammable. It must go into a dedicated, marked cylinder for reclaim or disposal; diluting it is not a repair."
+  },
+  {
+   "id": "t7-021",
+   "area": "B",
+   "q": "A shop's A/C machine takes much longer than it used to when pulling trucks down to a deep vacuum, even on systems with no leaks. The oil in the vacuum pump sight glass looks milky. What should be done?",
+   "choices": [
+    "Replace the machine charging scale",
+    "Change the vacuum pump oil",
+    "Purge air from the storage tank",
+    "Add refrigerant oil to the machine"
+   ],
+   "answer": 1,
+   "why": "Milky oil holds water, and the pump cannot pull a deep vacuum with it. Pump oil needs regular changes, often after a set number of hours of use."
+  },
+  {
+   "id": "t7-022",
+   "area": "B",
+   "q": "A tractor uses a trinary pressure switch. The low- and high-pressure cutouts both work correctly, but the engine fan never comes on when head pressure rises to the specified fan-on point. The fan does come on for high coolant temperature. What is the MOST likely cause?",
+   "choices": [
+    "Failed mid-range contacts in the trinary switch",
+    "An air leak at the fan clutch supply line",
+    "A stuck high-pressure relief valve",
+    "A seized bearing in the fan clutch hub"
+   ],
+   "answer": 0,
+   "why": "A trinary switch has low, high and mid-range functions, and the mid-range contacts call for the fan. The fan comes on for coolant temperature, so the clutch and its air supply work."
+  },
+  {
+   "id": "t7-023",
+   "area": "B",
+   "q": "A multi-rib belt that drives a truck A/C compressor chirps at idle. A light mist of water on the ribs quiets it for a few seconds, then the chirp comes back. The tensioner is within its range. What should be checked?",
+   "choices": [
+    "Refrigerant charge weight in the system",
+    "Clutch coil voltage under full load",
+    "Compressor oil type and total quantity",
+    "Pulley alignment at the compressor bracket"
+   ],
+   "answer": 3,
+   "why": "A chirp that goes away briefly with water points to misalignment. A slipping, low-tension belt usually gets louder when it is wet."
+  },
+  {
+   "id": "t7-024",
+   "area": "B",
+   "q": "A compressor clutch air gap measures 0.006 inch. The specification is 0.016 to 0.031 inch. Technician A says that this gap is the likely cause of a clutch that slips at high head pressure. Technician B says that this gap could let the plate drag on the pulley when the clutch is off. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Too small a gap keeps the plate from clearing the pulley, which causes drag, heat and noise when released. Slipping under load comes from too large a gap, low coil voltage or worn surfaces."
+  },
+  {
+   "id": "t7-025",
+   "area": "B",
+   "q": "A truck compressor failed with broken reed valves and signs of liquid slugging. During the repair, which finding BEST explains the failure?",
+   "choices": [
+    "The receiver/drier outlet screen was partly blocked",
+    "The condenser fins were packed with bugs and dirt",
+    "The expansion valve bulb was loose on the suction line",
+    "The low-pressure switch had a corroded connector"
+   ],
+   "answer": 2,
+   "why": "A bulb that is not clamped tight and insulated reads warm, so the valve opens too far and floods liquid back to the compressor. A blocked drier would starve the evaporator, not flood it."
+  },
+  {
+   "id": "t7-026",
+   "area": "B",
+   "q": "A fleet truck has gone through two replacement compressors in one summer. Any of these could be the reason EXCEPT:",
+   "choices": [
+    "a condenser that still holds debris",
+    "an open clutch coil suppression diode",
+    "a slow leak that keeps the charge low",
+    "an oil charge that was not corrected"
+   ],
+   "answer": 1,
+   "why": "An open diode lets voltage spikes into the electrical system but does not harm the compressor. Debris, poor oil return from a low charge, and the wrong amount of oil all destroy compressors."
+  },
+  {
+   "id": "t7-027",
+   "area": "B",
+   "q": "A sleeper evaporator and the receiver/drier are being replaced. Service information calls for adding 2 oz of oil for the evaporator and 1 oz for the drier. Recovery removed 0.5 oz of oil. How much new oil should be added in total?",
+   "choices": [
+    "3.5 oz",
+    "3.0 oz",
+    "2.5 oz",
+    "1.5 oz"
+   ],
+   "answer": 0,
+   "why": "Add the oil that left with each part, plus the oil removed in recovery: 2 + 1 + 0.5 = 3.5 oz."
+  },
+  {
+   "id": "t7-028",
+   "area": "B",
+   "q": "A truck's refrigerant service ports are being checked. Technician A says that R-134a and R-1234yf service couplers are the same size and can be interchanged. Technician B says that a missing service port cap is not a concern, because the cap only keeps out dust. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The ports are made different on purpose so that refrigerants are not mixed. The cap is a secondary seal for the valve core as well as a dirt cover, so a missing cap must be replaced."
+  },
+  {
+   "id": "t7-029",
+   "area": "B",
+   "q": "The condenser on a highway tractor sits in front of the charge air cooler and radiator. High-side pressure is too high at highway speed. Technician A says that debris can be packed between the condenser and the charge air cooler, where it is not visible from the front. Technician B says that the fins should be cleaned by blowing from the engine side toward the front. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Bugs and dirt often collect between the stacked coolers, so look between them. Cleaning against the normal airflow pushes debris back out instead of driving it deeper; keep the pressure low to protect the fins."
+  },
+  {
+   "id": "t7-030",
+   "area": "B",
+   "q": "A truck evaporator ices over on long trips. The thermostatic cycling switch tests good on the bench, but its capillary tube is found hanging in the air beside the core. How does this cause icing?",
+   "choices": [
+    "The switch senses cold air and keeps the compressor off",
+    "The expansion valve loses its signal and stays closed",
+    "The blower slows down when the tube is out of the core",
+    "The switch senses warm air and keeps the compressor on"
+   ],
+   "answer": 3,
+   "why": "The tube must sit in the fins to sense core temperature. Out in warmer air, it never reaches the cut-out point, so the compressor runs until the core freezes."
+  },
+  {
+   "id": "t7-031",
+   "area": "B",
+   "q": "An orifice tube removed from a truck has fine gray metal particles on its inlet screen. Technician A says that the compressor should be inspected for internal wear. Technician B says that the orifice tube should be blown clean with shop air and reused. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Gray metal on the inlet screen usually comes from the compressor upstream. An orifice tube is inexpensive and its screen does not clean up reliably, so a new one is installed, along with a new accumulator."
+  },
+  {
+   "id": "t7-032",
+   "area": "B",
+   "q": "Airflow from a sleeper HVAC unit under the bunk is weak on all speeds. The blower gets full voltage and spins freely, and the evaporator is not iced. The cab unit works normally. What should be checked first?",
+   "choices": [
+    "The cab fresh-air inlet and cowl screen",
+    "The compressor clutch cycling time",
+    "The sleeper return-air grille and filter",
+    "The sleeper refrigerant shutoff solenoid"
+   ],
+   "answer": 2,
+   "why": "Under-bunk units draw air from the sleeper, and bedding, luggage or a dirty filter often blocks the intake. The refrigerant parts listed affect temperature, not airflow."
+  },
+  {
+   "id": "t7-033",
+   "area": "B",
+   "q": "A truck lost its charge through the high-pressure relief valve while idling on a hot day. The engine fan does not engage, and a jumper wire is found across the high-pressure cutout switch. What is the correct repair?",
+   "choices": [
+    "Install a relief valve with a higher opening pressure, then recharge",
+    "Repair the fan and the cutout circuit, then evacuate and recharge",
+    "Leave the jumper in place, repair the fan, then top off the charge",
+    "Recharge to 80% of the label amount to hold down head pressure"
+   ],
+   "answer": 1,
+   "why": "The relief valve was the last line of defense: the fan fault drove the pressure up, and the jumper removed the cutout that should have stopped the compressor. Both must be fixed, and the relief valve checked for leaks."
+  },
+  {
+   "id": "t7-034",
+   "area": "C",
+   "q": "In winter, a tractor has good cab heat, but the sleeper blows only cold air. The sleeper blower and temperature control work. Both heater hoses at the sleeper unit are cold, while the hoses at the cab heater core are hot. What is the MOST likely cause?",
+   "choices": [
+    "A closed sleeper coolant shutoff valve",
+    "An engine thermostat that is stuck open",
+    "A sleeper blend door stuck at full cold",
+    "An engine coolant pump with a worn impeller"
+   ],
+   "answer": 0,
+   "why": "Two cold hoses mean no coolant is reaching the sleeper. These valves are often closed for summer and forgotten. A thermostat or pump fault would also affect the cab."
+  },
+  {
+   "id": "t7-035",
+   "area": "C",
+   "q": "A windshield fogs on the inside in cool, damp weather. Technician A says that running the A/C compressor in defrost helps, because the evaporator dries the air. Technician B says that selecting recirculated air helps more than fresh air, because the cab air is already warm. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Air is dried at the evaporator and then heated by the heater core, so it clears the glass quickly. Recirculation keeps the driver's moisture inside the cab and makes fogging worse."
+  },
+  {
+   "id": "t7-036",
+   "area": "C",
+   "q": "A wet-sleeve diesel uses conventional heavy-duty coolant that needs supplemental coolant additive (SCA). A test shows correct freeze protection, but nitrite is far below the specified range. What damage is MOST likely if this is not corrected?",
+   "choices": [
+    "Freezing of the heater core",
+    "Swelling of the radiator hoses",
+    "Plugging of the radiator with gel",
+    "Pitting of the cylinder liners"
+   ],
+   "answer": 3,
+   "why": "Nitrite protects the liners from cavitation, which can pit through to the cylinder. Freeze protection depends on the glycol, and it tested good. Gel and deposits are linked with too much additive, not too little."
+  },
+  {
+   "id": "t7-037",
+   "area": "C",
+   "q": "Bubbles rise in the surge tank of a diesel tractor. They are steady while the truck's air system is building pressure, and they stop each time the governor unloads the air compressor. What is the MOST likely source?",
+   "choices": [
+    "A leaking engine cylinder head gasket",
+    "A worn seal in the engine coolant pump",
+    "A leaking air compressor head gasket",
+    "A cracked tube in the cab heater core"
+   ],
+   "answer": 2,
+   "why": "Many truck air compressors are cooled by engine coolant, and a leaking gasket pushes air into it only while the compressor pumps. A cylinder head gasket leak would not follow the governor."
+  },
+  {
+   "id": "t7-038",
+   "area": "C",
+   "q": "A truck with silicone heater and radiator hoses leaves small coolant puddles after cold nights, then stops leaking as it warms up. Technician A says that constant-tension clamps help, because they follow the hose as it shrinks and expands. Technician B says that clamps with a smooth inner band are preferred, because a slotted band can cut into silicone. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Cold-flow leaks happen when the joint shrinks and an ordinary clamp loses its grip, and a spring-loaded clamp makes up the difference. Silicone is soft and is cut or squeezed out by an open-slot worm band."
+  },
+  {
+   "id": "t7-039",
+   "area": "C",
+   "q": "On a cold day, a highway tractor runs at 155°F coolant temperature and has weak cab heat. From a cold start, the upper radiator hose starts to warm up right away along with the engine. The thermostats are rated at 190°F. What is the MOST likely cause?",
+   "choices": [
+    "A thermostat stuck closed",
+    "A thermostat stuck open",
+    "A plugged heater core",
+    "A slipping coolant pump belt"
+   ],
+   "answer": 1,
+   "why": "The upper hose should stay cool until the thermostat opens near its rating. Early warming shows coolant going to the radiator all the time. A stuck-closed thermostat or a slipping pump belt would make the engine run hot."
+  },
+  {
+   "id": "t7-040",
+   "area": "C",
+   "q": "The cooling system on a tractor with cab and sleeper heaters has been drained and is being refilled. Technician A says that the heater shutoff valves should be kept closed to keep air out of the heater cores. Technician B says that the level needs no recheck if the surge tank was full before the engine was first started. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The heater valves must be open so that the cores and lines fill and bleed. The level usually drops as the thermostat opens and air purges, so it has to be rechecked after a full warm-up and cool-down."
+  },
+  {
+   "id": "t7-041",
+   "area": "D",
+   "q": "A tractor has a fan clutch that is spring-engaged and is released by air pressure. The fan runs all the time, even with a cold engine and the A/C off. Truck air pressure is normal. What should be checked first?",
+   "choices": [
+    "Air pressure reaching the fan clutch",
+    "Refrigerant pressure at the compressor",
+    "Coolant flow through the upper hose",
+    "Resistance of the compressor clutch coil"
+   ],
+   "answer": 0,
+   "why": "This clutch fails safe: with no air at the hub, the springs lock the fan on. Check the solenoid valve, its command and the air line, then look for a worn clutch or a leaking hub seal."
+  },
+  {
+   "id": "t7-042",
+   "area": "D",
+   "q": "A cab blower has battery voltage on its positive terminal and a transistorized speed module on its ground side. The blower runs at full speed whenever the key is on, at every setting. Unplugging the control signal wire from the module makes no difference. What is the MOST likely cause?",
+   "choices": [
+    "An open power transistor in the module",
+    "An open in the module ground circuit",
+    "A worn set of brushes in the blower motor",
+    "A shorted power transistor in the module"
+   ],
+   "answer": 3,
+   "why": "A shorted transistor connects the motor straight to ground, whatever the signal does. An open transistor or an open module ground would stop the blower."
+  },
+  {
+   "id": "t7-043",
+   "area": "D",
+   "q": "An A/C compressor clutch on a truck engages weakly and slips. With the clutch commanded on, 13.8 volts is measured at the battery, but only 9.6 volts is measured across the two coil terminals. Technician A says that a voltage drop across the clutch relay contacts could be the cause. Technician B says that a poor ground connection for the clutch coil could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Measuring across the coil shows only that 4.2 volts is being lost somewhere in the circuit. It could be on the feed side, the ground side or both, so each side needs a voltage drop test."
+  },
+  {
+   "id": "t7-044",
+   "area": "D",
+   "q": "After an engine ECM was replaced, the fan no longer engages when A/C head pressure is high. The service tool shows that the A/C pressure switch input to the ECM changes state correctly, and the fan works when commanded by the tool. What should be checked next?",
+   "choices": [
+    "The air supply line to the fan clutch",
+    "The wiring to the A/C pressure switch",
+    "The A/C fan control setting in the ECM",
+    "The refrigerant charge in the system"
+   ],
+   "answer": 2,
+   "why": "The input arrives and the output works, so the new ECM is not set up to link them. Customer and vehicle parameters, including A/C fan control, must be transferred or set when an ECM is replaced."
+  },
+  {
+   "id": "t7-045",
+   "area": "D",
+   "q": "A truck has two electric condenser fans on a roof-mounted condenser. One fan does not run, and its fuse blows soon after it is replaced. The fan blade is hard to turn by hand, and the motor draws 26 amps against a 12-amp specification. What should be replaced?",
+   "choices": [
+    "The condenser fan relay",
+    "The condenser fan motor",
+    "The fan pressure switch",
+    "The other condenser fan motor"
+   ],
+   "answer": 1,
+   "why": "A motor that drags mechanically draws too much current and blows its fuse. The relay and switch only turn the circuit on; they do not cause a high current draw."
+  },
+  {
+   "id": "t7-046",
+   "area": "D",
+   "q": "An air-operated mode door in a truck cab does not move. With the mode selected, the control solenoid valve has 12 volts and a good ground. There is 100 psi at the valve inlet and 0 psi at its outlet port. Technician A says that a leaking air cylinder at the door is the most likely cause. Technician B says that a solenoid valve that does not open is the most likely cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Power, ground and supply air are all present, but nothing comes out of the valve. A leaking cylinder would still show air being delivered at the outlet."
+  },
+  {
+   "id": "t7-047",
+   "area": "D",
+   "q": "A sleeper with automatic temperature control is set to 72°F, but it blows full cold all night until the sleeper is 58°F. The service tool shows the sleeper air temperature at 90°F, while a thermometer beside the sensor reads 60°F. What is the MOST likely cause?",
+   "choices": [
+    "A sleeper temperature sensor that reads too high",
+    "A sleeper temperature sensor that reads too low",
+    "A low refrigerant charge in the sleeper circuit",
+    "An ambient air sensor that has an open circuit"
+   ],
+   "answer": 0,
+   "why": "The controller believes the sleeper is 90°F, so it keeps calling for full cooling. A sensor that read too low would make it add heat."
+  },
+  {
+   "id": "t7-048",
+   "area": "D",
+   "q": "An electronic service tool lists one active and two inactive codes in a truck HVAC controller. Technician A says that all codes should be cleared first, so that only new codes have to be recorded. Technician B says that the component named in an inactive code should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Record all codes and any related data before clearing, because the history is needed for diagnosis. An inactive code shows that a circuit had a fault at some time; it does not prove that the part is bad."
+  },
+  {
+   "id": "t7-049",
+   "area": "D",
+   "q": "A 120-volt sleeper air conditioner runs normally on shore power but shuts off seconds after it starts on the truck's inverter. During the attempt, the batteries hold 12.5 volts at their posts, but only 10.1 volts reaches the inverter input terminals. What is the MOST likely cause?",
+   "choices": [
+    "A sleeper air conditioner with low refrigerant",
+    "A battery bank that is badly discharged",
+    "A faulty shore power inlet receptacle",
+    "High resistance in the inverter supply cables"
+   ],
+   "answer": 3,
+   "why": "The batteries hold up, but 2.4 volts is lost in the cables, fuse or connections under heavy current, and the inverter shuts down on low input voltage. Normal running on shore power clears the A/C unit."
+  },
+  {
+   "id": "t7-050",
+   "area": "D",
+   "q": "A battery-powered auxiliary HVAC unit cools the sleeper for only two hours, then shuts off with a low-voltage code. It should run for about eight hours. It works again after the truck has been driven. Technician A says that weak or undercharged auxiliary batteries could be the cause. Technician B says that the compressor in the unit must be defective, because the unit shut itself off. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The unit shuts down at low voltage to protect the batteries and save enough power for starting. Load test the batteries, and check their connections and charging circuit, before blaming the HVAC parts."
+  }
+ ]
+}

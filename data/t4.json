@@ -1,0 +1,1251 @@
+{
+ "id": "t4",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "Air brakes make up nearly two thirds of the test: supply and service air, foundation brakes and hubs, and spring brakes. Start by deciding whether a problem is in the supply (build-up, leakage, moisture), the control valves (timing, release) or the wheel end (stroke, linings). Follow the air through each valve and compare readings with the limits.",
+   "topics": [
+    {
+     "title": "Air supply",
+     "points": [
+      "The governor loads and unloads the compressor; its adjusting screw moves cut-in and cut-out together and cannot change the differential.",
+      "If pressure keeps rising, check for pressure at the governor unloader port. Pressure there with the compressor still pumping points to the unloader.",
+      "The dryer purge valve should open once at cut-out and then close. A steady leak while pumping is a stuck purge valve.",
+      "Oil in the tanks: check the intake for restriction, coolant and oil drain-back, and compressor duty cycle.",
+      "One-way check valves keep each service tank charged if the supply tank loses pressure. Test by draining the supply tank.",
+      "The compressor discharge line should slope down to the dryer with no low spots, and must withstand high heat."
+     ]
+    },
+    {
+     "title": "Control valves",
+     "points": [
+      "A double check valve delivers the higher of two pressures.",
+      "A relay valve uses a small signal to send nearby tank air to the chambers, so far-off brakes apply quickly.",
+      "A quick release valve exhausts chamber air close to the brakes; a plugged exhaust slows release.",
+      "The tractor protection system saves tractor air if the trailer supply line fails. It must close automatically between 20 and 45 psi.",
+      "An inversion valve uses the foot valve to modulate spring brakes after a primary circuit failure.",
+      "Anti-compounding keeps spring force and service air force from being applied together."
+     ]
+    },
+    {
+     "title": "Leak and build-up tests",
+     "points": [
+      "Chock the wheels, charge the system and shut off the engine.",
+      "Released: no more than 2 psi per minute for a single vehicle or 3 psi for a tractor and one trailer.",
+      "Fully applied, after the first drop: no more than 3 psi per minute single or 4 psi for a tractor and one trailer.",
+      "FMVSS 121 low-pressure warning must operate whenever pressure is below 60 psi.",
+      "Dual systems typically must build from 85 to 100 psi within 45 seconds at the specified rpm.",
+      "Retest the tractor alone to separate tractor and trailer faults."
+     ]
+    },
+    {
+     "title": "Foundation brakes and hubs",
+     "points": [
+      "Release the spring brakes, mark the pushrod, then measure stroke on a full application at 90-100 psi.",
+      "Do not keep readjusting an automatic slack adjuster. Find out why stroke is long.",
+      "Check cam bushings, clevis pins, rollers, spider and slack adjuster installation.",
+      "Match chamber type and stroke, slack length and lining friction rating across an axle.",
+      "The lining edge code's two letters show normal and hot friction ratings.",
+      "Replace any drum past its cast maximum diameter or any rotor below its minimum thickness.",
+      "Uneven inboard and outboard pad wear on an air disc brake points to seized guide pins."
+     ]
+    },
+    {
+     "title": "Spring (parking) brakes",
+     "points": [
+      "Air pressure holds the power spring compressed; loss of air applies the brake.",
+      "Cage the spring with the release bolt before removing the chamber; do not use an impact wrench on the bolt.",
+      "Never open a spring section housing. Disarm old units safely before they are scrapped.",
+      "A leaking spring brake diaphragm leaks with the brake released; a leaking service diaphragm leaks with the foot brake applied.",
+      "Parking brake interlocks need their input signals, such as brake pedal, door or seat. Test them and never bypass them."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Pressure builds slowly",
+     "cause": "Restricted intake or carboned discharge line, leaking unloader or open purge valve. Check these before replacing the compressor."
+    },
+    {
+     "symptom": "Compressor does not unload",
+     "cause": "Failed governor, plugged sensing line or stuck unloader. Check for pressure at the unloader port."
+    },
+    {
+     "symptom": "Air leaks at a relay valve exhaust",
+     "cause": "Leaking relay inlet valve or air fed back from a spring brake. Isolate the delivery lines."
+    },
+    {
+     "symptom": "Brakes release slowly",
+     "cause": "Blocked exhaust at a quick release or relay valve, or a restricted line."
+    },
+    {
+     "symptom": "Truck pulls to one side on braking",
+     "cause": "Weak brake on the opposite side. Compare drum temperatures and strokes."
+    },
+    {
+     "symptom": "One spring brake will not release",
+     "cause": "Leaking spring diaphragm, blocked hose or broken spring. Check for air at the port and vent."
+    },
+    {
+     "symptom": "Trailer brakes will not release",
+     "cause": "Crossed or faulty gladhand lines, or a supply valve fault. Check trailer supply pressure."
+    },
+    {
+     "symptom": "Pushrod stroke is too long",
+     "cause": "Worn cam bushings, clevis or drum, or a failed automatic adjuster. Inspect the foundation parts first."
+    }
+   ],
+   "traps": [
+    "A truck pulls toward the stronger brake, so inspect the cooler, weaker side as well as the hot side.",
+    "The long-stroke limit does not apply to a standard chamber. Identify the chamber before judging the stroke.",
+    "A low-pressure warning at 50 psi may look safe, but on an FMVSS 121 truck it is too late.",
+    "A trailer supply valve that pops out between 20 and 45 psi is normal protection, not a failure."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "Hydraulic brake questions focus on pedal feel, pressure-control valves, boosters, and disc, drum and driveline parking brakes. Use pedal behavior to separate air, internal leakage, clearance and assist problems. Isolate one section at a time with bleeders and line fittings.",
+   "topics": [
+    {
+     "title": "Reading the pedal",
+     "points": [
+      "Spongy pedal: air in the system or a swelling hose.",
+      "Slowly sinking pedal with no loss of fluid: master cylinder internal bypass.",
+      "Low pedal that pumps up: too much shoe clearance.",
+      "Hard pedal: no booster assist, a seized component or glazed linings.",
+      "All brakes drag: no pedal free play, a covered vent (compensating) port or contaminated fluid.",
+      "Pulsation: rotor thickness variation, drum out of round, or ABS operation."
+     ]
+    },
+    {
+     "title": "Valves and warning lamp",
+     "points": [
+      "The metering valve delays the front discs at light pressure until the rear drum shoes make contact.",
+      "The proportioning valve limits the rise in rear pressure on hard stops to prevent rear lock-up.",
+      "The pressure differential valve turns on the warning lamp when the two circuits have unequal pressure.",
+      "A differential valve may need to be centered after repair.",
+      "Check fluid level and the parking brake switch before looking for other warning lamp causes."
+     ]
+    },
+    {
+     "title": "Boosters and fluid",
+     "points": [
+      "Hydraulic boosters often share the power steering pump, so check steering effort too.",
+      "With the engine off, an electric backup pump should run when the pedal is pressed.",
+      "Keep power steering fluid and brake fluid apart; petroleum fluid destroys brake rubber.",
+      "DOT 3 and DOT 4 are glycol fluids that absorb water. DOT 5 silicone does not mix with them.",
+      "Store fluid sealed and follow the maker's bleeding sequence, using a scan tool if required."
+     ]
+    },
+    {
+     "title": "Disc, drum and parking brakes",
+     "points": [
+      "Measure rotor thickness at several places, as well as runout and parallelism.",
+      "Discard rotors below minimum thickness and drums above maximum diameter.",
+      "Self-adjusters are side-specific and must be clean and free.",
+      "Corroded caliper slides cause uneven pad wear and drag.",
+      "A driveline parking brake holds through the driveshaft and axle, so a broken axle shaft can defeat it.",
+      "Chock the wheels before releasing a driveline parking brake or removing a driveshaft or axle shaft."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Pedal sinks, no external leak",
+     "cause": "Master cylinder bypass. Plug the outlets and retest."
+    },
+    {
+     "symptom": "Hard pedal and heavy steering",
+     "cause": "Low power steering pump flow or a loose belt. Test pump flow and pressure."
+    },
+    {
+     "symptom": "One wheel drags",
+     "cause": "Blocked hose, seized caliper or slides. Open the line at each end of the hose to locate trapped pressure."
+    },
+    {
+     "symptom": "Front wheels lock on light stops",
+     "cause": "Metering valve failure. Test front and rear pressure with gauges."
+    },
+    {
+     "symptom": "Brake lamp stays on after bleeding",
+     "cause": "Off-center differential valve, low fluid or parking switch. Unplug the switches one at a time."
+    },
+    {
+     "symptom": "Pedal pulses on normal stops",
+     "cause": "Rotor thickness variation or drum runout. Measure with a micrometer and dial indicator."
+    }
+   ],
+   "traps": [
+    "A hard pedal is not caused by air in the lines; air makes it soft.",
+    "Clear fluid is not always good fluid. Moisture cannot be judged by color.",
+    "A rotor with good runout is still scrap if it is under minimum thickness."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers antilock, traction, stability and collision mitigation systems. Let the warning lamps and codes lead you to a circuit, then prove the fault with resistance, voltage and output tests. After parts or alignment work, calibrate sensors and verify the repair with a road test.",
+   "topics": [
+    {
+     "title": "ABS basics",
+     "points": [
+      "The lamp should light at key-on and then go out; some systems turn it off only after the truck moves.",
+      "If the ABS has a fault, normal service brakes still work, but without antilock control at the affected wheels or whole system.",
+      "Modulator valves hold or exhaust chamber air; they do not add pressure beyond the driver's application.",
+      "Wheel speed sensors read a toothed tone ring. Gap, cracks, dirt and loose bearings affect the signal.",
+      "Trailer ABS faults are sent by power line carrier to the dash lamp; the trailer also has its own external lamp."
+     ]
+    },
+    {
+     "title": "Electrical testing",
+     "points": [
+      "Record codes before you clear them, and separate active from inactive codes.",
+      "Check sensor resistance first, then AC output while turning the wheel.",
+      "Good resistance with low output usually means too much air gap. Push the sensor in to touch the ring.",
+      "Measure a circuit at both the component and the module connector to find harness faults.",
+      "Keep twisted pairs twisted and seal all splices."
+     ]
+    },
+    {
+     "title": "Traction and stability control",
+     "points": [
+      "ATC brakes a spinning drive wheel and can request less engine torque over the data link.",
+      "ESC compares steering angle, yaw rate, lateral acceleration and wheel speed, then brakes selected wheels and cuts engine torque.",
+      "Calibrate the steering angle sensor after steering, alignment or sensor work if the maker requires it.",
+      "Wrong tire sizes, modified wheelbase or suspension changes can cause false operation.",
+      "Disable ATC before dynamometer testing as directed by the maker."
+     ]
+    },
+    {
+     "title": "Collision mitigation",
+     "points": [
+      "Radar and camera aim must be checked after bumper, bracket, windshield or ride-height changes.",
+      "Keep the sensor view clear of brackets, accessories, ice and paint not approved by the maker.",
+      "Replacement modules may need programming for the truck configuration.",
+      "The absence of a code does not prove that sensor aim is correct.",
+      "Clear codes, then road test under the conditions needed to run the self-tests."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "ABS activates near the end of a normal stop",
+     "cause": "Damaged tone ring, wide gap or loose wheel bearing. Check the sensor signal at each wheel."
+    },
+    {
+     "symptom": "ABS lamp stays on",
+     "cause": "Active fault. Read codes or blink codes, then test that circuit."
+    },
+    {
+     "symptom": "Trailer ABS lamp on at the dash",
+     "cause": "Trailer ABS fault. Check the trailer's external lamp and seven-way power and ground."
+    },
+    {
+     "symptom": "ESC lamp on after an alignment",
+     "cause": "Steering angle sensor needs calibration. Read the code and run the procedure."
+    },
+    {
+     "symptom": "Collision warning triggers for no reason",
+     "cause": "Misaligned or blocked radar. Inspect the mount and check alignment."
+    }
+   ],
+   "traps": [
+    "ABS lamp on at key-on is a lamp check. A lamp that never lights is also a fault.",
+    "A sensor with correct resistance can still give no useful output.",
+    "Do not replace the ECU until power, ground, wiring and the component have been tested."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Low air pressure warning (FMVSS 121)",
+   "value": "On whenever pressure is below 60 psi"
+  },
+  {
+   "item": "Governor cut-in minimum (FMVSS 121)",
+   "value": "Trucks 100 psi; buses 85 psi"
+  },
+  {
+   "item": "Governor cut-out",
+   "value": "About 120-135 psi, typical; differential about 20-25 psi"
+  },
+  {
+   "item": "Air loss, brakes released, engine off",
+   "value": "Single vehicle 2 psi/min; tractor and one trailer 3 psi/min"
+  },
+  {
+   "item": "Air loss, brakes fully applied, engine off",
+   "value": "Single vehicle 3 psi/min; tractor and one trailer 4 psi/min"
+  },
+  {
+   "item": "Air build-up, dual system",
+   "value": "85 to 100 psi within 45 seconds, typical"
+  },
+  {
+   "item": "Tractor protection automatic operation",
+   "value": "Between 20 and 45 psi (49 CFR 393.43)"
+  },
+  {
+   "item": "Pushrod limit, clamp Type 16, 20 and 24 standard stroke",
+   "value": "1-3/4 in"
+  },
+  {
+   "item": "Pushrod limit, clamp Type 30",
+   "value": "Standard stroke 2 in; long stroke 2-1/2 in"
+  },
+  {
+   "item": "Pushrod limit, long-stroke Type 16, 20 and 24 (2-1/2 in rated)",
+   "value": "2 in; 2-1/2 in for Type 20 and 24 rated at 3 in stroke"
+  },
+  {
+   "item": "Minimum air drum lining, non-steering axle",
+   "value": "1/4 in (49 CFR 393.47)"
+  },
+  {
+   "item": "Minimum air drum lining, steering axle",
+   "value": "3/16 in continuous strip; 1/4 in two-pad shoe"
+  },
+  {
+   "item": "Minimum lining thickness, air disc / hydraulic brakes",
+   "value": "Air disc 1/8 in; hydraulic 1/16 in"
+  },
+  {
+   "item": "Stopping distance from 60 mph, loaded tractor (FMVSS 121)",
+   "value": "250 ft for most tractors; 310 ft for certain heavy severe-service tractors"
+  },
+  {
+   "item": "Stopping distance from 60 mph, loaded single-unit truck (FMVSS 121)",
+   "value": "310 ft"
+  },
+  {
+   "item": "Brake application time at the truck's chambers (FMVSS 121)",
+   "value": "60 psi within 0.45 second"
+  },
+  {
+   "item": "Safety relief valve opening",
+   "value": "About 150 psi, typical"
+  },
+  {
+   "item": "CVSA out-of-service for brakes",
+   "value": "Defective brakes equal to 20% or more of the vehicle's service brakes"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Can the governor's cut-in to cut-out differential be adjusted?",
+   "back": "No. The screw moves both settings together; replace the governor if the differential is wrong."
+  },
+  {
+   "area": "A",
+   "front": "Pressure at the governor unloader port, but the compressor keeps pumping?",
+   "back": "The compressor unloader is stuck or leaking."
+  },
+  {
+   "area": "A",
+   "front": "How do you test the service tank one-way check valves?",
+   "back": "Drain the supply tank with the engine off; both service tanks should hold pressure."
+  },
+  {
+   "area": "A",
+   "front": "What does a double check valve do?",
+   "back": "It delivers the higher of two supply pressures to one outlet."
+  },
+  {
+   "area": "A",
+   "front": "What does a quick release valve do?",
+   "back": "It exhausts chamber air close to the brakes to speed release."
+  },
+  {
+   "area": "A",
+   "front": "What is anti-compounding?",
+   "back": "A circuit that keeps service and spring brake forces from adding together."
+  },
+  {
+   "area": "A",
+   "front": "Red trailer supply knob pops out at 35 psi. Good or bad?",
+   "back": "Good. It must close between 20 and 45 psi."
+  },
+  {
+   "area": "A",
+   "front": "What is the stroke limit of a standard Type 30 clamp chamber?",
+   "back": "2 inches."
+  },
+  {
+   "area": "A",
+   "front": "What is the stroke limit of a long-stroke Type 30 clamp chamber?",
+   "back": "2-1/2 inches."
+  },
+  {
+   "area": "A",
+   "front": "How do you recognize a long-stroke chamber?",
+   "back": "Square ports or bosses and special tags or markings."
+  },
+  {
+   "area": "A",
+   "front": "Service diaphragm leak: when is it heard?",
+   "back": "When the foot brake is applied."
+  },
+  {
+   "area": "A",
+   "front": "Spring brake diaphragm leak: when is it heard?",
+   "back": "When the parking brake is released and hold-off air is present."
+  },
+  {
+   "area": "A",
+   "front": "What do the last two letters of a lining edge code mean?",
+   "back": "Normal friction rating, then hot friction rating."
+  },
+  {
+   "area": "A",
+   "front": "Automatic slack adjuster keeps going out of adjustment. What next?",
+   "back": "Check installation and foundation brake wear before replacing it; do not just readjust."
+  },
+  {
+   "area": "B",
+   "front": "Spongy pedal?",
+   "back": "Air in the hydraulic system or an expanding hose."
+  },
+  {
+   "area": "B",
+   "front": "Low pedal that pumps up?",
+   "back": "Excessive shoe-to-drum clearance."
+  },
+  {
+   "area": "B",
+   "front": "What does the metering valve do?",
+   "back": "It delays front disc application until the rear shoes contact the drums."
+  },
+  {
+   "area": "B",
+   "front": "What does the proportioning valve do?",
+   "back": "It limits rear brake pressure rise on hard stops."
+  },
+  {
+   "area": "B",
+   "front": "What does the pressure differential valve do?",
+   "back": "It turns on a warning lamp when one circuit loses pressure."
+  },
+  {
+   "area": "B",
+   "front": "Petroleum fluid in a glycol brake system. What repair is needed?",
+   "back": "Flush it and replace every rubber part that was exposed."
+  },
+  {
+   "area": "B",
+   "front": "Why can a broken axle shaft defeat a driveline parking brake?",
+   "back": "The brake holds the wheels only through the driveshaft and axle shafts."
+  },
+  {
+   "area": "C",
+   "front": "Sensor resistance is good but output is low. What is the first step?",
+   "back": "Push the sensor in to touch the tone ring, then retest."
+  },
+  {
+   "area": "C",
+   "front": "How does a trailer ABS fault reach the tractor's dash lamp?",
+   "back": "By a power line carrier signal on the trailer ABS power wire."
+  },
+  {
+   "area": "C",
+   "front": "How does ATC control wheel spin?",
+   "back": "It brakes the spinning drive wheel and requests less engine torque."
+  },
+  {
+   "area": "C",
+   "front": "What may be needed after steering or alignment work on an ESC truck?",
+   "back": "Steering angle sensor calibration."
+  },
+  {
+   "area": "C",
+   "front": "What must be checked after replacing a bumper that holds a radar sensor?",
+   "back": "Radar alignment, even if no codes are stored."
+  },
+  {
+   "area": "C",
+   "front": "What can cause ABS activation at the end of a normal stop?",
+   "back": "Damaged tone ring, wide sensor gap or loose wheel bearing."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t4-001",
+   "area": "A",
+   "q": "With the engine off and the service brakes released, the air pressure of a tractor and one trailer falls 6 psi in one minute. Technician A says this leakage rate is within the allowed limit. Technician B says repeating the test with the trailer uncoupled will help locate the leak. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The limit for this combination is 3 psi per minute with the brakes released. Testing the tractor alone (limit 2 psi per minute) shows which vehicle has the leak."
+  },
+  {
+   "id": "t4-002",
+   "area": "A",
+   "q": "The air pressure in a late-model FMVSS 121 truck is pumped down with the key on. The low-pressure light and buzzer first come on at 48 psi. What should the technician conclude?",
+   "choices": [
+    "The warning is normal for a dual air system",
+    "The warning comes on too late and needs repair",
+    "The warning comes on too early and needs repair",
+    "The governor cut-in setting must be lowered"
+   ],
+   "answer": 1,
+   "why": "FMVSS 121 calls for the warning whenever reservoir pressure is below 60 psi. Pressure should never reach 48 psi without a warning. The governor has no control over the warning switch."
+  },
+  {
+   "id": "t4-003",
+   "area": "A",
+   "q": "A truck's governor cuts out at 125 psi and cuts in at 85 psi. The spec is 125 psi cut-out with a 20-25 psi differential. Technician A says the governor should be replaced. Technician B says turning the governor adjusting screw will narrow the differential. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The adjusting screw moves both cut-in and cut-out together; the differential is built in. Truck cut-in must also be at least 100 psi under FMVSS 121."
+  },
+  {
+   "id": "t4-004",
+   "area": "A",
+   "q": "A truck's system pressure rises to 150 psi and the safety valve opens. At 125 psi, a gauge at the governor's unloader port shows that full pressure is sent to the compressor. What is the MOST likely cause?",
+   "choices": [
+    "Stuck compressor unloader pistons",
+    "Governor stuck in the cut-in position",
+    "Plugged reservoir line to the governor",
+    "Weak spring in the safety valve"
+   ],
+   "answer": 0,
+   "why": "The governor is sending its unloader signal, so it is working, but the compressor keeps pumping. A stuck governor or a plugged sensing line would leave the unloader port without pressure."
+  },
+  {
+   "id": "t4-005",
+   "area": "A",
+   "q": "Air pressure builds very slowly. Air blows from the dryer's bottom exhaust port the whole time the compressor is pumping. What is the MOST likely cause?",
+   "choices": [
+    "Desiccant cartridge full of moisture",
+    "Supply tank check valve stuck closed",
+    "Compressor intake filter restricted",
+    "Purge valve held open by debris"
+   ],
+   "answer": 3,
+   "why": "The purge valve should be closed while the compressor is loaded. Dirt or ice on its seat dumps compressor output to atmosphere. Wet desiccant passes moisture but does not cause this leak."
+  },
+  {
+   "id": "t4-006",
+   "area": "A",
+   "q": "Too much oil is found when a truck's supply reservoir is drained. Technician A says a restricted compressor air intake could be the cause. Technician B says a high compressor duty cycle caused by air leaks could add to the problem. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A restricted intake creates vacuum that draws oil past the rings. A compressor that pumps too much of the time runs hot and passes more oil."
+  },
+  {
+   "id": "t4-007",
+   "area": "A",
+   "q": "With the engine off, the supply (wet) tank of a truck is drained. The primary gauge holds at 115 psi, but the secondary gauge falls along with the supply tank. What is the MOST likely cause?",
+   "choices": [
+    "Leaking check valve at the primary tank",
+    "Leaking secondary circuit brake chamber",
+    "Leaking check valve at the secondary tank",
+    "Leaking safety valve on the supply tank"
+   ],
+   "answer": 2,
+   "why": "Each service tank has a one-way check valve to hold its air if supply pressure is lost. The secondary tank is flowing backward. A chamber leak would not depend on draining the supply tank."
+  },
+  {
+   "id": "t4-008",
+   "area": "A",
+   "q": "The function of a two-way (double) check valve in an air brake system is being discussed. Technician A says it keeps reservoir air from flowing back to the compressor. Technician B says it takes air from two sources and delivers the one with the higher pressure. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The double check valve selects the higher of two inputs, such as the primary and secondary circuits. Preventing backflow to the compressor is the job of a one-way check valve."
+  },
+  {
+   "id": "t4-009",
+   "area": "A",
+   "q": "Air leaks steadily from the exhaust of a rear service relay valve with all brakes released. The leak is unchanged when the control line is removed and the delivery ports are plugged. What is the MOST likely cause?",
+   "choices": [
+    "Foot valve inlet seat is leaking",
+    "Relay valve inlet seat is leaking",
+    "Service chamber diaphragm is torn",
+    "Relay valve control line is kinked"
+   ],
+   "answer": 1,
+   "why": "With the control signal and delivery circuits ruled out, only supply air passing the relay's own inlet valve can reach the exhaust."
+  },
+  {
+   "id": "t4-010",
+   "area": "A",
+   "q": "The brakes on one axle apply normally but release slowly. That axle has a quick release valve. Technician A says a partly blocked quick release valve exhaust could be the cause. Technician B says low reservoir pressure could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Chamber air leaves through the quick release valve exhaust, so a blockage there slows release. Low reservoir pressure reduces application force, but it does not delay exhaust."
+  },
+  {
+   "id": "t4-011",
+   "area": "A",
+   "q": "A tractor and trailer are parked with the engine off and both dash valves pushed in. As the driver pumps the brakes to lower the pressure, the trailer supply (red) knob pops out at 35 psi. What does this show?",
+   "choices": [
+    "The valve is operating normally",
+    "The valve spring is too strong",
+    "The valve should pop at 60 psi",
+    "The trailer supply line is blocked"
+   ],
+   "answer": 0,
+   "why": "Tractor protection must operate automatically with tractor pressure between 20 and 45 psi. The 60 psi figure is for the low-pressure warning."
+  },
+  {
+   "id": "t4-012",
+   "area": "A",
+   "q": "After a tractor is coupled to a trailer, the trailer brakes will not release. The tractor's air pressure is normal. Technician A says crossed service and supply hoses could be the cause. Technician B says a trailer supply valve that does not deliver air to the supply line could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The trailer spring brakes need supply line air to release. With crossed hoses or a blocked supply circuit, the trailer does not receive it."
+  },
+  {
+   "id": "t4-013",
+   "area": "A",
+   "q": "A tractor has separate stop lamp switches for the foot valve and trailer hand valve circuits. The stop lamps work with the foot valve but not with the hand valve, which does apply the trailer brakes. What is the MOST likely cause?",
+   "choices": [
+    "Burned-out filaments in the stop lamps",
+    "Open switch in the foot valve circuit",
+    "Blown fuse in the stop lamp circuit",
+    "Open switch in the hand valve circuit"
+   ],
+   "answer": 3,
+   "why": "The lamps, feed and fuse are proven good by the foot valve test, and the hand valve delivers air. That leaves the hand valve circuit's own switch or wiring."
+  },
+  {
+   "id": "t4-014",
+   "area": "A",
+   "q": "A truck needs 75 seconds to build from 85 to 100 psi at the specified engine speed; the limit is 45 seconds. No external leaks are found. Technician A says carbon buildup in the compressor discharge line could be the cause. Technician B says the compressor should be replaced before any other checks are made. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A carboned discharge line restricts compressor output. Intake, discharge line, dryer and unloader checks come first, because the compressor may not be at fault."
+  },
+  {
+   "id": "t4-015",
+   "area": "A",
+   "q": "The anti-compounding circuit of a truck is found disconnected. What is the MOST likely result if the driver makes a full foot brake application with the parking brakes set?",
+   "choices": [
+    "Parking brakes that release on their own",
+    "Loss of service brakes on the steer axle",
+    "Overloaded slack adjusters and camshafts",
+    "A slow compressor build-up time"
+   ],
+   "answer": 2,
+   "why": "Anti-compounding keeps service air force from adding to spring brake force. Without it, both act on the same pushrod and can damage foundation brake parts."
+  },
+  {
+   "id": "t4-016",
+   "area": "A",
+   "q": "A truck's compressor discharge line must be replaced. Technician A says standard nylon air brake tubing is suitable from the compressor head to the dryer. Technician B says a low loop in the line is helpful because it traps water. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Discharge air is too hot for standard nylon tubing at the compressor, so metal line or high-temperature hose is used. The line should slope down to the dryer, since low spots collect water that can freeze."
+  },
+  {
+   "id": "t4-017",
+   "area": "A",
+   "q": "Nylon air brake tubing is being repaired with compression fittings. All of the following are correct practices EXCEPT:",
+   "choices": [
+    "cutting the end of the tubing off square",
+    "heating the tubing with a torch to bend it",
+    "using a new sleeve and a tubing insert",
+    "routing the tubing away from exhaust heat"
+   ],
+   "answer": 1,
+   "why": "An open flame weakens and distorts nylon tubing. Square cuts, inserts with new sleeves, and secure routing away from heat are all required for a sound repair."
+  },
+  {
+   "id": "t4-018",
+   "area": "A",
+   "q": "A straight truck with a dual air system and an inversion (spring brake control) valve loses all of its primary (rear) reservoir pressure. The secondary reservoir is still charged. Technician A says pressing the foot valve will still apply the front service brakes. Technician B says pressing the foot valve will exhaust spring brake air to help stop the truck. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The secondary circuit still operates the front brakes. With primary pressure lost, the inversion valve releases spring brake hold-off air in proportion to pedal application, giving modulated rear braking."
+  },
+  {
+   "id": "t4-019",
+   "area": "A",
+   "q": "A standard-stroke Type 30 clamp-type brake chamber has an applied pushrod stroke of 2-1/4 inches. What should the technician conclude?",
+   "choices": [
+    "The stroke is over the limit; find out why",
+    "The stroke is at the limit; recheck it later",
+    "The stroke is in limits; no work is needed",
+    "The stroke is too short; back off the brake"
+   ],
+   "answer": 0,
+   "why": "The readjustment limit for a standard-stroke Type 30 clamp chamber is 2 inches. The 2-1/2 inch limit is for a long-stroke Type 30."
+  },
+  {
+   "id": "t4-020",
+   "area": "A",
+   "q": "An automatic slack adjuster has too much applied stroke although the linings were replaced recently. Technician A says turning the adjuster manually is a complete repair. Technician B says the clevis, cam bushings and installation should be checked before the adjuster is replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "An automatic adjuster that will not hold adjustment shows a fault in itself or in the foundation brake. Manual adjustment hides the fault, and the stroke will grow again."
+  },
+  {
+   "id": "t4-021",
+   "area": "A",
+   "q": "Applied pushrod stroke is to be measured on a truck with spring brakes. Technician A says the parking brakes must be released before the rest position is marked. Technician B says the stroke should be measured during a full application with 90-100 psi in the reservoirs and the engine off. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "With the spring brakes set, the pushrods are already extended. A full application at 90-100 psi is the usual roadside inspection condition for comparing stroke with the adjustment limit."
+  },
+  {
+   "id": "t4-022",
+   "area": "A",
+   "q": "One service chamber on a drive axle must be replaced. Technician A says a Type 24 chamber may be used opposite a Type 30 if both slack adjusters are the same length. Technician B says a long-stroke chamber has no outside markings and must be opened to be identified. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Chambers on an axle must match, or the brake forces will be unequal. Long-stroke chambers are identified from outside by square ports or bosses and special tags or markings."
+  },
+  {
+   "id": "t4-023",
+   "area": "A",
+   "q": "A truck pulls to the right during light and hard stops. After several stops, the right front drum is 330 F and the left front drum is 160 F. Which of these is the MOST likely cause?",
+   "choices": [
+    "Restricted air hose to the right front",
+    "Kinked supply line to the foot valve",
+    "Binding camshaft in the right front brake",
+    "Restricted air hose to the left front"
+   ],
+   "answer": 3,
+   "why": "The cooler brake is doing less work, and the truck pulls toward the side that brakes harder. A restriction at the left front reduces that brake's output."
+  },
+  {
+   "id": "t4-024",
+   "area": "A",
+   "q": "An S-camshaft has 0.060 inch of radial movement in its bushings; the limit is 0.030 inch. Which of these is the MOST likely effect?",
+   "choices": [
+    "Shorter pushrod stroke and a dragging brake",
+    "Higher air pressure in that brake chamber",
+    "Longer pushrod stroke and uneven lining wear",
+    "Slower filling of the supply reservoir tank"
+   ],
+   "answer": 2,
+   "why": "Some of the pushrod travel is spent moving the camshaft in its bushings, and the cam does not load the shoes evenly. Bushing wear does not affect air pressure."
+  },
+  {
+   "id": "t4-025",
+   "area": "A",
+   "q": "The lining on a drive axle air drum brake measures 3/16 inch at the center of the shoe. Technician A says the lining is above the federal minimum thickness. Technician B says the lining should be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The federal minimum for a non-steering axle air drum brake is 1/4 inch. The 3/16 inch minimum applies only to steering axle shoes that have a continuous lining strip."
+  },
+  {
+   "id": "t4-026",
+   "area": "A",
+   "q": "A rear brake drum marked with a maximum diameter of 16.620 inches measures 16.640 inches. Its surface is smooth, with no cracks. What should be done?",
+   "choices": [
+    "Machine the drum lightly",
+    "Replace the drum",
+    "Reuse it with oversize linings",
+    "Reuse it on another axle"
+   ],
+   "answer": 1,
+   "why": "The drum is beyond the maximum diameter cast on it, so it must be scrapped whatever its surface looks like. Machining removes more metal."
+  },
+  {
+   "id": "t4-027",
+   "area": "A",
+   "q": "An air disc brake rotor is being inspected. Technician A says any fine surface heat checking means the rotor must be replaced. Technician B says a crack that extends through the edge of the friction surface is acceptable if the pads are new. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Light heat checking within the maker's limits is normal. A crack that runs through to the edge of the friction surface calls for rotor replacement whatever the pad condition."
+  },
+  {
+   "id": "t4-028",
+   "area": "A",
+   "q": "On one sliding-caliper air disc brake, the inboard pad is nearly worn out and the outboard pad is almost new. Which of these is the MOST likely cause?",
+   "choices": [
+    "Seized caliper guide pins",
+    "Rotor at full new thickness",
+    "Low system air pressure",
+    "Governor cut-out set too high"
+   ],
+   "answer": 0,
+   "why": "If the sliding caliper cannot move on its pins, the inboard pad does most of the work. System pressure faults would affect both pads and other wheels as well."
+  },
+  {
+   "id": "t4-029",
+   "area": "A",
+   "q": "One rear S-cam brake drags after the service brakes are released. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "a broken brake shoe return spring",
+    "a camshaft seized in its bushings",
+    "an over-adjusted slack adjuster",
+    "a ruptured service chamber diaphragm"
+   ],
+   "answer": 3,
+   "why": "A ruptured service diaphragm leaks air on application and weakens the brake; it does not hold it on. The other faults keep the linings against the drum."
+  },
+  {
+   "id": "t4-030",
+   "area": "A",
+   "q": "A sealed, unitized wheel hub has more end play than the maker allows. Technician A says the hub should be repacked with grease and reused. Technician B says the axle nut should be tightened past its specified torque to take out the play. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A unitized hub is preset and is replaced as an assembly when play is beyond limits. Overtightening the nut can damage the bearing and does not restore its preset clearance."
+  },
+  {
+   "id": "t4-031",
+   "area": "A",
+   "q": "A leaking wheel seal has soaked the linings at one end of a drive axle with gear oil. Technician A says the linings can be reused after they are washed with brake cleaner. Technician B says the seal should be repaired and linings replaced at both ends of the axle with the same friction rating. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Oil soaks into friction material and cannot be reliably cleaned out. Matching linings on both ends of the axle keeps braking balanced."
+  },
+  {
+   "id": "t4-032",
+   "area": "A",
+   "q": "The edge code on a replacement brake lining ends with the letters FG. What do these two letters tell the technician?",
+   "choices": [
+    "F is the hot friction rating and G is normal",
+    "F is the lining length and G is its thickness",
+    "F is the normal friction rating and G is hot",
+    "F is the axle rating and G is the drum size"
+   ],
+   "answer": 2,
+   "why": "The first letter is the normal coefficient of friction range and the second is the hot range. F covers over 0.35 to 0.45 and G covers over 0.45 to 0.55."
+  },
+  {
+   "id": "t4-033",
+   "area": "A",
+   "q": "A 5-1/2 inch slack adjuster has been installed on one end of an axle that uses 6 inch slack adjusters. Chambers and linings match side to side. What will result?",
+   "choices": [
+    "More brake torque at that wheel",
+    "Less brake torque at that wheel",
+    "Higher pushrod force at that wheel",
+    "Lower air pressure at that wheel"
+   ],
+   "answer": 1,
+   "why": "Camshaft torque is pushrod force multiplied by slack adjuster arm length. A shorter arm gives less torque from the same pushrod force, so the axle brakes unevenly."
+  },
+  {
+   "id": "t4-034",
+   "area": "A",
+   "q": "A spring brake chamber is being removed from a drive axle for replacement. Technician A says the power spring should be caged before the chamber is unbolted. Technician B says the spring section clamp may be removed once the air lines are disconnected. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Caging the spring takes its force off the pushrod so the chamber can be removed. A spring section holds its large spring force with no air supply, so its housing must never be opened."
+  },
+  {
+   "id": "t4-035",
+   "area": "A",
+   "q": "When the parking brakes are released, the spring brake at one wheel stays applied and air blows from the vent of its spring section. The other wheels release. What is the MOST likely cause?",
+   "choices": [
+    "Ruptured spring brake diaphragm",
+    "Ruptured service brake diaphragm",
+    "Broken spring in the spring section",
+    "Dash parking valve stuck applied"
+   ],
+   "answer": 0,
+   "why": "Hold-off air is getting to the chamber but is leaking through the diaphragm, so it cannot compress the spring. A stuck dash valve would affect every wheel."
+  },
+  {
+   "id": "t4-036",
+   "area": "A",
+   "q": "A truck's spring brakes begin to drag while it is driven. The gauges show 45 psi. Technician A says there may be too little hold-off pressure to keep the power springs compressed. Technician B says the cause of the low air pressure should be found before the spring brakes are replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Spring brakes are held off by air, and they start to apply as pressure falls, typically below about 60 psi. The fault is the pressure loss, not the chambers."
+  },
+  {
+   "id": "t4-037",
+   "area": "A",
+   "q": "A piggyback spring brake chamber rattles, and its parking brake holds poorly. The technician decides that the power spring is broken. What is the proper repair?",
+   "choices": [
+    "Open the spring housing and install a new power spring",
+    "Leave the spring caged and return the truck to service",
+    "Shorten the slack adjuster to increase parking force",
+    "Replace the spring brake or whole chamber assembly"
+   ],
+   "answer": 3,
+   "why": "Spring housings must not be opened for repair. The section or complete chamber is replaced, and the old unit is safely disarmed for disposal. A caged spring gives no parking brake."
+  },
+  {
+   "id": "t4-038",
+   "area": "A",
+   "q": "A truck has an interlock that requires the foot brake to be applied before the parking brakes will release. The parking brakes will not release, though air pressure is normal. Technician A says a failed brake pedal signal to the interlock could be the cause. Technician B says permanently bypassing the interlock valve is an acceptable repair. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "With no pedal signal, the interlock sees no brake application and keeps the parking brakes applied. Bypassing a safety device can allow a rollaway and is not a repair."
+  },
+  {
+   "id": "t4-039",
+   "area": "B",
+   "q": "The pedal of a hydraulic brake system slowly sinks to the floor under steady foot pressure. Fluid level stays constant and there are no external leaks. Technician A says fluid bypassing the master cylinder cups could be the cause. Technician B says glazed brake linings could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Pressure leaking past the cups inside the bore lets the pedal sink with no fluid loss. Glazed linings need more pedal force but do not make the pedal sink."
+  },
+  {
+   "id": "t4-040",
+   "area": "B",
+   "q": "On a truck with front disc and rear drum hydraulic brakes and a combination valve, the front wheels grab and lock during light stops on wet roads. Which of these is the MOST likely cause?",
+   "choices": [
+    "Proportioning valve stuck wide open",
+    "Vacuum booster check valve leaking",
+    "Metering valve that does not hold off",
+    "Master cylinder vent port plugged"
+   ],
+   "answer": 2,
+   "why": "The metering valve delays pressure to the front discs until the rear shoes contact their drums. If it fails open, the discs apply first on light stops. An open proportioning valve makes the rear wheels lock on hard stops."
+  },
+  {
+   "id": "t4-041",
+   "area": "B",
+   "q": "A truck with a hydraulic brake booster fed by the power steering pump has a hard brake pedal. The steering has also become heavy. Technician A says a faulty vacuum check valve could be the cause. Technician B says low power steering pump output could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The steering gear and booster share the pump, so low flow or pressure affects both. This type of booster does not use vacuum."
+  },
+  {
+   "id": "t4-042",
+   "area": "B",
+   "q": "Power steering fluid was poured into a hydraulic brake master cylinder reservoir that calls for DOT 3, and the truck has been driven. The rubber cups are swollen. What is the proper repair?",
+   "choices": [
+    "Drain the reservoir and refill it with new DOT 3",
+    "Flush the system and replace all rubber parts",
+    "Bleed each wheel until only clear fluid comes out",
+    "Replace the master cylinder and the reservoir"
+   ],
+   "answer": 1,
+   "why": "Petroleum fluid attacks every rubber part it reaches, including hoses, calipers, wheel cylinders and valves. Changing the fluid or one component leaves damaged seals in service."
+  },
+  {
+   "id": "t4-043",
+   "area": "B",
+   "q": "Brake fluid for a truck that specifies DOT 3 is being discussed. Technician A says DOT 5 silicone fluid may be used to top off the reservoir. Technician B says fluid from a can that has been open for a year is fine if it looks clear. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Silicone fluid does not mix with glycol-based DOT 3. Glycol fluid absorbs moisture from the air, which lowers its boiling point even if it still looks clear."
+  },
+  {
+   "id": "t4-044",
+   "area": "B",
+   "q": "A leaking rear brake line is replaced and the hydraulic system is bled. Pedal feel is firm and both circuits build equal pressure, but the brake warning lamp stays on. Fluid level is full and the parking brake switch is open. What is the MOST likely cause?",
+   "choices": [
+    "Pressure differential valve is off center",
+    "Proportioning valve is set too high",
+    "Metering valve is stuck fully closed",
+    "Master cylinder reservoir vent is plugged"
+   ],
+   "answer": 0,
+   "why": "The leak moved the differential valve piston to one side, closing the lamp switch. Some valves must be centered by a specified procedure after the repair."
+  },
+  {
+   "id": "t4-045",
+   "area": "B",
+   "q": "A front rotor on a medium-duty truck measures 1.410 inches. The minimum thickness stamped on the rotor is 1.430 inches. Technician A says the rotor must be replaced. Technician B says the rotor may be resurfaced if its runout is within limits. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The rotor is already below its discard thickness, so it cannot be reused or machined, even if it runs true."
+  },
+  {
+   "id": "t4-046",
+   "area": "B",
+   "q": "The brake pedal of a hydraulic brake truck pulsates during moderate stops on dry pavement. All of the following could be the cause EXCEPT:",
+   "choices": [
+    "a rotor with too much thickness variation",
+    "a rear brake drum that is out of round",
+    "a hub flange with excessive lateral runout",
+    "a swollen master cylinder primary cup"
+   ],
+   "answer": 3,
+   "why": "A swollen cup can block the compensating port and make brakes drag, but it does not pulse with wheel rotation. The other faults vary the braking surface with each turn."
+  },
+  {
+   "id": "t4-047",
+   "area": "B",
+   "q": "The right front disc brake stays applied after the pedal is released. Loosening the line fitting ahead of the flexible hose does not free the wheel, but opening the caliper bleeder does. What is the MOST likely cause?",
+   "choices": [
+    "Caliper piston seized in its bore",
+    "Master cylinder port covered over",
+    "Flexible hose blocked internally",
+    "Caliper guide pins badly corroded"
+   ],
+   "answer": 2,
+   "why": "Pressure is trapped between the steel line and the caliper, so the hose is blocked and acting like a check valve. A seized piston would not free up when the bleeder is opened."
+  },
+  {
+   "id": "t4-048",
+   "area": "B",
+   "q": "A medium-duty truck has a parking brake drum mounted at the rear of the transmission. It will not hold the truck on a grade. Technician A says lube from a leaking transmission output seal on the linings could be the cause. Technician B says a broken drive axle shaft could be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Lube-soaked linings lose their grip. This brake holds the wheels through the driveshaft and axle, so a broken axle shaft also breaks the connection."
+  },
+  {
+   "id": "t4-049",
+   "area": "B",
+   "q": "A truck has a hydraulic brake booster with an electric backup pump. With the engine and ignition off, the technician presses the brake pedal and the electric pump motor starts to run. What does this show?",
+   "choices": [
+    "The booster flow switch is stuck closed",
+    "The backup system is working as designed",
+    "The stop lamp switch is wired backward",
+    "The pump relay contacts are welded shut"
+   ],
+   "answer": 1,
+   "why": "With no fluid flow from the engine-driven pump, pressing the pedal should start the electric pump to provide reserve assist. Welded contacts would run the motor without a pedal application."
+  },
+  {
+   "id": "t4-050",
+   "area": "B",
+   "q": "The pedal of a truck with rear hydraulic drum brakes is low, but it is high and firm after two quick pumps. Technician A says excessive shoe-to-drum clearance could be the cause. Technician B says self-adjusters installed on the wrong sides could lead to this problem. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Too much clearance uses up fluid on the first stroke, and pumping takes up the gap. Adjusters swapped side to side cannot take up clearance correctly as the linings wear."
+  },
+  {
+   "id": "t4-051",
+   "area": "B",
+   "q": "The parking brake lamp stays on with the parking brake fully released. Unplugging the connector at the parking brake switch turns the lamp off. What is the MOST likely cause?",
+   "choices": [
+    "Switch stuck closed or out of adjustment",
+    "Lamp wire shorted to ground at the dash",
+    "Open circuit inside the parking brake switch",
+    "Corroded ground at the instrument panel"
+   ],
+   "answer": 0,
+   "why": "The switch grounds the lamp circuit. If the lamp goes out with the switch unplugged, the wiring is not grounded elsewhere, so the switch itself is keeping the circuit closed."
+  },
+  {
+   "id": "t4-052",
+   "area": "C",
+   "q": "The ABS lamp on an air-braked tractor comes on with the ignition and goes out after a few seconds. No ABS complaint was reported. Technician A says this is a normal lamp check and system self-test. Technician B says the lamp sequence means an active code is stored. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The lamp should light briefly at key-on to prove that it works, then go out if no fault is found. An active fault normally keeps the lamp on."
+  },
+  {
+   "id": "t4-053",
+   "area": "C",
+   "q": "A passive wheel speed sensor has a resistance of 1,200 ohms (spec 900-2,000) but makes only 0.05 volt AC when the hub is turned by hand at about one-half revolution per second. The spec is at least 0.20 volt AC. What should be done first?",
+   "choices": [
+    "Replace the ABS control module",
+    "Replace the sensor's wiring harness",
+    "Install a larger modulator valve",
+    "Seat the sensor against the tone ring"
+   ],
+   "answer": 3,
+   "why": "The coil resistance is good, so a wide air gap is the most common cause of weak output. The sensor is pushed in until it touches the tone ring, and then it is retested."
+  },
+  {
+   "id": "t4-054",
+   "area": "C",
+   "q": "A tractor built in 2015 is coupled to a 2016 trailer. The dash-mounted trailer ABS lamp stays on while driving, but the tractor ABS lamp is off. Technician A says the trailer's fault signal reaches the tractor over the ABS power wire. Technician B says the external ABS lamp on the trailer should be checked as part of the diagnosis. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Trailer ABS status is sent by power line carrier (PLC) on the ABS power circuit in the seven-way connector. The trailer's own external lamp helps confirm that the trailer has the fault."
+  },
+  {
+   "id": "t4-055",
+   "area": "C",
+   "q": "The ABS on a truck activates during gentle stops on dry pavement just before the truck comes to rest. There are no lamps on. Which of these is the MOST likely cause?",
+   "choices": [
+    "Glazed linings on every drive wheel",
+    "Governor cut-out pressure set too low",
+    "Damaged teeth on a wheel tone ring",
+    "Open winding in a modulator solenoid"
+   ],
+   "answer": 2,
+   "why": "Missing or damaged teeth make a wheel look as if it is slowing suddenly, and the module reduces pressure as if the wheel were locking. An open solenoid would set a code and turn the lamp on."
+  },
+  {
+   "id": "t4-056",
+   "area": "C",
+   "q": "Automatic traction control (ATC) on a tandem-drive tractor is being discussed. Technician A says it applies the steer axle brakes to stop drive wheel spin. Technician B says it can request a reduction in engine torque over the data link. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "ATC limits drive wheel spin by braking the spinning drive wheel and by requesting reduced engine torque. Braking the steer axle would not control a spinning drive wheel."
+  },
+  {
+   "id": "t4-057",
+   "area": "C",
+   "q": "A tractor's stability control sets a steering angle plausibility code after the steering wheel was removed and the front end aligned. Wiring tests are good. What should be done next?",
+   "choices": [
+    "Replace the yaw rate sensor module",
+    "Calibrate the steering angle sensor",
+    "Swap the front wheel speed sensors",
+    "Replace the ABS modulator valves"
+   ],
+   "answer": 1,
+   "why": "Steering or alignment work can change the relationship between the sensor and the straight-ahead position. The sensor must be calibrated and the code cleared before parts are replaced."
+  },
+  {
+   "id": "t4-058",
+   "area": "C",
+   "q": "The front bumper, which carries the radar sensor for collision mitigation, is replaced on a tractor. Technician A says no radar alignment check is needed if there are no stored codes. Technician B says radar alignment matters only on tractors without stability control. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Moving the sensor mount can aim the radar at the wrong lane or at overhead objects, even if no code is set. Its alignment must be checked by the maker's procedure on any tractor with the system."
+  },
+  {
+   "id": "t4-059",
+   "area": "C",
+   "q": "An ABS module stores an open-circuit code for the right rear modulator hold solenoid. The solenoid measures 6 ohms at the valve (spec 4-9), but the same circuit reads OL at the module connector with the valve plugged in. What is the MOST likely cause?",
+   "choices": [
+    "Open wire between module and valve",
+    "Open winding in the hold solenoid",
+    "Shorted winding in the hold solenoid",
+    "Module driver that is always turned on"
+   ],
+   "answer": 0,
+   "why": "The solenoid is good when measured at the valve, so the break must be in the harness or connectors between that point and the module connector."
+  },
+  {
+   "id": "t4-060",
+   "area": "C",
+   "q": "A chafed wheel speed sensor harness with a twisted pair of wires is being repaired. Technician A says the wires may be left untwisted over a long section, because twisting affects only appearance. Technician B says splices should be sealed against moisture and corrosion. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The twist cancels electrical noise and should be kept as close as possible to the original. Unsealed splices corrode and add resistance, which can cause intermittent codes."
+  }
+ ]
+}

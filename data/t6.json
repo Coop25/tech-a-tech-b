@@ -1,0 +1,1331 @@
+{
+ "id": "t6",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area tests how you use a meter, a schematic and a scan tool to find opens, shorts, grounds and high resistance. Work with the circuit loaded: voltage drop tests find faults that ohmmeter checks miss. On data networks, decide first whether one module or all modules are affected.",
+   "topics": [
+    {
+     "title": "Voltage, current and resistance",
+     "points": [
+      "Voltage drops across resistance only when current flows, so test with the circuit on.",
+      "Full source voltage across a closed switch means the switch is open inside.",
+      "Amps = volts divided by ohms, and watts = volts times amps.",
+      "Parallel branches add current; one open branch lowers the total.",
+      "Use an ohmmeter only with the power off and the part isolated."
+     ]
+    },
+    {
+     "title": "Opens, shorts and draws",
+     "points": [
+      "A blown fuse means too much current: short to ground or overload.",
+      "Use a test lamp in place of the fuse and unplug sections until it goes out.",
+      "Let modules go to sleep before judging parasitic draw.",
+      "A Type 1 circuit breaker resets by itself and will cycle on an overload.",
+      "Replace a fusible link with one of equal rating after finding the short."
+     ]
+    },
+    {
+     "title": "Relays and suppression",
+     "points": [
+      "Coil terminals are 85 and 86; power contacts are 30 and 87.",
+      "Equal voltage on both coil terminals means the ground side is open.",
+      "A diode or resistor across a coil limits the voltage spike at turn-off.",
+      "An open suppression diode can destroy module drivers."
+     ]
+    },
+    {
+     "title": "J1939 and diagnostics",
+     "points": [
+      "Two 120-ohm resistors in parallel give about 60 ohms between CAN high and CAN low, with power off.",
+      "About 120 ohms means one resistor is missing; near 0 ohms means the wires are shorted together.",
+      "Both wires rest near 2.5 volts; with traffic, CAN high moves up and CAN low moves down.",
+      "One silent module: check its power, ground and stub. All silent: check the backbone.",
+      "FMI 3 is voltage high or shorted high; FMI 4 is voltage low or shorted low; FMI 5 is current low or open circuit."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Fuse blows when switched on",
+     "cause": "Short to ground after the switch; use a test lamp in the fuse socket"
+    },
+    {
+     "symptom": "Dim lamp or slow motor",
+     "cause": "High resistance; measure voltage drop on feed and ground sides"
+    },
+    {
+     "symptom": "Dead batteries after parking",
+     "cause": "Parasitic draw; measure after modules sleep"
+    },
+    {
+     "symptom": "No communication with any module",
+     "cause": "Bus shorted, or connector has no power or ground; check 60 ohms and 2.5 volts"
+    },
+    {
+     "symptom": "One module does not communicate",
+     "cause": "Power, ground or stub fault at that module"
+    },
+    {
+     "symptom": "Repeated module driver failure",
+     "cause": "Open suppression diode or shorted coil"
+    }
+   ],
+   "traps": [
+    "Trusting continuity alone: one strand of wire passes an ohmmeter test but fails under load.",
+    "Replacing a module before testing its power, ground and network wires.",
+    "Reading 120 ohms on J1939 as normal: the complete network reads about 60 ohms."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers battery testing, cables, starter control circuits and the starter. Prove the batteries first, then the cables, then the starter. Cranking voltage together with starter current tells you whether the problem is resistance, a bad starter or a tight engine.",
+   "topics": [
+    {
+     "title": "Battery testing",
+     "points": [
+      "Open circuit voltage after rest: about 12.6 V is full, 12.4 V is 75 percent and 12.2 V is 50 percent for flooded batteries.",
+      "Load test at half of CCA for 15 seconds; minimum 9.6 V at 70 F.",
+      "Separate parallel batteries to test each one.",
+      "Charge to at least 75 percent before a load test.",
+      "Charge AGM batteries with an AGM setting; too much voltage ruins them."
+     ]
+    },
+    {
+     "title": "Cranking tests",
+     "points": [
+      "Measure voltage drop on the positive and ground sides while cranking.",
+      "High current with slow speed: starter drag or tight engine.",
+      "Low current with slow speed: resistance in cables, connections or starter.",
+      "Measuring at the starter terminal and case separates cable faults from starter faults."
+     ]
+    },
+    {
+     "title": "Control circuit",
+     "points": [
+      "A click with no output across the magnetic switch means bad contacts.",
+      "No click: check key switch, neutral or clutch switch, inhibit relay and module commands.",
+      "Over-crank protection opens when the starter is too hot and resets as it cools.",
+      "A low voltage disconnect opens to save power for starting."
+     ]
+    },
+    {
+     "title": "Safety and service",
+     "points": [
+      "Disconnect the negative cable first and reconnect it last.",
+      "When jump-starting, make the last connection at a ground away from the battery.",
+      "Never charge or jump a frozen battery.",
+      "Clean acid with baking soda and water, and keep it out of the cells."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Slow crank, high current",
+     "cause": "Starter drag or engine drag; turn the engine by hand"
+    },
+    {
+     "symptom": "Slow crank, low current",
+     "cause": "Cable, connection or brush resistance; measure voltage drops"
+    },
+    {
+     "symptom": "Single click, no crank",
+     "cause": "Magnetic switch or solenoid contacts; measure across the large studs"
+    },
+    {
+     "symptom": "Starter spins, engine does not turn",
+     "cause": "Starter drive or ring gear teeth"
+    },
+    {
+     "symptom": "Sleeper power shuts off",
+     "cause": "LVD opening normally; check battery state and loads"
+    }
+   ],
+   "traps": [
+    "Load testing a battery that is not charged: the result is meaningless.",
+    "Testing batteries while connected in parallel: good ones hide a bad one.",
+    "Replacing the starter before checking cable voltage drop."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area is about charging voltage, current output and the wiring between the alternator and the batteries. Compare voltage at the alternator with voltage at the batteries under load. That one comparison separates wiring faults from alternator and regulator faults.",
+   "topics": [
+    {
+     "title": "Voltage and output",
+     "points": [
+      "Normal 12-volt system charging voltage is about 13.8 to 14.6 V, varying with temperature and maker.",
+      "Test output with a carbon pile at the specified speed.",
+      "Output more than about 10 percent below the rating needs attention (typical).",
+      "High AC voltage at the batteries points to a bad diode or stator."
+     ]
+    },
+    {
+     "title": "Wiring",
+     "points": [
+      "Measure voltage drop in the output cable and the ground with high current flowing.",
+      "With the engine off, the output stud should read battery voltage.",
+      "Resistance in a remote sense wire causes overcharging.",
+      "Charge-lamp-excited alternators may not charge if the lamp circuit is open."
+     ]
+    },
+    {
+     "title": "Drive and mounting",
+     "points": [
+      "Squeal under load means a slipping belt; check the tensioner as well as the belt.",
+      "An overrunning decoupler drives one way and overruns the other way.",
+      "Check pulley alignment and bracket bolts when belts fail early."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Undercharged batteries, alternator voltage good",
+     "cause": "Voltage drop in output cable or ground"
+    },
+    {
+     "symptom": "Overcharge",
+     "cause": "Regulator fault or resistance in the sense circuit"
+    },
+    {
+     "symptom": "High AC ripple",
+     "cause": "Failed diode or stator"
+    },
+    {
+     "symptom": "Output falls under heavy load, belt squeals",
+     "cause": "Weak tensioner, worn belt or pulley"
+    },
+    {
+     "symptom": "0 V at the output stud, engine off",
+     "cause": "Open fusible link, fuse or cable"
+    }
+   ],
+   "traps": [
+    "Disconnecting the batteries with the engine running: this can create a damaging voltage spike.",
+    "Blaming the alternator for voltage lost in the cable.",
+    "Assuming overcharge is always the regulator: check the sense wire first."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This area covers headlamps, exterior and interior lamps, stop and turn circuits and the trailer connector. Strange lamp behavior, such as two circuits glowing at once, usually means a bad ground and backfeeding. Check power and ground at the lamp under load before changing parts.",
+   "topics": [
+    {
+     "title": "Trailer 7-way (SAE J560) colors",
+     "points": [
+      "White: ground.",
+      "Black: clearance, side marker and identification lamps.",
+      "Yellow: left turn. Green: right turn.",
+      "Red: stop lamps. Brown: tail and license lamps.",
+      "Blue: ABS power and auxiliary."
+     ]
+    },
+    {
+     "title": "Headlamps",
+     "points": [
+      "Aim on a level floor with correct tire pressure and ride height.",
+      "Both lamps dim: measure voltage drop in the shared feed and ground.",
+      "One lamp dim with another filament glowing: open ground at that lamp.",
+      "Do not use larger bulbs to overcome a voltage loss."
+     ]
+    },
+    {
+     "title": "Signals and LEDs",
+     "points": [
+      "Fast flash means low lamp current: burned-out bulb, or LED without correct module setup.",
+      "LED lamps can be polarity sensitive.",
+      "Stop lamps that stay on: switch stuck or air trapped in the service circuit.",
+      "Modules may control lamps directly, so check for codes and settings."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "All trailer lamps dim or acting strangely",
+     "cause": "Poor white-wire ground at the cord or trailer"
+    },
+    {
+     "symptom": "One trailer function dead",
+     "cause": "Open in that color circuit; test at the tractor socket first"
+    },
+    {
+     "symptom": "Fast flash",
+     "cause": "Lamp out or low LED current"
+    },
+    {
+     "symptom": "Stop lamps always on",
+     "cause": "Stuck switch or trapped air pressure"
+    },
+    {
+     "symptom": "Panel lamps out, gauges work",
+     "cause": "Dimmer control or panel lamp feed"
+    }
+   ],
+   "traps": [
+    "Replacing bulbs for dim lamps before measuring voltage at the lamp.",
+    "Testing the trailer when the tractor socket has not been checked.",
+    "Aiming headlamps with low tires or wrong ride height."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "This area covers gauges, warning devices, horns, wipers, SRS, HVAC controls, windows, locks, cruise, inverters and driver assistance systems. Use the symptom to split each system into command, power and device. Many faults are an input the module is correctly obeying.",
+   "topics": [
+    {
+     "title": "Gauges and clusters",
+     "points": [
+      "Know how the gauge reacts when its sender wire is grounded or opened.",
+      "Compare the scan tool value with the gauge: a good value with a bad needle means a cluster fault.",
+      "A constant percentage speedometer error means wrong tire or axle calibration.",
+      "Run the cluster self-test to check the needles and lamps."
+     ]
+    },
+    {
+     "title": "Motors and controls",
+     "points": [
+      "Wipers that stop mid-sweep when turned off: park switch.",
+      "A blower that works only on high: open resistor block.",
+      "A window that works one way only: switch contacts.",
+      "Full voltage across a connected part that does not work means the part is bad."
+     ]
+    },
+    {
+     "title": "SRS, cruise and driver assistance",
+     "points": [
+      "Never use an ohmmeter on a live airbag module.",
+      "Center the clock spring before installation.",
+      "Cruise will not set if the module sees a brake or clutch input.",
+      "Radar and cameras need alignment after bumper, mount or windshield work."
+     ]
+    },
+    {
+     "title": "Sleeper and telematics",
+     "points": [
+      "Inverter shutdown under load: measure voltage at its DC input terminals.",
+      "Keep APU and inverter cables short, sized for the load and fused near the battery.",
+      "For an ELD with no data, check power, ground and the diagnostic connector link to the bus.",
+      "Do not splice accessories into data bus wires."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Gauge stuck at one end",
+     "cause": "Open or grounded sender circuit; do the ground or open test"
+    },
+    {
+     "symptom": "Horn sounds all the time",
+     "cause": "Grounded control wire or stuck relay"
+    },
+    {
+     "symptom": "A/C clutch dead, no voltage",
+     "cause": "Pressure switch, relay, fuse or module inhibit"
+    },
+    {
+     "symptom": "Fan always on",
+     "cause": "Module request; read the reason with a scan tool"
+    },
+    {
+     "symptom": "Cruise will not set",
+     "cause": "Brake or clutch switch state"
+    },
+    {
+     "symptom": "Speedometer reads low at all speeds",
+     "cause": "Tire or axle setting not updated"
+    }
+   ],
+   "traps": [
+    "Replacing a pressure switch because it is open: low refrigerant opens a good switch.",
+    "Replacing parts that a module is commanding: check the command first.",
+    "Skipping radar alignment because the sensor looks undamaged."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Flooded battery, fully charged (rested)",
+   "value": "About 12.6 V"
+  },
+  {
+   "item": "Battery at 75% / 50% charge",
+   "value": "About 12.4 V / 12.2 V"
+  },
+  {
+   "item": "Battery load test",
+   "value": "Half of CCA for 15 seconds"
+  },
+  {
+   "item": "Minimum load test voltage at 70 F",
+   "value": "9.6 V"
+  },
+  {
+   "item": "Charging voltage, 12-volt system",
+   "value": "About 13.8 to 14.6 V, typical"
+  },
+  {
+   "item": "Maximum AC ripple at the batteries",
+   "value": "About 0.5 V AC, typical"
+  },
+  {
+   "item": "Cranking voltage drop per side",
+   "value": "About 0.5 V maximum, typical; check the maker"
+  },
+  {
+   "item": "J1939 resistance, CAN high to CAN low",
+   "value": "About 60 ohms with power off"
+  },
+  {
+   "item": "J1939 terminating resistor",
+   "value": "120 ohms, one at each end of the backbone"
+  },
+  {
+   "item": "CAN wire voltage at rest",
+   "value": "About 2.5 V on each wire"
+  },
+  {
+   "item": "J1939 FMI 3 / FMI 4",
+   "value": "Voltage high / voltage low"
+  },
+  {
+   "item": "Parasitic draw, modules asleep",
+   "value": "Often under 50 mA, typical; check the maker"
+  },
+  {
+   "item": "7-way ground wire color (SAE J560)",
+   "value": "White"
+  },
+  {
+   "item": "7-way stop lamp wire color (SAE J560)",
+   "value": "Red"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Battery voltage across a closed switch means?",
+   "back": "The switch is open inside."
+  },
+  {
+   "area": "A",
+   "front": "J1939 reads 120 ohms with power off. Why?",
+   "back": "One terminating resistor is missing or open."
+  },
+  {
+   "area": "A",
+   "front": "What does a Type 1 breaker do on an overload?",
+   "back": "Opens, cools and resets, over and over."
+  },
+  {
+   "area": "A",
+   "front": "Why fit a diode across a relay coil?",
+   "back": "To limit the voltage spike when the coil turns off."
+  },
+  {
+   "area": "A",
+   "front": "One missing scope pulse per wheel turn?",
+   "back": "Damaged tooth on the tone ring."
+  },
+  {
+   "area": "A",
+   "front": "What does FMI 4 mean?",
+   "back": "Voltage below normal, or shorted low."
+  },
+  {
+   "area": "A",
+   "front": "One module silent, the rest normal?",
+   "back": "Check its power, ground and network stub."
+  },
+  {
+   "area": "B",
+   "front": "Load test amps for a 900 CCA battery?",
+   "back": "450 amps for 15 seconds."
+  },
+  {
+   "area": "B",
+   "front": "Slow crank with very high current?",
+   "back": "Starter drag or a tight engine."
+  },
+  {
+   "area": "B",
+   "front": "Slow crank with low current and good starter voltage?",
+   "back": "High resistance inside the starter."
+  },
+  {
+   "area": "B",
+   "front": "Where does the last jumper clamp go?",
+   "back": "A solid ground away from the battery."
+  },
+  {
+   "area": "B",
+   "front": "What does an LVD protect?",
+   "back": "The battery power needed to start the engine."
+  },
+  {
+   "area": "B",
+   "front": "Frozen battery: what first?",
+   "back": "Thaw it and check for cracks before charging."
+  },
+  {
+   "area": "C",
+   "front": "14.4 V at alternator, 13.1 V at battery under load?",
+   "back": "Resistance in the cable or ground."
+  },
+  {
+   "area": "C",
+   "front": "High AC voltage at the batteries?",
+   "back": "Bad diode or stator."
+  },
+  {
+   "area": "C",
+   "front": "Resistance in the sense wire causes what?",
+   "back": "Overcharging."
+  },
+  {
+   "area": "C",
+   "front": "Output stud with engine off should read?",
+   "back": "Battery voltage."
+  },
+  {
+   "area": "C",
+   "front": "Decoupler pulley locked both ways?",
+   "back": "Replace it."
+  },
+  {
+   "area": "D",
+   "front": "7-way color for the left turn signal?",
+   "back": "Yellow."
+  },
+  {
+   "area": "D",
+   "front": "7-way color for trailer ABS power?",
+   "back": "Blue."
+  },
+  {
+   "area": "D",
+   "front": "Lamp dim and another filament glows?",
+   "back": "Open ground at that lamp."
+  },
+  {
+   "area": "D",
+   "front": "Turn signal flashes fast?",
+   "back": "Low lamp current: bulb out or LED mismatch."
+  },
+  {
+   "area": "D",
+   "front": "Before aiming headlamps, check what?",
+   "back": "Level floor, tire pressure and ride height."
+  },
+  {
+   "area": "E",
+   "front": "Wipers stop mid-glass when switched off?",
+   "back": "Park switch fault."
+  },
+  {
+   "area": "E",
+   "front": "Blower works only on high?",
+   "back": "Open resistor block."
+  },
+  {
+   "area": "E",
+   "front": "Larger tires: speedometer reads which way?",
+   "back": "Low, until it is reprogrammed."
+  },
+  {
+   "area": "E",
+   "front": "Can you ohm-test a live airbag module?",
+   "back": "No. It can deploy."
+  },
+  {
+   "area": "E",
+   "front": "Radar code after bumper work?",
+   "back": "Align the radar by the maker's procedure."
+  },
+  {
+   "area": "E",
+   "front": "Inverter shuts off under load, batteries good?",
+   "back": "Voltage drop in its DC cables."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t6-001",
+   "area": "A",
+   "q": "A work lamp is dim. With the lamp on, battery voltage is 12.4 volts. A voltmeter reads 9.8 volts between the lamp feed terminal and battery negative, and 0.1 volt between the lamp ground terminal and battery negative. Where is the fault?",
+   "choices": [
+    "In the ground side of the circuit",
+    "In the feed side of the circuit",
+    "In the lamp, which has shorted",
+    "In the battery, which is weak"
+   ],
+   "answer": 1,
+   "why": "The feed side loses 2.6 volts (12.4 minus 9.8) under load, which is far too much. The ground side drops only 0.1 volt, so it is good."
+  },
+  {
+   "id": "t6-002",
+   "area": "A",
+   "q": "Four 24-watt lamps are wired in parallel on a 12-volt circuit. A clamp-on ammeter on the common feed wire reads 6 amps with the lamps switched on and 12 volts at the feed. What does this indicate?",
+   "choices": [
+    "One lamp branch is open",
+    "All of the lamps are working",
+    "One lamp branch is shorted",
+    "Two lamp branches are open"
+   ],
+   "answer": 0,
+   "why": "Each lamp should draw 2 amps (24 watts divided by 12 volts), for a total of 8 amps. A reading of 6 amps means one branch is not conducting."
+  },
+  {
+   "id": "t6-003",
+   "area": "A",
+   "q": "A truck has a dead battery after sitting for a weekend, and a parasitic draw test is planned. Technician A says the electronic modules should be allowed to go to sleep before the reading is judged. Technician B says a drop in the reading when one fuse is removed shows which circuit to trace. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Modules can stay awake for many minutes after key-off and give a false high reading. Once the draw is steady, isolating circuits one at a time finds the one responsible."
+  },
+  {
+   "id": "t6-004",
+   "area": "A",
+   "q": "A marker lamp fuse blows the instant the lamps are switched on. Technician A says the next larger fuse should be fitted so that the short will show itself. Technician B says a test lamp can be connected in place of the fuse and the circuit disconnected in sections. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The test lamp limits current and goes out or dims when the shorted section is unplugged. A larger fuse can overheat the wiring and start a fire."
+  },
+  {
+   "id": "t6-005",
+   "area": "A",
+   "q": "A heater switch is turned on, but the blower does not run. A voltmeter connected across the closed switch reads 12.5 volts, which equals battery voltage. What does this reading show?",
+   "choices": [
+    "The blower motor is open",
+    "The motor ground is open",
+    "The circuit fuse has blown",
+    "The switch contacts are open"
+   ],
+   "answer": 3,
+   "why": "A good closed switch has almost no voltage across it. Full voltage across it means the rest of the circuit is complete and the open is inside the switch."
+  },
+  {
+   "id": "t6-006",
+   "area": "A",
+   "q": "A relay does not click when its dash switch is turned on. Terminal 85 is fed by the ignition, and the dash switch grounds terminal 86. With the switch on, both terminal 85 and terminal 86 read 12.4 volts. Technician A says the circuit from terminal 86 through the switch to ground is open. Technician B says burned contacts between terminals 30 and 87 are keeping the coil from energizing. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Equal voltage on both coil terminals means no current is flowing, so the ground control side is open. The contacts are a separate circuit and cannot stop the coil from clicking."
+  },
+  {
+   "id": "t6-007",
+   "area": "A",
+   "q": "All of the marker lamps on a truck go off and come back on together every few seconds. The circuit is protected by an automatic-reset (Type 1) circuit breaker. What is the MOST likely cause?",
+   "choices": [
+    "High resistance in the lamp ground wire",
+    "One burned-out marker lamp filament",
+    "Too much current in the lamp circuit",
+    "An undercharged set of batteries"
+   ],
+   "answer": 2,
+   "why": "A Type 1 breaker opens from heat, cools, and resets, so it cycles as long as the overload remains. Added resistance or an open bulb lowers current and would not trip it."
+  },
+  {
+   "id": "t6-008",
+   "area": "A",
+   "q": "An engine control module output driver for an air solenoid has failed twice. The solenoid resistance is within specification, and the wiring is not shorted. What should be checked before another module is installed?",
+   "choices": [
+    "The data bus terminating resistors",
+    "The solenoid spike suppression diode",
+    "The cranking voltage at the batteries",
+    "The module calibration part number"
+   ],
+   "answer": 1,
+   "why": "When the solenoid turns off, its collapsing field makes a high voltage spike. An open suppression diode lets that spike reach and damage the driver."
+  },
+  {
+   "id": "t6-009",
+   "area": "A",
+   "q": "With the batteries disconnected, an ohmmeter connected between CAN high and CAN low at the diagnostic connector of a J1939 truck reads 120 ohms. Technician A says one of the two terminating resistors is missing or open. Technician B says this is the normal reading for a complete J1939 network. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The backbone has two 120-ohm resistors in parallel, so a complete network reads about 60 ohms. A reading of 120 ohms means only one is connected."
+  },
+  {
+   "id": "t6-010",
+   "area": "A",
+   "q": "No module on a J1939 network is communicating. With the key on, CAN high and CAN low each measure close to 0 volts to ground. The modules have good power and ground. What is the MOST likely cause?",
+   "choices": [
+    "A data wire shorted to ground",
+    "A missing terminating resistor",
+    "An open stub to one module",
+    "A data wire shorted to battery"
+   ],
+   "answer": 0,
+   "why": "Both wires normally sit near 2.5 volts when the bus is idle. A short to ground pulls the bus low and stops all communication; an open stub affects only one module."
+  },
+  {
+   "id": "t6-011",
+   "area": "A",
+   "q": "The J1939 backbone harness on a truck is being repaired. Technician A says a terminating resistor should be added at each module connector. Technician B says the CAN wires can be left untwisted for several feet if they are well taped. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The backbone needs only two terminating resistors, one at each end. Extra resistors load the bus, and untwisted wires pick up electrical noise."
+  },
+  {
+   "id": "t6-012",
+   "area": "A",
+   "q": "An engine module sets a coolant temperature sensor code with FMI 4 (voltage below normal or shorted low). When the two-wire sensor is unplugged, the code changes to FMI 3 (voltage above normal or shorted high). What is the MOST likely cause?",
+   "choices": [
+    "A signal wire shorted to ground",
+    "An open sensor signal wire",
+    "A failed engine control module",
+    "A shorted temperature sensor"
+   ],
+   "answer": 3,
+   "why": "Unplugging the sensor made the signal go high, so the wiring and module respond correctly. The low signal was coming from the sensor itself."
+  },
+  {
+   "id": "t6-013",
+   "area": "A",
+   "q": "A lab scope connected to a magnetic wheel speed sensor shows an even AC waveform, except that one pulse is missing once in every wheel revolution. What is the MOST likely cause?",
+   "choices": [
+    "An open winding in the sensor coil",
+    "A large gap all around the sensor",
+    "A damaged tooth on the tone ring",
+    "A shorted wire in the sensor harness"
+   ],
+   "answer": 2,
+   "why": "A fault that repeats once per revolution is on the rotating part. An open coil or shorted wire would affect the whole signal, and a wide gap would reduce every pulse."
+  },
+  {
+   "id": "t6-014",
+   "area": "A",
+   "q": "Current is being measured in truck circuits. Technician A says a clamp-on DC ammeter should be zeroed before it is placed around the wire. Technician B says a DMM on its amps setting must be connected in series with the circuit. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "A clamp-on meter can hold an offset that matters at low current. A DMM carries the circuit current through itself, so it must be in series and within its rated limit."
+  },
+  {
+   "id": "t6-015",
+   "area": "A",
+   "q": "A circuit has no power. A fusible link has 12.6 volts at the battery end and 0 volts at the other end, and its insulation is swollen. What should the technician do?",
+   "choices": [
+    "Fit a link made for twice the rated current",
+    "Fit an equal-rated link and find the short",
+    "Splice in plain wire of the same gauge size",
+    "Fit an equal-rated link and clear the codes"
+   ],
+   "answer": 1,
+   "why": "The link opened because of excess current, so the cause must be found. Plain wire does not have the same melting behavior or fire-resistant insulation."
+  },
+  {
+   "id": "t6-016",
+   "area": "A",
+   "q": "A scan tool communicates with the engine and ABS modules on a truck, but not with the transmission module. All use the same J1939 backbone. Technician A says the two backbone wires shorted together would cause this. Technician B says a blown power fuse for the diagnostic connector would cause this. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "A shorted backbone or an unpowered connector would affect every module. Check power, ground and the network stub at the transmission module."
+  },
+  {
+   "id": "t6-017",
+   "area": "A",
+   "q": "A schematic shows one wire from a fuse to splice S1. From S1, one wire feeds both right marker lamps and another feeds splice S2. From S2, separate wires feed the left marker and left tail lamps. Only the two left lamps do not work, and each lamp has its own ground. Where is the open MOST likely located?",
+   "choices": [
+    "Between S1 and S2",
+    "Between the fuse and S1",
+    "In the left tail lamp ground",
+    "Between S2 and the left marker"
+   ],
+   "answer": 0,
+   "why": "Both dead lamps share only the wire between S1 and S2. An open before S1 would also turn off the right lamps, and the other locations would affect one lamp."
+  },
+  {
+   "id": "t6-018",
+   "area": "B",
+   "q": "A 12-volt flooded battery has rested overnight with no load. Its open circuit voltage is 12.2 volts at 80 degrees F. What should be done before judging its condition with a load test?",
+   "choices": [
+    "Replace the battery",
+    "Add acid to each cell",
+    "Discharge it to 10.5 volts",
+    "Charge the battery fully"
+   ],
+   "answer": 3,
+   "why": "A reading of 12.2 volts is about 50 percent charged. A load test is valid only on a battery that is charged to at least about 75 percent (12.4 volts)."
+  },
+  {
+   "id": "t6-019",
+   "area": "B",
+   "q": "A fully charged 12-volt battery rated at 1,000 CCA is being load tested at 70 degrees F. Technician A says it should be loaded to 500 amps for 15 seconds and must stay at 9.6 volts or higher. Technician B says it should be tested while connected in parallel with the other batteries. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The standard test uses half the CCA rating for 15 seconds with a 9.6-volt minimum at 70 degrees F. Batteries must be separated, or the good ones will hide a bad one."
+  },
+  {
+   "id": "t6-020",
+   "area": "B",
+   "q": "A set of AGM batteries needs to be recharged. Technician A says a 16.5-volt fast charge is best because AGM batteries can absorb it. Technician B says the charger should have an AGM setting or stay within the voltage limit set by the battery maker. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Too much voltage makes a sealed AGM battery vent gas that cannot be replaced, which ruins it. Use a charger that controls voltage to the battery maker's limit."
+  },
+  {
+   "id": "t6-021",
+   "area": "B",
+   "q": "An engine cranks slowly. During cranking there is 1.6 volts between the battery positive post and the starter battery terminal, and 0.1 volt between the starter case and the battery negative post. The maker allows 0.5 volt on each side. What should be repaired?",
+   "choices": [
+    "The negative cable or its connections",
+    "The starter armature and its brushes",
+    "The positive cable or its connections",
+    "The starter solenoid pull-in winding"
+   ],
+   "answer": 2,
+   "why": "The test shows too much resistance on the positive side between the battery and the starter. The ground side is within the limit."
+  },
+  {
+   "id": "t6-022",
+   "area": "B",
+   "q": "A diesel engine cranks slowly. Battery tests are good, cable voltage drops are within specification, and starter current is well above specification. What is the MOST likely cause?",
+   "choices": [
+    "Loose connections at the battery posts",
+    "A dragging starter or a tight engine",
+    "An open starter hold-in winding",
+    "Worn brushes with poor contact"
+   ],
+   "answer": 1,
+   "why": "High current with slow speed means the starter is overloaded by its own drag or by the engine. Loose connections and poor brush contact add resistance and lower the current."
+  },
+  {
+   "id": "t6-023",
+   "area": "B",
+   "q": "An engine cranks slowly. During cranking, 11.9 volts is measured from the starter battery terminal to the starter case, and the starter draws 300 amps. The specification is 700 to 900 amps. What is the MOST likely cause?",
+   "choices": [
+    "High resistance inside the starter",
+    "High resistance in the battery cables",
+    "A short in the starter field windings",
+    "An engine with a seized accessory"
+   ],
+   "answer": 0,
+   "why": "Good voltage at the starter with low current means the resistance is in the starter, such as worn brushes or burned contacts. A tight engine or a shorted winding would raise current."
+  },
+  {
+   "id": "t6-024",
+   "area": "B",
+   "q": "A truck with a separate magnetic switch will not crank. With the key in the start position, the switch clicks and its coil has 12.3 volts across it. The large input stud has 12.4 volts, and the large output stud has 0.2 volt. What should be replaced?",
+   "choices": [
+    "The ignition switch",
+    "The starter motor",
+    "The neutral switch",
+    "The magnetic switch"
+   ],
+   "answer": 3,
+   "why": "The coil is energized and clicks, but the main contacts do not pass voltage. The control circuit has already done its job."
+  },
+  {
+   "id": "t6-025",
+   "area": "B",
+   "q": "A truck with a 12-volt system and discharged batteries is being jump-started. Technician A says the last cable connection should be made at the negative post of the discharged battery. Technician B says connecting two booster batteries in series will speed up cranking without risk. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The last connection goes to a solid ground away from the batteries because a spark can ignite battery gas. Series batteries supply 24 volts and can destroy electronics."
+  },
+  {
+   "id": "t6-026",
+   "area": "B",
+   "q": "A truck with an automated manual transmission has no crank and no click. The batteries are fully charged. Technician A says the starter may be inhibited because the transmission is not reporting neutral. Technician B says over-crank protection may have opened because the starter is too hot. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Both are inhibit functions that stop the starter control circuit from operating. Check the neutral status with a scan tool, and allow a hot starter to cool before testing."
+  },
+  {
+   "id": "t6-027",
+   "area": "B",
+   "q": "The sleeper loads on a truck shut off after several hours of parking. The low voltage disconnect (LVD) is set to open at 12.1 volts. Technician A says the LVD has failed and should be replaced. Technician B says battery condition and sleeper current draw should be checked because the LVD may be working as designed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The LVD turns off loads to save enough power to start the engine. Weak batteries or a heavy load make it open sooner."
+  },
+  {
+   "id": "t6-028",
+   "area": "B",
+   "q": "A starter sometimes spins freely without turning the engine. After the engine is turned slightly by hand, it cranks normally. The starter drive has been replaced. What should be inspected next?",
+   "choices": [
+    "The starter solenoid contacts",
+    "The ignition switch contacts",
+    "The flywheel ring gear teeth",
+    "The battery cable connections"
+   ],
+   "answer": 2,
+   "why": "Engines tend to stop in the same few positions, so ring gear damage is often in those spots. A fault that changes with engine position is mechanical, not electrical."
+  },
+  {
+   "id": "t6-029",
+   "area": "B",
+   "q": "Batteries lose their charge in storage. A voltmeter reads 0.6 volt between the negative post and the top of the damp, dirty battery case. What should be done first?",
+   "choices": [
+    "Replace the battery at once",
+    "Clean and dry the battery case",
+    "Tighten the battery hold-down",
+    "Add electrolyte to every cell"
+   ],
+   "answer": 1,
+   "why": "Voltage on the case shows that current is leaking through dirt and acid. Clean it with baking soda and water, keeping the solution out of the cells, then retest."
+  },
+  {
+   "id": "t6-030",
+   "area": "B",
+   "q": "A discharged flooded battery has been left outdoors at -10 degrees F, and the electrolyte is frozen. What should the technician do?",
+   "choices": [
+    "Warm it to room temperature, then inspect it",
+    "Charge it at a high rate to melt the ice",
+    "Jump-start the truck, then drive it to warm",
+    "Load test it at half of the CCA rating"
+   ],
+   "answer": 0,
+   "why": "Charging, jump-starting or loading a frozen battery can make it explode. After it thaws, check the case for cracks before charging it."
+  },
+  {
+   "id": "t6-031",
+   "area": "C",
+   "q": "With an 80-amp load on the system, voltage is 14.4 volts at the alternator output stud and 13.1 volts at the batteries. Technician A says there is too much resistance between the alternator and the batteries. Technician B says the voltage regulator is set too low. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "The 1.3-volt loss is in the charging cable, connections or ground. The regulator setting is normal because the alternator is making 14.4 volts."
+  },
+  {
+   "id": "t6-032",
+   "area": "C",
+   "q": "A truck has undercharged batteries. With the engine at 1,500 rpm and the loads on, the batteries show 1.3 volts AC. The maker allows 0.5 volt AC. What is the MOST likely cause?",
+   "choices": [
+    "A loose alternator drive belt",
+    "An open alternator field circuit",
+    "A voltage regulator that is set low",
+    "A failed alternator rectifier diode"
+   ],
+   "answer": 3,
+   "why": "Diodes change the alternator output from AC to DC, so high AC ripple points to a diode (or stator) fault. A loose belt or low setting reduces output without adding ripple."
+  },
+  {
+   "id": "t6-033",
+   "area": "C",
+   "q": "A system with remote voltage sensing charges the batteries at 15.9 volts. The sense wire reads 14.2 volts at the alternator sense terminal. The specification is 14.2 volts. What should be repaired?",
+   "choices": [
+    "High resistance in the output cable",
+    "An alternator with a shorted diode",
+    "High resistance in the sense wire",
+    "A voltage regulator that is set high"
+   ],
+   "answer": 2,
+   "why": "The regulator holds its sense terminal at 14.2 volts, but the sense wire loses 1.7 volts. The regulator therefore overcharges the batteries while working correctly."
+  },
+  {
+   "id": "t6-034",
+   "area": "C",
+   "q": "The maximum output of an alternator is being tested. Technician A says the batteries must be completely discharged before the test. Technician B says a carbon pile can load the system at the specified engine speed while output current is compared with the rating. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The carbon pile makes the alternator go to full output, and speed must be correct for a valid comparison. Discharged batteries are not needed and can overload the alternator."
+  },
+  {
+   "id": "t6-035",
+   "area": "C",
+   "q": "The charging system works with light loads. With all loads on, the alternator belt squeals and output falls. The pulleys are aligned, and a new belt behaves the same way. What is the MOST likely cause?",
+   "choices": [
+    "An open alternator field winding",
+    "A weak automatic belt tensioner",
+    "A shorted alternator positive diode",
+    "A remote sense wire that is open"
+   ],
+   "answer": 1,
+   "why": "The belt slips when the alternator needs the most torque. Since a new belt did not help, the tensioner is not holding enough force."
+  },
+  {
+   "id": "t6-036",
+   "area": "C",
+   "q": "An alternator that uses the dash charge lamp circuit for excitation is not charging. The charge lamp does not come on with the key on and the engine off. Technician A says there may be an open in the charge lamp circuit. Technician B says the same open circuit may keep the alternator from starting to charge. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The lamp should light as a bulb check with the key on. In this design, the small current through the lamp circuit also excites the field, so one open causes both symptoms."
+  },
+  {
+   "id": "t6-037",
+   "area": "C",
+   "q": "Charging system service is being discussed. Technician A says a quick way to test an alternator is to disconnect the battery cables while the engine is running. Technician B says reversed battery polarity is harmless if the engine is not started. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Opening the battery circuit at speed can cause a load dump voltage spike that damages electronics. Reversed polarity can destroy the alternator diodes immediately."
+  },
+  {
+   "id": "t6-038",
+   "area": "C",
+   "q": "With the engine off and the batteries at 12.6 volts, the alternator output stud reads 0 volts. What does this indicate?",
+   "choices": [
+    "An open in the alternator output circuit",
+    "A normal reading with the engine off",
+    "A shorted stator inside the alternator",
+    "An open field winding in the alternator"
+   ],
+   "answer": 0,
+   "why": "The output stud is connected to the batteries at all times on a typical system, so it should read battery voltage. Look for an open fusible link, fuse or cable."
+  },
+  {
+   "id": "t6-039",
+   "area": "C",
+   "q": "An alternator with an overrunning decoupler pulley has belt flutter and a rattle at shutdown. The alternator shaft turns with the pulley in both directions when checked by hand. What should be done?",
+   "choices": [
+    "Replace the voltage regulator",
+    "Tighten the drive belt further",
+    "Shim the alternator bracket",
+    "Replace the decoupler pulley"
+   ],
+   "answer": 3,
+   "why": "A decoupler should drive in one direction and overrun in the other. One that is locked both ways passes engine pulses into the belt."
+  },
+  {
+   "id": "t6-040",
+   "area": "D",
+   "q": "The stop lamps on a trailer do not work, but all other trailer lamps are normal. With the brake pedal applied, the red-wire (stop lamp) terminal at the tractor 7-way socket has 12.5 volts and lights a test lamp brightly. What should be checked next?",
+   "choices": [
+    "The white circuit in the trailer cord",
+    "The tractor stop lamp switch and its fuse",
+    "The red circuit in the cord and trailer",
+    "The blue circuit in the trailer cord"
+   ],
+   "answer": 2,
+   "why": "The tractor is sending good stop lamp power, so the open is after its socket. A bad white ground wire would affect all of the trailer lamps."
+  },
+  {
+   "id": "t6-041",
+   "area": "D",
+   "q": "Incandescent turn signal lamps have been replaced with LED lamps. The turn signals now flash at twice the normal speed. Technician A says the lower current of the LEDs may be seen as a burned-out lamp. Technician B says LED lamps work the same way with either polarity, so wiring polarity never matters. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Many flashers and modules flash fast when current falls below a set level. LEDs are diodes, and many lamps will not light if they are wired backward."
+  },
+  {
+   "id": "t6-042",
+   "area": "D",
+   "q": "Both headlamps are dim on high and low beam. Voltage is 14.1 volts at the batteries and 10.9 volts across each headlamp. Technician A says headlamps that are aimed too low are the cause. Technician B says higher-wattage bulbs are the correct repair. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "The circuit loses 3.2 volts between the batteries and the lamps. Find the high resistance; larger bulbs would draw more current and increase the voltage loss."
+  },
+  {
+   "id": "t6-043",
+   "area": "D",
+   "q": "The stop lamps stay on when the brake pedal is released on a truck that uses an air-operated stop lamp switch. Technician A says the stop lamp switch contacts may be stuck closed. Technician B says air pressure may be trapped in the service brake circuit. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Either fault keeps the circuit closed. A pressure gauge in the service circuit separates a bad switch from a valve that does not exhaust fully."
+  },
+  {
+   "id": "t6-044",
+   "area": "D",
+   "q": "Headlamps are going to be aimed using a wall screen. All of the following are correct preparation EXCEPT:",
+   "choices": [
+    "park the truck on a level surface",
+    "hold the engine at governed speed",
+    "set all tire pressures to specification",
+    "check for normal suspension ride height"
+   ],
+   "answer": 1,
+   "why": "Engine speed does not affect headlamp aim. Floor slope, tire pressure and ride height all change the angle of the beam."
+  },
+  {
+   "id": "t6-045",
+   "area": "D",
+   "q": "When the low beams are turned on, the right headlamp is normal. The left low beam is dim, and the left high beam filament glows faintly. The bulbs are correct. What is the MOST likely cause?",
+   "choices": [
+    "An open ground at the left headlamp",
+    "An open feed to the left low beam",
+    "A poor ground at the right headlamp",
+    "A dimmer switch with open contacts"
+   ],
+   "answer": 0,
+   "why": "With its ground open, left low beam current finds another path through the high beam filament and other circuits. Two dim filaments in the same lamp are typical of this backfeed."
+  },
+  {
+   "id": "t6-046",
+   "area": "D",
+   "q": "None of the instrument panel lamps work, but all of the gauges do. With the parking lamps on, the panel dimmer control has 12.4 volts at its input and 0 volts at its output in every position. What should be replaced?",
+   "choices": [
+    "The instrument cluster fuse",
+    "The parking lamp switch",
+    "The panel lamp sockets",
+    "The panel dimmer control"
+   ],
+   "answer": 3,
+   "why": "Power reaches the dimmer but never leaves it, so the dimmer is open. The switch and fuse are already supplying the input."
+  },
+  {
+   "id": "t6-047",
+   "area": "E",
+   "q": "A coolant temperature gauge always reads cold. Service information says the gauge should move to full hot when the sender wire is grounded, and it does. What is the MOST likely cause?",
+   "choices": [
+    "An open gauge feed circuit",
+    "A shorted sender wire",
+    "An open temperature sender",
+    "A sticking gauge needle"
+   ],
+   "answer": 2,
+   "why": "Grounding the wire proves that the gauge, its feed and the sender wire are good. The sender (or its ground) is open."
+  },
+  {
+   "id": "t6-048",
+   "area": "E",
+   "q": "After larger drive tires are installed, the electronic speedometer reads 8 percent low at every speed. Technician A says the vehicle speed sensor has failed and must be replaced. Technician B says the tire revolutions-per-mile setting should be reprogrammed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Larger tires turn fewer times per mile, so the module calculates a speed that is too low. An error of the same percentage at all speeds is a calibration problem."
+  },
+  {
+   "id": "t6-049",
+   "area": "E",
+   "q": "The oil pressure gauge in an electronic instrument cluster reads zero. A scan tool shows 45 psi from the sensor, and a mechanical gauge also shows 45 psi. All other gauges work. During the cluster self-test, this one needle does not move. What should be repaired?",
+   "choices": [
+    "The oil pressure sensor",
+    "The instrument cluster",
+    "The engine oil pump",
+    "The J1939 data wires"
+   ],
+   "answer": 1,
+   "why": "The sensor value is correct on the data bus and other gauges receive data. A needle that does not move in the self-test is a fault in the cluster."
+  },
+  {
+   "id": "t6-050",
+   "area": "E",
+   "q": "An electric horn sounds continuously. It stops when the horn relay is removed. The horn button grounds the relay coil. Technician A says the wire between the relay coil and the horn button may be shorted to ground. Technician B says an open clock spring would cause this. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A ground on the control wire keeps the relay energized just as the button does. An open clock spring would prevent the horn from working."
+  },
+  {
+   "id": "t6-051",
+   "area": "E",
+   "q": "The airbag clock spring on a truck is being replaced. Technician A says the airbag module should be checked for continuity with an ohmmeter. Technician B says the new clock spring can be installed in any position because it centers itself on the first turn. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "An ohmmeter can supply enough current to deploy an airbag. A clock spring that is not centered will tighten and break when the wheel is turned to full lock."
+  },
+  {
+   "id": "t6-052",
+   "area": "E",
+   "q": "The windshield wipers work at both low and high speed. When they are turned off, they stop wherever they are on the glass. What is the MOST likely cause?",
+   "choices": [
+    "A faulty park switch in the wiper motor",
+    "A worn low-speed brush in the motor",
+    "A binding wiper linkage pivot bushing",
+    "A loose ground at the wiper motor"
+   ],
+   "answer": 0,
+   "why": "The park switch keeps the motor powered until the arms reach the park position. Normal operation at both speeds shows the brushes, linkage and ground are working."
+  },
+  {
+   "id": "t6-053",
+   "area": "E",
+   "q": "A heated mirror does not defrost, but the mirror on the other side does. With the switch on, the connector at the cold mirror shows 12.4 volts between its two heater terminals while still plugged in. What should be replaced?",
+   "choices": [
+    "The mirror heater switch",
+    "The mirror heater relay",
+    "The mirror circuit fuse",
+    "The mirror heater element"
+   ],
+   "answer": 3,
+   "why": "Full voltage across the connected heater means that its power and ground are good. If it stays cold, its element is open."
+  },
+  {
+   "id": "t6-054",
+   "area": "E",
+   "q": "An A/C compressor clutch does not engage, and there is no voltage at the clutch coil with the A/C turned on. Technician A says an open low-pressure cutout switch may be the cause. Technician B says a failed A/C clutch relay may be the cause. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Either one can interrupt power to the coil. Check refrigerant pressure before condemning the switch, because it may be open due to a low charge."
+  },
+  {
+   "id": "t6-055",
+   "area": "E",
+   "q": "A heater blower with a resistor block works only on high speed. What is the MOST likely cause?",
+   "choices": [
+    "An open blower motor ground",
+    "A worn blower motor bearing",
+    "An open resistor block",
+    "A blown blower circuit fuse"
+   ],
+   "answer": 2,
+   "why": "High speed normally bypasses the resistors, so it still works when they are open. A bad ground, fuse or motor would affect every speed."
+  },
+  {
+   "id": "t6-056",
+   "area": "E",
+   "q": "A power window goes up but not down. With the switch held in the down position, there is no voltage across the motor terminals. The motor runs in both directions when powered directly. What is the MOST likely cause?",
+   "choices": [
+    "A faulty power window motor",
+    "A faulty power window switch",
+    "A bent window guide channel",
+    "A blown power window fuse"
+   ],
+   "answer": 1,
+   "why": "The motor is good in both directions, and the up function proves that the fuse is good. The switch is not completing the down circuit."
+  },
+  {
+   "id": "t6-057",
+   "area": "E",
+   "q": "A sleeper inverter shuts off on low voltage whenever the microwave is used. Battery voltage under load is 12.5 volts, but the inverter DC input terminals fall to 10.3 volts. What is the MOST likely cause?",
+   "choices": [
+    "High resistance in the inverter DC cables",
+    "Weak batteries that need to be replaced",
+    "A short in the microwave power cord",
+    "An open in the shore power connection"
+   ],
+   "answer": 0,
+   "why": "The 2.2-volt loss is between the batteries and the inverter, so look for undersized cables or poor connections. The batteries are holding up well under the load."
+  },
+  {
+   "id": "t6-058",
+   "area": "E",
+   "q": "Cruise control will not set on a truck with an electronic engine. There are no active codes, and the engine runs normally. Technician A says the engine control module should be replaced. Technician B says the brake, clutch and cruise switch states should be checked with a scan tool. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The module will not allow cruise if it sees an applied brake or clutch. Checking switch states on a scan tool quickly finds the input that is wrong."
+  },
+  {
+   "id": "t6-059",
+   "area": "E",
+   "q": "The engine cooling fan runs all of the time. A scan tool shows coolant, oil and intake temperatures are normal, no fan fault codes, and the reason for the fan request as \"A/C pressure,\" even with the A/C off. What should be checked first?",
+   "choices": [
+    "The engine coolant temperature sensor",
+    "The engine thermostat opening point",
+    "The fan clutch friction lining for wear",
+    "The A/C pressure sensor or switch circuit"
+   ],
+   "answer": 3,
+   "why": "The module is commanding the fan because of the A/C pressure input. Test that input before replacing fan parts that are only obeying the command."
+  },
+  {
+   "id": "t6-060",
+   "area": "E",
+   "q": "After a front bumper was replaced, the collision mitigation system shows a fault code for radar misalignment. The radar sensor and its bracket are not damaged. What should be done?",
+   "choices": [
+    "Turn off the collision system in the module",
+    "Replace the radar sensor and clear the code",
+    "Align the radar by the maker's procedure",
+    "Calibrate the steering angle sensor alone"
+   ],
+   "answer": 2,
+   "why": "Radar must point accurately along the direction of travel, and bumper work can move it. Alignment, followed by a check that the code clears, is the correct repair."
+  }
+ ]
+}

@@ -1,0 +1,1210 @@
+{
+ "id": "t8",
+ "guide": [
+  {
+   "area": "A",
+   "summary": "This area covers the engine, fuel, air, exhaust, aftertreatment, cooling and lubrication checks made at a PM. The goal is to catch small faults and decide on the right action, not only to change fluids. Compare readings with the maker's limits and with earlier records.",
+   "topics": [
+    {
+     "title": "Lubrication and engine checks",
+     "points": [
+      "Record idle rpm, hot oil pressure and any active or inactive codes.",
+      "High oil level with thin oil and a fuel smell means fuel dilution.",
+      "Milky oil means coolant or water.",
+      "Take oil samples from warm, circulating oil with clean equipment.",
+      "Replace a viscous vibration damper that is dented or leaking."
+     ]
+    },
+    {
+     "title": "Cooling system",
+     "points": [
+      "Test freeze point with a refractometer, and test SCA with strips or a kit.",
+      "Do not mix coolant types; identify the coolant before adding any.",
+      "Test the cap and the system at the pressure marked on the cap.",
+      "Steady coolant loss from the water pump weep hole means the pump needs replacement.",
+      "Open a pressure cap only when the system is cool."
+     ]
+    },
+    {
+     "title": "Air, fuel and drives",
+     "points": [
+      "Replace the air filter by restriction reading, not by how dirty it looks.",
+      "Test a charge air cooler at low regulated pressure, often about 30 psi.",
+      "Prime fuel systems with the priming pump, and do not pour unfiltered fuel into a final filter.",
+      "Replace glazed or cracked belts and check the tensioner and alignment.",
+      "Drain water separators at every PM or when the lamp comes on."
+     ]
+    },
+    {
+     "title": "Exhaust and aftertreatment",
+     "points": [
+      "Soot in the DPF outlet means a damaged filter.",
+      "White crystals on a DEF fitting mean a leak.",
+      "DEF should test at 32.5 percent urea.",
+      "An exhaust leak forward of or below the cab or sleeper fails 49 CFR Part 396, Appendix A."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Oil level rises between services",
+     "cause": "Fuel or coolant in the oil; take a sample"
+    },
+    {
+     "symptom": "High intake restriction",
+     "cause": "Loaded filter or collapsed duct; check the gauge at full load"
+    },
+    {
+     "symptom": "Soot in the tailpipe outlet",
+     "cause": "Cracked DPF"
+    },
+    {
+     "symptom": "Low boost, black smoke",
+     "cause": "Charge air cooler or hose leak; pressure test it"
+    },
+    {
+     "symptom": "Fan hits the shroud",
+     "cause": "Broken engine mount or loose shroud"
+    },
+    {
+     "symptom": "Coolant trail at the pump",
+     "cause": "Seal leaking at the weep hole"
+    }
+   ],
+   "traps": [
+    "Cleaning a filter by tapping or blowing it out: this can damage the media.",
+    "Testing freeze point only: SCA is a separate test.",
+    "Plugging a weep hole to stop a leak: it hides a failing pump."
+   ]
+  },
+  {
+   "area": "B",
+   "summary": "This area covers cab controls, instruments, safety equipment, glass, mirrors, wipers, seats, HVAC and paperwork. Many questions are yes-or-no checks based on federal rules, so know which items fail. Review driver reports first because they show you where to look.",
+   "topics": [
+    {
+     "title": "Glass, wipers and mirrors",
+     "points": [
+      "49 CFR 393.60 allows a crack only if no other crack crosses it.",
+      "A damaged spot must fit under a 3/4-inch disc and be at least 3 inches from another.",
+      "Glass in the windshield and beside the driver must pass at least 70 percent of light.",
+      "Any inoperative wiper fails Appendix A."
+     ]
+    },
+    {
+     "title": "Safety equipment",
+     "points": [
+      "Extinguisher for non-hazmat trucks (49 CFR 393.95): one 5 B:C or two 4 B:C, charged and secured.",
+      "Placarded hazmat loads need a 10 B:C extinguisher.",
+      "Warning devices: three reflective triangles, or at least six fusees where flame devices are permitted.",
+      "Replace cut, frayed or crash-loaded seat belts."
+     ]
+    },
+    {
+     "title": "Warning lamps and records",
+     "points": [
+      "ABS and SRS lamps must come on for the bulb check, then go out.",
+      "A lamp that never lights is a defect, just like one that stays on.",
+      "A defect on a driver report must be certified as repaired or not needing repair before the truck is used (49 CFR 396.11).",
+      "Periodic inspection is required at least every 12 months (49 CFR 396.17)."
+     ]
+    },
+    {
+     "title": "Cab and HVAC",
+     "points": [
+      "Check cab mounts, latches, air springs and the leveling valve.",
+      "Check the tilt cab safety lock before working under the cab.",
+      "Inspect the condenser for blocked fins, and make sure service port caps are fitted.",
+      "Replace cabin filters when airflow is low."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "ABS lamp never comes on",
+     "cause": "Failed lamp, wiring or module feed; it fails inspection"
+    },
+    {
+     "symptom": "Weak defroster airflow",
+     "cause": "Plugged cabin filter or duct fault"
+    },
+    {
+     "symptom": "Cab leans or rides harshly",
+     "cause": "Cab air spring leak or leveling valve"
+    },
+    {
+     "symptom": "Wipers streak or chatter",
+     "cause": "Worn blades or bent arms"
+    },
+    {
+     "symptom": "Seat will not hold height",
+     "cause": "Seat air spring, valve or supply leak"
+    }
+   ],
+   "traps": [
+    "Passing a warning lamp because it is off: it must light at key-on first.",
+    "Failing every windshield crack: one crack that no other crack crosses is allowed by 49 CFR 393.60.",
+    "Sewing or patching a seat belt: replace the assembly."
+   ]
+  },
+  {
+   "area": "C",
+   "summary": "This area covers batteries, starter, alternator, lamps, trailer cord, cameras and power distribution. At a PM, look for conditions that will cause a breakdown soon: corrosion, loose clamps, chafed cables and low output. High-voltage trucks need special training and lockout before work.",
+   "topics": [
+    {
+     "title": "Batteries and cables",
+     "points": [
+      "Open circuit voltage of 12.6 V is full and 12.0 V is about 25 percent.",
+      "Remove the negative cable first and connect it last.",
+      "Check the battery box, hold-downs, covers and cable routing.",
+      "Charge the batteries before load testing, and test each one separately."
+     ]
+    },
+    {
+     "title": "Starting and charging",
+     "points": [
+      "Listen for starter drag, grinding and slow release.",
+      "Compare alternator output with its rating at the specified speed.",
+      "Check AC ripple to find failed diodes.",
+      "Check the belt drive before replacing the alternator."
+     ]
+    },
+    {
+     "title": "Lighting and trailer cord",
+     "points": [
+      "All lamps and reflectors required by Part 393 must work to pass Appendix A.",
+      "Clean or replace corroded 7-way plugs.",
+      "The trailer ABS lamp must come on when power is applied and then go out.",
+      "Check headlamp aim with correct ride height and tire pressure."
+     ]
+    },
+    {
+     "title": "High voltage, cameras and radar",
+     "points": [
+      "Orange cables carry high voltage.",
+      "Air-test insulating gloves before each use.",
+      "Follow the maker's procedure to shut down and prove zero voltage.",
+      "Keep camera lenses clean and radar sensors unobstructed and secure."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Whine after the engine starts",
+     "cause": "Starter drive slow to release"
+    },
+    {
+     "symptom": "Low alternator output",
+     "cause": "Belt slip, wiring loss or failed alternator; check in that order"
+    },
+    {
+     "symptom": "Trailer lamps dim",
+     "cause": "Corroded cord terminals or poor ground"
+    },
+    {
+     "symptom": "False or missing collision warnings",
+     "cause": "Blocked, dirty or misaligned radar or camera"
+    },
+    {
+     "symptom": "Worn loom on a battery cable",
+     "cause": "Poor routing or a missing clamp; reroute and protect it"
+    }
+   ],
+   "traps": [
+    "Load testing a battery that is not charged.",
+    "Ignoring corrosion because the lamps still work: ABS power can fail first.",
+    "Treating tape as a repair for a rubbing battery cable."
+   ]
+  },
+  {
+   "area": "D",
+   "summary": "This is the largest area: brakes, drivetrain, steering, tires, suspension, frame and coupling devices. Know which document a limit comes from. 49 CFR Part 396, Appendix A decides whether a vehicle passes its periodic inspection; the CVSA criteria decide whether it must stop at the roadside.",
+   "topics": [
+    {
+     "title": "Air brakes",
+     "points": [
+      "Measure applied stroke with the engine off and 80 to 90 psi in the reservoirs.",
+      "Type 30 clamp chamber limit: 2 inches standard stroke, 2-1/2 inches long stroke.",
+      "If an automatic slack adjuster is out of limits, find the cause; do not only adjust it.",
+      "Drain the supply tank: the service tank gauges should hold if the check valves are good.",
+      "The dryer should purge each time the governor cuts out."
+     ]
+    },
+    {
+     "title": "Brake wear and hydraulics",
+     "points": [
+      "Appendix A, air drum: lining under 1/4 inch fails.",
+      "Appendix A, air disc: pad under 1/8 inch fails.",
+      "Cracks that open when the brakes are applied fail; short hairline heat checks do not.",
+      "A hydraulic pedal that sinks with no external leak points to the master cylinder.",
+      "Any visible brake fluid leak fails."
+     ]
+    },
+    {
+     "title": "Steering, tires and wheels",
+     "points": [
+      "Steer tires need 4/32 inch; other tires need 2/32 inch (49 CFR 393.75).",
+      "CVSA puts a power unit out of service for steer tires below 2/32 inch in two adjacent major grooves.",
+      "Non-rotational play over 1/4 inch at a steering joint fails Appendix A.",
+      "Cracked wheels, stretched bolt holes and loose or missing nuts fail.",
+      "Check steering wheel lash with the engine running if it has power steering."
+     ]
+    },
+    {
+     "title": "Suspension, frame and coupling",
+     "points": [
+      "Any broken or missing leaf fails Appendix A.",
+      "Fifth wheel limits: 1/2 inch between halves, 3/8 inch at the pivot pin and 3/8 inch at the slider.",
+      "No welded repairs to pintle hooks, and no more than 20 percent wear.",
+      "Do not drill rail flanges unless the maker specifies it (49 CFR 393.201).",
+      "Torque spring U-bolts to the maker's specification."
+     ]
+    },
+    {
+     "title": "Drivetrain",
+     "points": [
+      "Grease U-joints until fresh grease shows at all four caps.",
+      "A plugged axle or transmission breather causes repeated seal leaks.",
+      "No clutch pedal free play causes slip; too much causes gear clash.",
+      "Check magnetic plugs: fine paste is normal, but chips are not.",
+      "Fill axles to the bottom edge of the fill hole, with the truck level."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Oil and water in the air tanks",
+     "cause": "Air dryer not purging or compressor passing oil"
+    },
+    {
+     "symptom": "Low air warning late or silent",
+     "cause": "Switch or wiring; it must work at 55 psi (Appendix A)"
+    },
+    {
+     "symptom": "Pinion seal leaks again",
+     "cause": "Plugged breather or worn yoke surface"
+    },
+    {
+     "symptom": "Clutch slips under load",
+     "cause": "No free play, worn disc or oil on the disc"
+    },
+    {
+     "symptom": "Rust streaks from stud holes",
+     "cause": "Loose wheel nuts"
+    },
+    {
+     "symptom": "Excess pushrod stroke",
+     "cause": "Worn camshaft bushings, bad adjuster or worn lining"
+    }
+   ],
+   "traps": [
+    "Mixing up standards: a tire can fail 49 CFR 393.75 without meeting the CVSA out-of-service limit.",
+    "Using the long-stroke limit on a standard chamber: check the chamber markings first.",
+    "Thinking only a broken main leaf fails: any broken leaf does."
+   ]
+  },
+  {
+   "area": "E",
+   "summary": "This area covers the final check of the truck in operation. Drive at normal operating temperature, use every gear and system, and note when each symptom happens. The question usually asks you to link the symptom to the right system.",
+   "topics": [
+    {
+     "title": "Controls and driveline",
+     "points": [
+      "Engine speed rising without road speed means clutch slip.",
+      "Gear clash when engaging first or reverse at a stop means clutch drag or a bad clutch brake.",
+      "Check automated shifts for harshness and codes.",
+      "Check cruise set, resume and cancel with the brake and clutch."
+     ]
+    },
+    {
+     "title": "Brakes and retarders",
+     "points": [
+      "Test the parking brake on the truck before leaving the yard.",
+      "Test service brakes at low speed first, and note any pull.",
+      "An engine brake may be blocked until the engine is warm.",
+      "Watch for ABS, traction and collision system lamps after the drive-off."
+     ]
+    },
+    {
+     "title": "Steering and engine",
+     "points": [
+      "The wheel should be centered on a straight, level road.",
+      "Check for wander, pull and steering play.",
+      "Check the road speed limiter against the customer setting, with a scan tool where possible.",
+      "Look and listen for exhaust leaks and heavy smoke under load."
+     ]
+    }
+   ],
+   "symptoms": [
+    {
+     "symptom": "Engine speed flares in high gear",
+     "cause": "Slipping clutch"
+    },
+    {
+     "symptom": "No engine brake when cold",
+     "cause": "Normal inhibit; retest when warm"
+    },
+    {
+     "symptom": "Wheel off center, no pull",
+     "cause": "Thrust angle or drag link length"
+    },
+    {
+     "symptom": "Pull while braking",
+     "cause": "Unequal brake force"
+    }
+   ],
+   "traps": [
+    "Condemning the engine brake before the engine is warm.",
+    "Centering the wheel on its splines: correct the alignment or drag link instead."
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "item": "Steer tire tread (49 CFR 393.75)",
+   "value": "4/32 in. minimum"
+  },
+  {
+   "item": "Other tires (49 CFR 393.75)",
+   "value": "2/32 in. minimum"
+  },
+  {
+   "item": "Type 30 clamp chamber stroke (396 Appendix A)",
+   "value": "2 in. standard; 2-1/2 in. long stroke"
+  },
+  {
+   "item": "Type 20 and 24 standard stroke (396 Appendix A)",
+   "value": "1-3/4 in."
+  },
+  {
+   "item": "Air drum brake lining (396 Appendix A)",
+   "value": "Fails below 1/4 in. at the shoe center"
+  },
+  {
+   "item": "Air disc brake pad (396 Appendix A)",
+   "value": "Fails below 1/8 in."
+  },
+  {
+   "item": "Low air warning (396 Appendix A)",
+   "value": "55 psi, or half of governor cut-out if that is less"
+  },
+  {
+   "item": "Tractor protection valve closes (49 CFR 393.43)",
+   "value": "Automatically between 20 and 45 psi"
+  },
+  {
+   "item": "Applied air loss, CDL brake check",
+   "value": "3 psi/min single vehicle; 4 psi/min two-vehicle combination"
+  },
+  {
+   "item": "Defective brakes, CVSA out of service",
+   "value": "20% or more of service brakes"
+  },
+  {
+   "item": "Steering lash, 20 in. wheel (49 CFR 393.209)",
+   "value": "5-1/4 in. power; 2-1/2 in. manual"
+  },
+  {
+   "item": "Fifth wheel halves, horizontal play (396 Appendix A)",
+   "value": "1/2 in. maximum"
+  },
+  {
+   "item": "Steering joint play (396 Appendix A)",
+   "value": "1/4 in. maximum, non-rotational"
+  },
+  {
+   "item": "Rear impact guard height, built 1/26/1998 or later (396 Appendix A)",
+   "value": "22 in. maximum above ground"
+  },
+  {
+   "item": "Extinguisher, no hazmat (49 CFR 393.95)",
+   "value": "One 5 B:C or two 4 B:C"
+  },
+  {
+   "item": "DEF concentration",
+   "value": "32.5% urea"
+  },
+  {
+   "item": "Periodic inspection interval (49 CFR 396.17)",
+   "value": "At least every 12 months"
+  }
+ ],
+ "cards": [
+  {
+   "area": "A",
+   "front": "Dented viscous damper: what action?",
+   "back": "Replace it."
+  },
+  {
+   "area": "A",
+   "front": "Correct DEF concentration?",
+   "back": "32.5 percent urea."
+  },
+  {
+   "area": "A",
+   "front": "Soot in the tailpipe after a DPF?",
+   "back": "The DPF is cracked or damaged."
+  },
+  {
+   "area": "A",
+   "front": "How do you fill a new final fuel filter?",
+   "back": "Install it dry and use the priming pump."
+  },
+  {
+   "area": "A",
+   "front": "Oil level rising and fuel smell?",
+   "back": "Fuel dilution. Find the source first."
+  },
+  {
+   "area": "B",
+   "front": "Extinguisher rating for a non-hazmat tractor?",
+   "back": "One 5 B:C or two 4 B:C (49 CFR 393.95)."
+  },
+  {
+   "area": "B",
+   "front": "When is a windshield crack not allowed?",
+   "back": "When another crack crosses it (49 CFR 393.60)."
+  },
+  {
+   "area": "B",
+   "front": "ABS lamp never lights at key-on?",
+   "back": "It fails 49 CFR Part 396, Appendix A."
+  },
+  {
+   "area": "B",
+   "front": "Who certifies repairs on a driver report?",
+   "back": "The motor carrier or its agent."
+  },
+  {
+   "area": "C",
+   "front": "Which battery cable comes off first?",
+   "back": "Negative. It goes back on last."
+  },
+  {
+   "area": "C",
+   "front": "What does orange cable mean?",
+   "back": "High voltage."
+  },
+  {
+   "area": "C",
+   "front": "12.0 V open circuit means what charge?",
+   "back": "About 25 percent."
+  },
+  {
+   "area": "C",
+   "front": "When are insulating gloves air-tested?",
+   "back": "Before each use."
+  },
+  {
+   "area": "D",
+   "front": "Stroke limit, standard Type 30 clamp chamber?",
+   "back": "2 inches."
+  },
+  {
+   "area": "D",
+   "front": "Stroke test reservoir pressure?",
+   "back": "80 to 90 psi, engine off."
+  },
+  {
+   "area": "D",
+   "front": "CVSA defective brake limit?",
+   "back": "20 percent or more of the service brakes."
+  },
+  {
+   "area": "D",
+   "front": "Minimum air drum lining, Appendix A?",
+   "back": "1/4 inch at the shoe center."
+  },
+  {
+   "area": "D",
+   "front": "Can you drill a rail flange?",
+   "back": "Not unless the maker specifies it (49 CFR 393.201)."
+  },
+  {
+   "area": "D",
+   "front": "Pinion seal keeps leaking. What to check?",
+   "back": "The axle breather."
+  },
+  {
+   "area": "D",
+   "front": "One broken spring leaf, main leaf good. Pass?",
+   "back": "No. Any broken leaf fails Appendix A."
+  },
+  {
+   "area": "D",
+   "front": "Minimum steer tire tread?",
+   "back": "4/32 inch (49 CFR 393.75)."
+  },
+  {
+   "area": "D",
+   "front": "Maximum play between fifth wheel halves?",
+   "back": "1/2 inch (Appendix A)."
+  },
+  {
+   "area": "E",
+   "front": "Rpm flares but road speed does not?",
+   "back": "Clutch slip."
+  },
+  {
+   "area": "E",
+   "front": "Engine brake dead on a cold engine?",
+   "back": "Often a normal inhibit. Retest when warm."
+  },
+  {
+   "area": "E",
+   "front": "Wheel off center, truck goes straight?",
+   "back": "Check rear axle alignment and the drag link."
+  }
+ ],
+ "questions": [
+  {
+   "id": "t8-001",
+   "area": "A",
+   "q": "A dent is found in the housing of a viscous vibration damper during a PM inspection. Technician A says the damper should be replaced. Technician B says the damper can stay in service because it is not leaking. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "A dent can stop the inner ring from moving freely in the fluid, and the damper then cannot control crankshaft vibration. Damage or leakage both call for replacement."
+  },
+  {
+   "id": "t8-002",
+   "area": "A",
+   "q": "At a PM, a diesel engine oil level is 1 inch above the full mark. The oil is thin and smells of fuel, and hot idle oil pressure is lower than at the last service. What should be done?",
+   "choices": [
+    "Drain the extra oil, then retest pressure",
+    "Find the fuel leak, then change the oil",
+    "Add thicker oil to raise the pressure",
+    "Replace the oil pressure sensor and retest"
+   ],
+   "answer": 1,
+   "why": "Fuel in the oil raises the level and lowers its viscosity. Changing the oil without fixing the source, such as an injector or fuel pump seal, only hides the problem for a short time."
+  },
+  {
+   "id": "t8-003",
+   "area": "A",
+   "q": "A conventional heavy-duty coolant that uses supplemental coolant additives (SCA) is tested. The freeze point is -34 degrees F, as specified, but the SCA level is below the minimum. What should be done?",
+   "choices": [
+    "Add SCA according to the test chart",
+    "Add concentrated antifreeze only",
+    "Add water until the SCA level is right",
+    "Flush it and install extended-life coolant"
+   ],
+   "answer": 0,
+   "why": "SCA protects wet liners from cavitation and is checked separately from freeze protection. Adding antifreeze would not restore the SCA charge correctly."
+  },
+  {
+   "id": "t8-004",
+   "area": "A",
+   "q": "A charge air cooler is being tested for leaks with the truck maker's test kit. Technician A says shop air at 100 psi should be applied to the cooler. Technician B says the cooler should be pressurized to the maker's test value, often about 30 psi, and the pressure drop timed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Charge air coolers are tested at low regulated pressure, and the loss over a set time is compared with the limit. Full shop air pressure can burst the cooler or blow off a plug."
+  },
+  {
+   "id": "t8-005",
+   "area": "A",
+   "q": "An air filter restriction gauge reads 28 inches of water at full load. The engine maker's limit is 25 inches. The intake piping is clear and the gauge is accurate. What should be done?",
+   "choices": [
+    "Tap the element to clean it",
+    "Remove the filter drain valve",
+    "Run until the next oil change",
+    "Replace the air filter element"
+   ],
+   "answer": 3,
+   "why": "Restriction above the limit means that the element is loaded and must be replaced. Tapping or blowing out an element can damage it and let dust into the engine."
+  },
+  {
+   "id": "t8-006",
+   "area": "A",
+   "q": "During inspection of a diesel exhaust fluid (DEF) system, a DEF sample has an oily film and there are white deposits at a hose fitting. Technician A says the DEF is contaminated, so the maker's drain and cleaning procedure is needed. Technician B says the white deposits show that DEF has been leaking at the fitting. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Oil or fuel in DEF can damage the pump, seals and catalyst. DEF leaves white crystals as its water evaporates, which marks a leak."
+  },
+  {
+   "id": "t8-007",
+   "area": "A",
+   "q": "During a PM, heavy black soot is found inside the outlet of a tailpipe on a truck with a diesel particulate filter (DPF). What does this MOST likely indicate?",
+   "choices": [
+    "A normal active regeneration",
+    "An overfilled DEF tank",
+    "A cracked or damaged DPF",
+    "A DPF that is fully plugged"
+   ],
+   "answer": 2,
+   "why": "A sound DPF traps nearly all soot, so its outlet stays clean. A plugged filter raises back pressure but does not let soot pass."
+  },
+  {
+   "id": "t8-008",
+   "area": "A",
+   "q": "Accessory drive belts are being inspected. Technician A says belt dressing is the correct repair for a belt with a glazed surface. Technician B says only the worn belt in a matched set of two V-belts needs to be replaced. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Glazing means the belt has slipped, so check the tensioner and replace the belt. Matched belts are replaced as a set, or the new one will carry most of the load."
+  },
+  {
+   "id": "t8-009",
+   "area": "A",
+   "q": "Under 49 CFR Part 396, Appendix A, which exhaust system condition makes a truck fail its periodic inspection?",
+   "choices": [
+    "Surface rust on the muffler shell",
+    "A leak directly below the sleeper",
+    "A heat-discolored outlet stack",
+    "A clamp of a different brand"
+   ],
+   "answer": 1,
+   "why": "Appendix A rejects an exhaust leak forward of or directly below the driver or sleeper compartment, because fumes can enter. Discoloration and surface rust are not listed defects."
+  },
+  {
+   "id": "t8-010",
+   "area": "A",
+   "q": "The secondary (final) fuel filter on a common rail diesel is being replaced. What is the correct way to fill and prime the system?",
+   "choices": [
+    "Install it dry and use the priming pump",
+    "Fill its center with fuel from the old filter",
+    "Fill its center with clean fuel from a can",
+    "Install it dry and crank with the starter"
+   ],
+   "answer": 0,
+   "why": "Fuel poured into a final filter can carry dirt straight to the injectors. The priming pump fills it with fuel that has passed through the filters, without overheating the starter."
+  },
+  {
+   "id": "t8-011",
+   "area": "B",
+   "q": "Under 49 CFR 393.60, which windshield condition is NOT acceptable in the driver's viewing area above the steering wheel?",
+   "choices": [
+    "One crack that meets no other crack",
+    "One damaged spot 1/2 inch across",
+    "Factory tint with 75% light passage",
+    "Two cracks that cross each other"
+   ],
+   "answer": 3,
+   "why": "A single crack is allowed only when no other crack intersects it. A damaged spot that a 3/4-inch disc can cover is allowed if it is not within 3 inches of another, and tint must pass at least 70 percent of light."
+  },
+  {
+   "id": "t8-012",
+   "area": "B",
+   "q": "Emergency equipment is being checked on a tractor that does not haul hazardous materials. The requirements are in 49 CFR 393.95. Technician A says one secured fire extinguisher rated 5 B:C is acceptable. Technician B says three bidirectional reflective triangles meet the warning device requirement. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "The rule accepts one 5 B:C extinguisher or two rated 4 B:C for non-hazardous loads. Three reflective triangles are one of the permitted warning device options."
+  },
+  {
+   "id": "t8-013",
+   "area": "B",
+   "q": "A driver's seat belt has a cut in the edge of its webbing. Technician A says the belt assembly should be replaced. Technician B says the cut can be sewn and the belt returned to service. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Cut webbing has lost strength and cannot be restored by sewing. Replace the assembly with the correct part for the seat."
+  },
+  {
+   "id": "t8-014",
+   "area": "B",
+   "q": "When the ignition of a 2020 air-braked tractor is turned on, the yellow tractor ABS lamp does not light at all. The other warning lamps work. Under 49 CFR Part 396, Appendix A, how should this be reported?",
+   "choices": [
+    "As a defect only if the wheels lock during a road test",
+    "As normal, because the lamp lights only for a fault",
+    "As a defect, because the lamp must light at power-up",
+    "As normal, because the ABS has passed its self-test"
+   ],
+   "answer": 2,
+   "why": "Appendix A rejects an ABS malfunction lamp that does not come on when power is first applied. Without the lamp check, the driver cannot be warned of a fault."
+  },
+  {
+   "id": "t8-015",
+   "area": "B",
+   "q": "A driver listed inoperative windshield wipers on a written driver vehicle inspection report. Under 49 CFR 396.11, what must happen before the truck is operated again?",
+   "choices": [
+    "The driver crosses out the defect and signs the report",
+    "The carrier certifies the repair, or that none is needed",
+    "The truck passes a new annual inspection at a garage",
+    "The carrier mails a copy of the report to the FMCSA"
+   ],
+   "answer": 1,
+   "why": "The motor carrier or its agent must certify on the report that the defect was repaired or that repair is unnecessary. A new annual inspection is not required."
+  },
+  {
+   "id": "t8-016",
+   "area": "C",
+   "q": "At a PM, a set of flooded 12-volt batteries has rested overnight and reads 12.0 volts open circuit. The connections are clean and tight. What should be done next?",
+   "choices": [
+    "Charge the batteries, then test each one",
+    "Replace the batteries, then road test",
+    "Load test the batteries while connected",
+    "Adjust the regulator to a higher setting"
+   ],
+   "answer": 0,
+   "why": "At 12.0 volts the batteries are only about 25 percent charged, so a load test now would be misleading. Charge them, separate them and test each one."
+  },
+  {
+   "id": "t8-017",
+   "area": "C",
+   "q": "A medium-duty electric truck is being prepared for a PM inspection. Technician A says orange cables mark high-voltage circuits, and the maker's shutdown procedure must be followed before work on them. Technician B says high-voltage rubber gloves need an inspection only once a year. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Orange is the standard color for high-voltage cables, and only trained people should de-energize the system. Gloves need an air test before each use as well as periodic laboratory testing."
+  },
+  {
+   "id": "t8-018",
+   "area": "C",
+   "q": "Corroded battery cables are going to be removed, cleaned and reinstalled. Technician A says the negative cable should be connected first during reinstallation. Technician B says the negative cable should be removed first. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Removing negative first and connecting it last means that a tool touching the frame while on the positive post cannot cause a short circuit."
+  },
+  {
+   "id": "t8-019",
+   "area": "C",
+   "q": "During a PM, the starter is engaged and the engine starts normally, but a high-pitched whine continues for two seconds after the key is released. What is the MOST likely cause?",
+   "choices": [
+    "The batteries are only half charged",
+    "The starter ground cable has corrosion",
+    "The alternator belt is slightly loose",
+    "The starter drive is slow to disengage"
+   ],
+   "answer": 3,
+   "why": "The running engine is spinning a drive pinion that has not pulled back. Inspect the drive, solenoid and ring gear before damage spreads."
+  },
+  {
+   "id": "t8-020",
+   "area": "C",
+   "q": "An alternator rated at 160 amps is load tested at the specified speed. The highest output is 95 amps. The belt, tensioner, cables and connections are good, and full field current is confirmed. The maker requires at least 144 amps. What should be done?",
+   "choices": [
+    "Replace the batteries",
+    "Reprogram the regulator",
+    "Replace the alternator",
+    "Install a smaller pulley"
+   ],
+   "answer": 2,
+   "why": "Output is far below the minimum with a good drive, wiring and field current, so the alternator is at fault. A pulley change would not repair it."
+  },
+  {
+   "id": "t8-021",
+   "area": "C",
+   "q": "A trailer is being given a periodic inspection under 49 CFR Part 396, Appendix A. Technician A says a required clearance lamp that does not work fails the inspection. Technician B says a required rear reflector that is missing fails the inspection. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Appendix A says that all lighting devices and reflectors required by Part 393 must be operable. Both items are covered."
+  },
+  {
+   "id": "t8-022",
+   "area": "C",
+   "q": "A trailer 7-way cord plug is being inspected. Technician A says green corrosion on the terminals can be ignored if the lamps still light. Technician B says a loose, overheated terminal should be packed with silicone sealer. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Corrosion adds resistance that can disable the ABS or dim the lamps, so it must be cleaned or the plug replaced. A loose or overheated terminal needs replacement, not sealer."
+  },
+  {
+   "id": "t8-023",
+   "area": "C",
+   "q": "During a PM, a forward radar sensor is found undamaged and aligned, but an accessory light bar has been mounted directly in front of it. What should be done?",
+   "choices": [
+    "Realign the radar to point around the bar",
+    "Move the light bar out of the radar's view",
+    "Coat the light bar with nonmetallic paint",
+    "Disable the radar until the next PM service"
+   ],
+   "answer": 1,
+   "why": "Radar needs an unobstructed view, and a metal bar can block or reflect its signal. Aiming it away from the specified direction would cause false or missed warnings."
+  },
+  {
+   "id": "t8-024",
+   "area": "C",
+   "q": "A positive battery cable is rubbing on a frame crossmember. The outer loom is worn through, but the cable insulation is not damaged. What is the correct action?",
+   "choices": [
+    "Reroute, protect and clamp the cable",
+    "Wrap the cable with friction tape only",
+    "Record it for recheck at the next PM",
+    "Move the cable to the exhaust bracket"
+   ],
+   "answer": 0,
+   "why": "An unfused battery cable that rubs through to the frame can start a fire. It needs new protection and secure routing away from edges, heat and moving parts."
+  },
+  {
+   "id": "t8-025",
+   "area": "C",
+   "q": "A power distribution module on the frame has a cover with a broken latch. Moisture and light corrosion are found on several fuse terminals. All of the following are correct actions EXCEPT:",
+   "choices": [
+    "cleaning or replacing the corroded terminals",
+    "replacing the cover so that its seal seats",
+    "checking for voltage drop across the fuses",
+    "coating the fuses with wheel bearing grease"
+   ],
+   "answer": 3,
+   "why": "Wheel bearing grease is not made for electrical contacts and can trap dirt and insulate them. Use dielectric grease only where the maker calls for it."
+  },
+  {
+   "id": "t8-026",
+   "area": "D",
+   "q": "A drive axle brake has a standard-stroke Type 30 clamp chamber. With the engine off, 90 psi in the reservoirs and the brakes fully applied, pushrod stroke is 2-1/4 inches. Under 49 CFR Part 396, Appendix A, what does this mean?",
+   "choices": [
+    "It fails, because the limit is 1-3/4 inches",
+    "It passes, because the limit is 2-1/4 inches",
+    "It fails, because the limit is 2 inches",
+    "It passes, because the limit is 2-1/2 inches"
+   ],
+   "answer": 2,
+   "why": "The limit for a standard Type 30 clamp chamber is 2 inches. The 2-1/2 inch limit applies to the long-stroke Type 30 chamber."
+  },
+  {
+   "id": "t8-027",
+   "area": "D",
+   "q": "A tractor-trailer air system is given the applied leakage test used in the commercial driver's license (CDL) air brake check. The engine is off, the parking brakes are released and the service brakes are held on. Technician A says a loss of 8 psi in one minute is acceptable for this combination. Technician B says a loss of more than 4 psi in one minute is too much for this combination. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "After the initial drop, the CDL applied-leakage limit is 4 psi in one minute for a two-vehicle combination and 3 psi for a single vehicle."
+  },
+  {
+   "id": "t8-028",
+   "area": "D",
+   "q": "Under 49 CFR Part 396, Appendix A, an air system with a 125 psi governor cut-out is inspected. As pressure is slowly drained, the only low-air warning comes on at 50 psi. Technician A says the warning passes because it works before the pressure is gone. Technician B says the warning fails because it must work at 55 psi and below. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "The standard is 55 psi or half of governor cut-out, whichever is less. Half of 125 is 62.5 psi, so 55 psi applies, and this warning was not on between 55 and 50 psi."
+  },
+  {
+   "id": "t8-029",
+   "area": "D",
+   "q": "Under 49 CFR Part 396, Appendix A, which brake lining or pad measurement fails the inspection?",
+   "choices": [
+    "5/16 inch on a steer axle air drum brake",
+    "3/16 inch on a drive axle air drum brake",
+    "3/16 inch on a drive axle air disc brake",
+    "3/16 inch on a steer axle air disc brake"
+   ],
+   "answer": 1,
+   "why": "Air drum brake lining fails when it is less than 1/4 inch at the shoe center. Air disc brake pads fail below 1/8 inch, so 3/16 inch is acceptable there."
+  },
+  {
+   "id": "t8-030",
+   "area": "D",
+   "q": "A brake with an automatic slack adjuster is found beyond its stroke limit during an inspection under 49 CFR Part 396, Appendix A. Technician A says the adjuster can be adjusted manually and the vehicle passed with no other checks. Technician B says a manual slack adjuster can be installed as a permanent replacement. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Appendix A requires the cause to be found and corrected, because the adjuster or foundation brake is not working correctly. Replacing an automatic adjuster with a manual one is itself a defect."
+  },
+  {
+   "id": "t8-031",
+   "area": "D",
+   "q": "A medium-duty truck with hydraulic brakes has a pedal that slowly sinks under steady foot pressure. The fluid level is correct, and there are no external leaks. What is the MOST likely cause?",
+   "choices": [
+    "Internal leakage in the master cylinder",
+    "Air trapped in the rear brake lines",
+    "A vacuum leak at the brake booster",
+    "Glazed linings on the front brakes"
+   ],
+   "answer": 0,
+   "why": "Fluid passing the piston seals inside the master cylinder lets the pedal sink without losing fluid. Air gives a spongy pedal, and a booster vacuum leak or glazing gives a hard pedal."
+  },
+  {
+   "id": "t8-032",
+   "area": "D",
+   "q": "During a PM, oily water is drained from the supply tank and the service reservoirs. When the governor reaches cut-out, no air is released from the air dryer. What should be done first?",
+   "choices": [
+    "Raise the governor cut-out setting",
+    "Add alcohol to the service reservoirs",
+    "Replace the tractor protection valve",
+    "Repair the air dryer purge function"
+   ],
+   "answer": 3,
+   "why": "A dryer that does not purge cannot eject the water and oil it has collected, so they pass into the tanks. Check the purge valve and governor signal, then service the cartridge."
+  },
+  {
+   "id": "t8-033",
+   "area": "D",
+   "q": "A dual air brake system is fully charged and the engine is off. When the supply (wet) tank is drained, the primary gauge falls to zero and the secondary gauge stays at 120 psi. What has failed?",
+   "choices": [
+    "The secondary reservoir one-way check valve",
+    "The air dryer regeneration check valve",
+    "The primary reservoir one-way check valve",
+    "The low air pressure warning switch"
+   ],
+   "answer": 2,
+   "why": "The check valve at each service reservoir should hold its air when the supply tank is empty. Only the primary reservoir lost pressure, so its check valve is leaking."
+  },
+  {
+   "id": "t8-034",
+   "area": "D",
+   "q": "Air brake hoses are being inspected under 49 CFR Part 396, Appendix A. Technician A says a hose with damage extending through the outer reinforcement ply fails. Technician B says two pieces of hose joined by a length of tubing and hose clamps pass if they do not leak. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Damage through the outer reinforcement ply is a listed defect. A splice made with tubing and clamps is also a listed defect, whether or not it leaks."
+  },
+  {
+   "id": "t8-035",
+   "area": "D",
+   "q": "A five-axle tractor-trailer has 10 service brakes, and none of the steer axle brakes are defective. Under the 20 percent rule in the CVSA North American Standard Out-of-Service Criteria, what is the smallest number of defective brakes that puts the combination out of service?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "why": "The limit is reached when defective brakes equal 20 percent or more of the service brakes on the combination. Twenty percent of 10 is 2."
+  },
+  {
+   "id": "t8-036",
+   "area": "D",
+   "q": "A drive axle pinion seal has been replaced twice in six months. Each time, oil began to seep again after a few long trips. The yoke surface is smooth and the lubricant level is correct. What should be checked next?",
+   "choices": [
+    "The axle housing breather",
+    "The axle ratio setting",
+    "The interaxle differential lock",
+    "The wheel bearing end play"
+   ],
+   "answer": 0,
+   "why": "A plugged breather lets pressure build as the axle warms up, which pushes oil past a good seal. Clean or replace it before installing another seal."
+  },
+  {
+   "id": "t8-037",
+   "area": "D",
+   "q": "Driveshaft U-joints are being greased at a PM. Technician A says grease should be pumped in until fresh grease comes out at all four bearing caps. Technician B says if one cap will not purge, the joint can be moved or the cap loosened to open the grease path. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Fresh grease at all four caps proves that each bearing was reached and that old grease and water were pushed out. If a cap still will not purge, the joint must be replaced."
+  },
+  {
+   "id": "t8-038",
+   "area": "D",
+   "q": "A truck with a manually adjusted clutch has no free play at the clutch pedal. The maker requires 1-1/2 inches. If it is left like this, what is the MOST likely result?",
+   "choices": [
+    "Gear clash caused by too little pedal travel",
+    "Hard pedal effort caused by a worn linkage",
+    "Clutch brake wear with the pedal released",
+    "Clutch slip and early release bearing wear"
+   ],
+   "answer": 3,
+   "why": "With no free play, the release bearing is always loaded and can keep the clutch from clamping fully. Gear clash is caused by the opposite condition, too much free play."
+  },
+  {
+   "id": "t8-039",
+   "area": "D",
+   "q": "A truck has power steering and a 20-inch steering wheel. With the engine running and the front wheels straight ahead, what is the maximum steering wheel lash allowed by 49 CFR 393.209?",
+   "choices": [
+    "2-1/2 inches",
+    "4-3/4 inches",
+    "5-1/4 inches",
+    "5-3/4 inches"
+   ],
+   "answer": 2,
+   "why": "The limit for a 20-inch wheel with power steering is 5-1/4 inches. For manual steering it is 2-1/2 inches; the other values are power steering limits for 18-inch and 22-inch wheels."
+  },
+  {
+   "id": "t8-040",
+   "area": "D",
+   "q": "Tires on a tractor are measured under 49 CFR 393.75. The lowest major groove on a steer tire is 3/32 inch, and the lowest on a drive tire is 3/32 inch. Technician A says the steer tire is below the minimum. Technician B says the drive tire is below the minimum. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 0,
+   "why": "Front wheel tires on a truck or tractor need at least 4/32 inch in a major groove. Tires in other positions need at least 2/32 inch, so the drive tire passes."
+  },
+  {
+   "id": "t8-041",
+   "area": "D",
+   "q": "Under 49 CFR Part 396, Appendix A, which steering linkage finding fails the inspection?",
+   "choices": [
+    "1/16 inch of up-and-down play at a tie rod end",
+    "3/8 inch of up-and-down play at a drag link end",
+    "A tie rod that rotates slightly in its end sockets",
+    "A drag link end that is coated with old grease"
+   ],
+   "answer": 1,
+   "why": "Non-rotational movement of more than 1/4 inch between a linkage part and its attachment point is a defect. Slight rotation of a tie rod in its ball sockets is normal."
+  },
+  {
+   "id": "t8-042",
+   "area": "D",
+   "q": "Trailer dual tires are being inspected under 49 CFR Part 396, Appendix A. Technician A says a tire with a leak that can be heard fails. Technician B says a dual tire that touches its mate fails. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 2,
+   "why": "Both are listed defects. Contact between duals causes heat and sidewall damage, and it can come from wrong tire size, low pressure or wrong wheel spacing."
+  },
+  {
+   "id": "t8-043",
+   "area": "D",
+   "q": "One leaf is broken in the middle of a trailer spring pack. The main leaf is good, and the axle has not moved. The trailer is inspected under 49 CFR Part 396, Appendix A. Technician A says the trailer passes because the main leaf is not broken. Technician B says the trailer fails because no leaf may be broken or missing. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 1,
+   "why": "Appendix A lists any broken or missing leaf in a leaf spring assembly as a defect. A broken main leaf is an additional item, not the only one."
+  },
+  {
+   "id": "t8-044",
+   "area": "D",
+   "q": "A fifth wheel is inspected under 49 CFR Part 396, Appendix A. Which finding fails the inspection?",
+   "choices": [
+    "5/8 inch of horizontal play between the upper and lower halves",
+    "1/4 inch of horizontal play between a pivot pin and its bracket",
+    "1/4 inch of movement between the slider bracket and its base",
+    "A crack in the approach ramp of the fifth wheel plate"
+   ],
+   "answer": 0,
+   "why": "The limit between the upper and lower halves is 1/2 inch. Pivot pin and slider movement may be up to 3/8 inch, and approach ramp cracks are an exception."
+  },
+  {
+   "id": "t8-045",
+   "area": "D",
+   "q": "A bracket is going to be bolted to a heat-treated steel truck frame. Under 49 CFR 393.201, where must holes NOT be drilled unless the manufacturer specifies it?",
+   "choices": [
+    "In the center of the rail web",
+    "In an existing crossmember gusset",
+    "In the new bracket mounting plate",
+    "In the top or bottom rail flange"
+   ],
+   "answer": 3,
+   "why": "The regulation bars drilling the top or bottom rail flanges unless the manufacturer specifies it, because bending stress is highest there. Follow the maker's guide for holes in the web as well."
+  },
+  {
+   "id": "t8-046",
+   "area": "D",
+   "q": "A semitrailer built in 2015 that requires a rear impact guard is inspected under 49 CFR Part 396, Appendix A. Which guard measurement fails?",
+   "choices": [
+    "Horizontal member 10 inches forward of the trailer rear",
+    "Horizontal member ending 3 inches from each trailer side",
+    "Horizontal member 24 inches above the ground",
+    "Horizontal member with a 4-inch vertical section height"
+   ],
+   "answer": 2,
+   "why": "For trailers built on or after January 26, 1998, the horizontal member may be no more than 22 inches above the ground. The other values are within the limits of 12 inches forward, 4 inches from each side and 4 inches minimum height."
+  },
+  {
+   "id": "t8-047",
+   "area": "D",
+   "q": "A pintle hook is inspected under 49 CFR Part 396, Appendix A. Technician A says a pintle hook with a welded repair passes if the weld is not cracked. Technician B says a hook horn that is worn by 25 percent passes. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Any welded repair to the pintle hook is a defect. Wear that reduces any part of the horn section by more than 20 percent is also a defect."
+  },
+  {
+   "id": "t8-048",
+   "area": "E",
+   "q": "During a road test, the engine compression brake does not operate. The truck was just started, the coolant is at 100 degrees F, and there are no fault codes. Technician A says the engine brake solenoids should be replaced. Technician B says the road speed limiter should be set to a lower speed. Who is right?",
+   "choices": [
+    "Technician A only",
+    "Technician B only",
+    "Both A and B",
+    "Neither A nor B"
+   ],
+   "answer": 3,
+   "why": "Many engines block the engine brake until the oil or coolant is warm. Repeat the test at normal operating temperature before doing any repair."
+  },
+  {
+   "id": "t8-049",
+   "area": "E",
+   "q": "During a road test of a truck with a manual transmission, the driver applies full throttle in high gear on a grade. Engine speed rises quickly, but road speed does not. What is the MOST likely cause?",
+   "choices": [
+    "A dragging clutch",
+    "A slipping clutch",
+    "A worn clutch brake",
+    "A worn shift fork"
+   ],
+   "answer": 1,
+   "why": "Engine speed that climbs without a matching rise in road speed means the clutch is not holding. A dragging clutch or worn clutch brake causes trouble when shifting or engaging gears."
+  },
+  {
+   "id": "t8-050",
+   "area": "E",
+   "q": "During a road test on a level road, a truck travels straight without pulling, but the steering wheel sits 20 degrees to the left. What should be done?",
+   "choices": [
+    "Check alignment, then center the wheel",
+    "Adjust the steering gear sector shaft",
+    "Remove the steering wheel and re-spline it",
+    "Replace the power steering pump and belt"
+   ],
+   "answer": 0,
+   "why": "An off-center wheel can come from a rear axle thrust angle or drag link length, so check the alignment before correcting it. Moving the wheel on its splines hides the cause and takes the gear and clock spring off center."
+  }
+ ]
+}
